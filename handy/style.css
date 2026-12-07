@@ -1,1 +1,407 @@
 
+* {
+    box-sizing: border-box;
+    -webkit-tap-highlight-color: transparent;
+}
+
+:root {
+    font-family: -apple-system, BlinkMacSystemFont,
+                 "Segoe UI", sans-serif;
+    color: white;
+}
+
+body {
+    margin: 0;
+    height: 100dvh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: radial-gradient(
+        ellipse at center,
+        #303638,
+        #101113 75%
+    );
+    overflow: hidden;
+}
+
+button {
+    font: inherit;
+    color: inherit;
+    cursor: pointer;
+    border: none;
+    background: none;
+    touch-action: manipulation;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+/* Smartphone-Gehäuse */
+
+.phone {
+    height: min(94dvh, 880px);
+    aspect-ratio: 9 / 19.5;
+    max-width: 96vw;
+    padding: 8px;
+    background: #080808;
+    border: 3px solid #777;
+    border-radius: 48px;
+    box-shadow:
+        0 25px 80px #0009,
+        inset 0 0 0 2px #bbb;
+}
+
+.screen {
+    position: relative;
+    height: 100%;
+    overflow: hidden;
+    border-radius: 37px;
+    container-type: inline-size;
+
+    background:
+        radial-gradient(
+            ellipse at 90% 25%,
+            #d4a85755,
+            transparent 30%
+        ),
+        radial-gradient(
+            ellipse at 10% 85%,
+            #932d3e99,
+            transparent 40%
+        ),
+        linear-gradient(
+            155deg,
+            #112e28,
+            #294d38 45%,
+            #0d1b19
+        );
+}
+
+/* Statusleiste */
+
+.dynamic-island {
+    position: absolute;
+    top: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 25%;
+    height: 25px;
+    border-radius: 30px;
+    background: black;
+    z-index: 20;
+}
+
+.status-bar {
+    position: absolute;
+    top: 15px;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 0 5%;
+    font-size: 3.1cqw;
+    font-weight: 600;
+    z-index: 15;
+}
+
+/* Sperrbildschirm */
+
+#lockscreen {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 12%;
+    transition: opacity .3s, transform .3s;
+}
+
+#lockscreen.unlocking {
+    opacity: 0;
+    transform: scale(1.08);
+}
+
+.lock-icon {
+    font-size: 5cqw;
+    margin-bottom: 1%;
+}
+
+#clock {
+    font-size: 22cqw;
+    font-weight: 200;
+    letter-spacing: -0.07em;
+    line-height: 1.1;
+}
+
+#date {
+    font-size: 4.5cqw;
+    margin-top: 2%;
+}
+
+.pin-area {
+    width: 100%;
+    margin-top: auto;
+    margin-bottom: auto;
+    text-align: center;
+}
+
+#pin-message {
+    font-size: 4.4cqw;
+    margin: 0 0 4%;
+}
+
+#pin-dots {
+    display: flex;
+    justify-content: center;
+    gap: 5%;
+    margin-bottom: 6%;
+}
+
+#pin-dots span {
+    width: 3.6cqw;
+    height: 3.6cqw;
+    border: 1.5px solid white;
+    border-radius: 50%;
+}
+
+#pin-dots span.filled {
+    background: white;
+}
+
+#pin-dots.error span {
+    border-color: #ff7777;
+    background: #ff7777;
+}
+
+.keypad {
+    width: 72%;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 3cqw;
+}
+
+.keypad button {
+    aspect-ratio: 1;
+    border-radius: 50%;
+    background: #ffffff20;
+    border: 1px solid #ffffff25;
+    backdrop-filter: blur(15px);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 9cqw;
+    font-weight: 300;
+    line-height: 1;
+    transition: background .15s, transform .15s;
+}
+
+.keypad button:active {
+    background: #ffffff70;
+    transform: scale(.93);
+}
+
+.keypad small {
+    font-size: 2.2cqw;
+    font-weight: 600;
+    letter-spacing: .15em;
+    margin-top: 3px;
+}
+
+.keypad .delete {
+    background: transparent;
+    border: none;
+    font-size: 7cqw;
+}
+
+.branding {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    margin-bottom: 8%;
+    opacity: .8;
+    font-size: 4.5cqw;
+}
+
+.branding span {
+    font-size: 7cqw;
+}
+
+/* Homescreen */
+
+#homescreen {
+    height: 100%;
+    padding: 15% 5% 8%;
+    display: flex;
+    flex-direction: column;
+    animation: appear .35s ease;
+}
+
+.home-heading {
+    padding: 3% 2% 6%;
+}
+
+.home-heading h1 {
+    font-size: 7cqw;
+    margin: 0;
+}
+
+.home-heading p {
+    font-size: 3.5cqw;
+    opacity: .7;
+}
+
+.app-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 6cqw 2cqw;
+}
+
+.app {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    padding: 0;
+    min-width: 0;
+    font-size: 2.65cqw;
+}
+
+.app-icon {
+    width: 16cqw;
+    height: 16cqw;
+    border-radius: 24%;
+    display: grid;
+    place-items: center;
+    font-size: 8cqw;
+    box-shadow: 0 3px 8px #0002;
+    transition: transform .15s;
+}
+
+.app:active .app-icon {
+    transform: scale(.9);
+}
+
+.green { background: linear-gradient(#68ef81, #15983a); }
+.blue { background: linear-gradient(#76caff, #1874df); }
+.red { background: linear-gradient(#ff817c, #c82b36); }
+.yellow { background: linear-gradient(#ffe37a, #eab92a); }
+.gray { background: linear-gradient(#bfc4ca, #717780); }
+.white { background: #f5f5f5; }
+.black { background: linear-gradient(#444, #111); }
+
+.dock {
+    margin-top: auto;
+    padding: 4% 2%;
+    border-radius: 8cqw;
+    background: #ffffff25;
+    backdrop-filter: blur(25px);
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+}
+
+/* Geöffnete Apps */
+
+#appscreen {
+    position: absolute;
+    inset: 0;
+    background: #f3f4f6;
+    color: #171717;
+    padding-top: 13%;
+    animation: appear .2s ease;
+    z-index: 10;
+}
+
+.screen:has(#appscreen:not([hidden])) .status-bar {
+    color: #171717;
+}
+
+.app-header {
+    padding: 3% 5%;
+    border-bottom: 1px solid #ddd;
+}
+
+.app-header button {
+    color: #1676e9;
+    font-size: 4cqw;
+    padding: 0;
+}
+
+.app-header h2 {
+    margin: 12px 0 4px;
+    font-size: 7cqw;
+}
+
+#app-content {
+    padding: 6%;
+    font-size: 4cqw;
+    overflow-y: auto;
+    max-height: 75%;
+}
+
+.notice {
+    background: white;
+    border-radius: 15px;
+    padding: 18px;
+    line-height: 1.5;
+}
+
+/* Home-Indikator */
+
+#home-indicator {
+    position: absolute;
+    bottom: 8px;
+    left: 33%;
+    width: 34%;
+    height: 5px;
+    background: white;
+    border-radius: 10px;
+    z-index: 30;
+}
+
+.screen:has(#appscreen:not([hidden])) #home-indicator {
+    background: #222;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: scale(.96);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.shake {
+    animation: shake .35s ease;
+}
+
+@keyframes shake {
+    0%, 100% { transform: translateX(0); }
+    25%, 75% { transform: translateX(-9px); }
+    50% { transform: translateX(9px); }
+}
+
+/* Auf echten Smartphones ohne Gehäuserahmen */
+
+@media (max-width: 600px) {
+    .phone {
+        width: 100vw;
+        height: 100dvh;
+        max-width: none;
+        aspect-ratio: auto;
+        padding: 0;
+        border: none;
+        border-radius: 0;
+    }
+
+    .screen {
+        border-radius: 0;
+    }
+}
+
