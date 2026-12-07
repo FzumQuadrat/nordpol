@@ -1139,3 +1139,10 @@ button:focus-visible {
 /* Kompakte Textnachrichten: keine Template-Leerzeichen */
 #app-content .wc-bubble { line-height: 1.35; }
 #app-content .wc-message-meta { vertical-align: baseline; }
+
+/* Doppelten App-Titel bei WichtelChat ausblenden */
+
+#appscreen:has(.wc-app) .app-header h2,
+#appscreen:has(.wc-conversation) .app-header h2 {
+    display: none;
+}
