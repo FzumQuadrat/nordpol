@@ -1133,7 +1133,9 @@ button:focus-visible {
     }
 
     100% {
-        background-color: inherit;
+        opacity: 1;
     }
 }
-
+/* Kompakte Textnachrichten: keine Template-Leerzeichen */
+#app-content .wc-bubble { line-height: 1.35; }
+#app-content .wc-message-meta { vertical-align: baseline; }
