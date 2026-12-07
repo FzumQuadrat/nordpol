@@ -1019,3 +1019,121 @@ button:focus-visible {
     text-align: center;
 }
 
+
+/* =========================
+   WICHTELCHAT – OPTIMIERUNGEN
+   ========================= */
+
+/* Kompakte Nachrichtenblasen */
+
+#app-content .wc-message-row {
+    display: flex;
+    align-items: flex-start;
+    width: 100%;
+    margin-bottom: 1.2cqw;
+}
+
+#app-content .wc-bubble {
+    display: block;
+    flex: 0 1 auto;
+    width: fit-content;
+    min-width: 0;
+    max-width: 82%;
+    padding: 1.5cqw 2cqw;
+    border-radius: 2cqw;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+#app-content .wc-message-text {
+    display: inline;
+    width: auto;
+    font-size: 3.7cqw;
+    line-height: 1.35;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+#app-content .wc-message-meta {
+    display: inline-flex;
+    width: auto;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 0.8cqw;
+    margin: 0 0 0 2cqw;
+    padding: 0;
+    font-size: 2.5cqw;
+    white-space: nowrap;
+    vertical-align: baseline;
+}
+
+#app-content .wc-ticks {
+    font-size: 3cqw;
+    letter-spacing: -0.5cqw;
+}
+
+#app-content .wc-incoming .wc-bubble {
+    border-top-left-radius: 0;
+}
+
+#app-content .wc-outgoing .wc-bubble {
+    border-top-right-radius: 0;
+}
+
+/* Mediennachrichten */
+
+#app-content .wc-bubble:has(.wc-message-image),
+#app-content .wc-bubble:has(.wc-audio) {
+    width: 75%;
+}
+
+#app-content .wc-bubble:has(.wc-message-image)
+.wc-message-meta,
+#app-content .wc-bubble:has(.wc-audio)
+.wc-message-meta {
+    display: flex;
+    margin-top: 1cqw;
+}
+
+/* Suchergebnisse */
+
+.wc-search-heading {
+    padding: 3cqw;
+    font-size: 3.2cqw;
+    font-weight: bold;
+    color: #218b58;
+    background: #f5f7f6;
+}
+
+.wc-search-preview {
+    margin-top: 1cqw;
+    font-size: 3.4cqw;
+    line-height: 1.4;
+    color: #777;
+    white-space: normal;
+    overflow-wrap: anywhere;
+}
+
+.wc-no-results {
+    padding: 8cqw 4cqw;
+    text-align: center;
+    font-size: 3.5cqw;
+    color: #888;
+}
+
+/* Gefundene Nachricht hervorheben */
+
+.wc-highlight .wc-bubble {
+    animation: wc-highlight-animation 2.5s ease;
+}
+
+@keyframes wc-highlight-animation {
+    0%, 60% {
+        background-color: #ffe29a;
+    }
+
+    100% {
+        background-color: inherit;
+    }
+}
+
