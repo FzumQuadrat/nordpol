@@ -2,9 +2,35 @@
 registerApp("WichtelChat", function (content) {
 
     // Ungelesene Nachrichten verwalten
-    const unreadCounts = Object.fromEntries(
-        wichtelChats.map(chat => [chat.id, chat.unread || 0])
+    
+// Ungelesene Nachrichten dauerhaft verwalten
+
+const unreadCounts = Object.fromEntries(
+    wichtelChats.map(chat => [chat.id, chat.unread || 0])
+);
+
+try {
+    const savedUnread = JSON.parse(
+        localStorage.getItem("pickolo-chat-unread") || "{}"
     );
+
+    Object.assign(unreadCounts, savedUnread);
+
+} catch (error) {
+    console.warn("Lesestatus konnte nicht geladen werden.");
+}
+
+function saveUnreadCounts() {
+    try {
+        localStorage.setItem(
+            "pickolo-chat-unread",
+            JSON.stringify(unreadCounts)
+        );
+    } catch (error) {
+        console.warn("Lesestatus konnte nicht gespeichert werden.");
+    }
+}
+
 
     function escapeHTML(value) {
         return String(value ?? "").replace(
@@ -154,37 +180,138 @@ registerApp("WichtelChat", function (content) {
             });
 
         // Chats nach Namen filtern
-        content.querySelector(".wc-search")
-            .addEventListener("input", event => {
+        
+content.querySelector(".wc-search")
+    .addEventListener("input", event => {
 
-                const query = event.target.value.toLowerCase();
+        const query = event.target.value
+            .trim()
+            .toLowerCase();
 
-                content.querySelectorAll(".wc-chat-row")
-                    .forEach(row => {
+        const list = content.querySelector(".wc-chat-list");
 
-                        const name = row
-                            .querySelector(".wc-chat-name")
-                            .textContent.toLowerCase();
+        if (!query) {
+            showChatList();
+            content.querySelector(".wc-search").focus();
+            return;
+        }
 
-                        row.hidden = !name.includes(query);
+        const matchingChats = sortedChats.filter(chat =>
+            chat.name.toLowerCase().includes(query)
+        );
+
+        const matchingMessages = [];
+
+        sortedChats.forEach(chat => {
+            chat.messages.forEach((message, index) => {
+
+                if (
+                    !message.deleted &&
+                    (message.text || "")
+                        .toLowerCase()
+                        .includes(query)
+                ) {
+                    matchingMessages.push({
+                        chat,
+                        message,
+                        index
                     });
+                }
             });
+        });
 
-        content.scrollTop = 0;
-    }
+        matchingMessages.sort((a, b) =>
+            getTimestamp(b.message) -
+            getTimestamp(a.message)
+        );
+
+        list.innerHTML = `
+            ${matchingChats.length ? `
+                <div class="wc-search-heading">
+                    Chats
+                </div>
+            ` : ""}
+
+            ${matchingChats.map(chat => `
+                <button class="wc-chat-row"
+                        data-chat="${chat.id}">
+                    ${renderAvatar(chat)}
+
+                    <div class="wc-chat-info">
+                        <div class="wc-chat-name">
+                            ${escapeHTML(chat.name)}
+                        </div>
+                    </div>
+                </button>
+            `).join("")}
+
+            <div class="wc-search-heading">
+                Nachrichten · ${matchingMessages.length} Treffer
+            </div>
+
+            ${matchingMessages.map(result => `
+                <button class="wc-chat-row"
+                        data-chat="${result.chat.id}"
+                        data-message="${result.index}">
+
+                    ${renderAvatar(result.chat)}
+
+                    <div class="wc-chat-info">
+                        <div class="wc-chat-name">
+                            ${escapeHTML(result.chat.name)}
+                        </div>
+
+                        <div class="wc-search-preview">
+                            ${escapeHTML(result.message.text)}
+                        </div>
+                    </div>
+
+                    <div class="wc-chat-meta">
+                        <span class="wc-list-date">
+                            ${escapeHTML(result.message.date.slice(0, 6))}
+                        </span>
+                    </div>
+                </button>
+            `).join("")}
+
+            ${!matchingChats.length &&
+              !matchingMessages.length ? `
+                <div class="wc-no-results">
+                    Keine Ergebnisse gefunden.
+                </div>
+            ` : ""}
+        `;
+
+        list.querySelectorAll("[data-chat]")
+            .forEach(button => {
+
+                button.addEventListener("click", () => {
+
+                    const index = button.dataset.message;
+
+                    openChat(
+                        button.dataset.chat,
+                        index === undefined
+                            ? null
+                            : Number(index)
+                    );
+                });
+            });
+    });
 
     // Einzelnen Chat öffnen
-    function openChat(chatId) {
+    function openChat(chatId, targetIndex = null) {
 
         const chat = wichtelChats.find(c => c.id === chatId);
 
         if (!chat) return;
 
         unreadCounts[chatId] = 0;
+        saveUnreadCounts();
 
         let previousDate = "";
 
-        const messageHTML = chat.messages.map(message => {
+        const messageHTML = chat.messages.map((message, index) => {
 
             let dateSeparator = "";
 
@@ -236,8 +363,9 @@ registerApp("WichtelChat", function (content) {
             return `
                 ${dateSeparator}
 
-                <div class="wc-message-row
-                    ${outgoing ? "wc-outgoing" : "wc-incoming"}">
+                <div id="wc-message-${index}"
+                     class="wc-message-row
+                     ${outgoing ? "wc-outgoing" : "wc-incoming"}">
 
                     <div class="wc-bubble">
 
@@ -316,9 +444,34 @@ registerApp("WichtelChat", function (content) {
         // Beim Öffnen zur letzten Nachricht scrollen
         const messageArea = content.querySelector(".wc-messages");
 
-        requestAnimationFrame(() => {
-            messageArea.scrollTop = messageArea.scrollHeight;
-        });
+        
+requestAnimationFrame(() => {
+
+    if (targetIndex !== null) {
+
+        const target = content.querySelector(
+            `#wc-message-${targetIndex}`
+        );
+
+        if (target) {
+            target.scrollIntoView({
+                block: "center",
+                behavior: "instant"
+            });
+
+            target.classList.add("wc-highlight");
+
+            setTimeout(() => {
+                target.classList.remove("wc-highlight");
+            }, 2500);
+
+            return;
+        }
+    }
+
+    messageArea.scrollTop = messageArea.scrollHeight;
+});
+
 
         // Chatbilder vergrößern
         content.querySelectorAll(".wc-message-image")
