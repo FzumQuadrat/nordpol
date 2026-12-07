@@ -1,8 +1,39 @@
 
+
 const photoData = Array.from({ length: 77 }, (_, i) => ({
     id: i,
     src: `assets/photos/${String(i).padStart(2, "0")}.png`
 }));
+
+// Zufällige Reihenfolge erzeugen und speichern
+let photoOrder = JSON.parse(
+    localStorage.getItem("pickolo-photo-order") || "null"
+);
+
+if (!Array.isArray(photoOrder) ||
+    photoOrder.length !== photoData.length) {
+
+    photoOrder = photoData.map(photo => photo.id);
+
+    // Fisher-Yates-Algorithmus
+    for (let i = photoOrder.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+
+        [photoOrder[i], photoOrder[j]] =
+            [photoOrder[j], photoOrder[i]];
+    }
+
+    localStorage.setItem(
+        "pickolo-photo-order",
+        JSON.stringify(photoOrder)
+    );
+}
+
+// Bilder entsprechend der Reihenfolge sortieren
+photoData.sort((a, b) =>
+    photoOrder.indexOf(a.id) - photoOrder.indexOf(b.id)
+);
+
 
 registerApp("Fotos", function (content) {
     let currentIndex = 0;
