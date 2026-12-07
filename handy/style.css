@@ -634,3 +634,388 @@ button:focus-visible {
     opacity: 0.2;
     cursor: default;
 }
+
+
+/* =========================
+   WICHTELCHAT
+   ========================= */
+
+#app-content:has(.wc-app),
+#app-content:has(.wc-conversation) {
+    padding: 0;
+    overflow: hidden;
+    background: #ffffff;
+    position: relative;
+}
+
+/* Grundstruktur */
+
+.wc-app,
+.wc-conversation {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+    color: #202020;
+    font-family: Arial, sans-serif;
+}
+
+/* Chatübersicht */
+
+.wc-list-header {
+    background: #174e3c;
+    color: white;
+    padding: 5cqw;
+}
+
+.wc-brand {
+    font-size: 7cqw;
+    font-weight: bold;
+}
+
+.wc-subtitle {
+    margin-top: 1cqw;
+    font-size: 3.5cqw;
+    color: #c9ded4;
+}
+
+/* Suche */
+
+.wc-search-container {
+    padding: 3cqw 4cqw;
+}
+
+.wc-search {
+    width: 100%;
+    box-sizing: border-box;
+    background: #f0f2f3;
+    border: none;
+    border-radius: 6cqw;
+    padding: 3cqw 4cqw;
+    font-size: 3.7cqw;
+    outline: none;
+    color: #222;
+}
+
+/* Chatliste */
+
+.wc-chat-list {
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+}
+
+.wc-chat-row {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    gap: 3cqw;
+    padding: 4cqw 3cqw;
+    box-sizing: border-box;
+    background: white;
+    border: none;
+    border-bottom: 1px solid #eeeeee;
+    text-align: left;
+    cursor: pointer;
+    color: #202020;
+}
+
+.wc-chat-row:hover {
+    background: #f5f7f6;
+}
+
+/* Profilbilder */
+
+.wc-avatar {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 13cqw;
+    height: 13cqw;
+    flex-shrink: 0;
+    border-radius: 50%;
+    overflow: hidden;
+    font-size: 7cqw;
+}
+
+.wc-avatar img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Chatinformationen */
+
+.wc-chat-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.wc-chat-name {
+    font-size: 4.2cqw;
+    font-weight: bold;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.wc-preview {
+    margin-top: 1.5cqw;
+    color: #777;
+    font-size: 3.4cqw;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.wc-chat-meta {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 1.5cqw;
+    flex-shrink: 0;
+}
+
+.wc-list-date {
+    color: #888;
+    font-size: 3cqw;
+}
+
+.wc-unread-date {
+    color: #218b58;
+}
+
+.wc-unread {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 5cqw;
+    height: 5cqw;
+    padding: 0 1cqw;
+    box-sizing: border-box;
+    border-radius: 10cqw;
+    background: #218b58;
+    color: white;
+    font-size: 3cqw;
+}
+
+.wc-list-footer {
+    padding: 4cqw 2cqw;
+    text-align: center;
+    color: #999;
+    font-size: 2.8cqw;
+}
+
+/* Geöffneter Chat */
+
+.wc-conversation {
+    background: #eae5da;
+}
+
+.wc-conversation-header {
+    display: flex;
+    align-items: center;
+    gap: 2.5cqw;
+    padding: 3cqw;
+    background: #174e3c;
+    color: white;
+    flex-shrink: 0;
+}
+
+.wc-back {
+    border: none;
+    background: none;
+    color: white;
+    font-size: 10cqw;
+    padding: 0 1cqw;
+    cursor: pointer;
+}
+
+.wc-conversation-header .wc-avatar {
+    width: 10cqw;
+    height: 10cqw;
+    font-size: 5.5cqw;
+}
+
+.wc-contact-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.wc-contact-name {
+    font-size: 4.3cqw;
+    font-weight: bold;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.wc-contact-status {
+    margin-top: 1cqw;
+    font-size: 3cqw;
+    color: #c9ded4;
+}
+
+/* Nachrichtenbereich */
+
+.wc-messages {
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+    padding: 3cqw;
+    box-sizing: border-box;
+
+    background-color: #eae5da;
+    background-image:
+        radial-gradient(
+            #c8c0af55 1px,
+            transparent 1px
+        );
+    background-size: 18px 18px;
+}
+
+/* Datumsanzeige */
+
+.wc-date-separator {
+    width: fit-content;
+    margin: 4cqw auto;
+    padding: 1.5cqw 3cqw;
+    border-radius: 2cqw;
+    background: #dce8e9;
+    color: #526365;
+    font-size: 3cqw;
+    box-shadow: 0 1px 2px #00000012;
+}
+
+/* Nachrichtenblasen */
+
+.wc-message-row {
+    display: flex;
+    width: 100%;
+    margin-bottom: 2cqw;
+}
+
+.wc-incoming {
+    justify-content: flex-start;
+}
+
+.wc-outgoing {
+    justify-content: flex-end;
+}
+
+.wc-bubble {
+    min-width: 0;
+    max-width: 83%;
+    box-sizing: border-box;
+    padding: 2.5cqw 3cqw 1.5cqw;
+    border-radius: 3cqw;
+    box-shadow: 0 1px 2px #00000018;
+}
+
+.wc-incoming .wc-bubble {
+    background: #ffffff;
+    border-top-left-radius: 0;
+}
+
+.wc-outgoing .wc-bubble {
+    background: #d9f4c8;
+    border-top-right-radius: 0;
+}
+
+.wc-message-text {
+    font-size: 3.8cqw;
+    line-height: 1.4;
+    overflow-wrap: anywhere;
+    white-space: pre-wrap;
+}
+
+.wc-sender {
+    color: #b05232;
+    font-size: 3.2cqw;
+    font-weight: bold;
+    margin-bottom: 1cqw;
+}
+
+/* Uhrzeit und Häkchen */
+
+.wc-message-meta {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 1cqw;
+    margin-top: 1cqw;
+    color: #888;
+    font-size: 2.7cqw;
+}
+
+.wc-ticks {
+    color: #2196e5;
+    font-weight: bold;
+    letter-spacing: -0.5cqw;
+    padding-right: 0.5cqw;
+}
+
+.wc-ticks-gray {
+    color: #999;
+}
+
+.wc-deleted {
+    color: #888;
+    font-style: italic;
+}
+
+/* Medien */
+
+.wc-message-image {
+    display: block;
+    width: 100%;
+    max-height: 65cqw;
+    object-fit: contain;
+    border-radius: 2cqw;
+    margin-bottom: 2cqw;
+    cursor: zoom-in;
+}
+
+.wc-audio {
+    display: block;
+    width: 100%;
+    max-width: 65cqw;
+    height: 12cqw;
+}
+
+/* Bild-Großansicht */
+
+.wc-image-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: 50;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #000000ed;
+    cursor: zoom-out;
+}
+
+.wc-image-overlay img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* Schreibgeschützter Modus */
+
+.wc-readonly {
+    flex-shrink: 0;
+    margin: 2cqw;
+    padding: 3cqw;
+    border-radius: 8cqw;
+    background: #ffffff;
+    color: #888;
+    font-size: 3cqw;
+    text-align: center;
+}
+
