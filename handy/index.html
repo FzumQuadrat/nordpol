@@ -16,20 +16,76 @@
 
         <div class="dynamic-island"></div>
 
+        <!-- STATUSLEISTE -->
+
         <header class="status-bar">
-            <span>WichtelNet 5G</span>
-            <span>▂▄▆█ ▰</span>
+
+            <div class="status-left">
+                <span id="status-clock">00:00</span>
+            </div>
+
+            <div class="status-right">
+
+                <!-- Empfang -->
+                <svg viewBox="0 0 24 16" class="signal-icon"
+                     aria-label="Mobilfunkempfang">
+                    <rect x="1" y="11" width="4" height="5" rx="1"/>
+                    <rect x="7" y="8" width="4" height="8" rx="1"/>
+                    <rect x="13" y="4" width="4" height="12" rx="1"/>
+                    <rect x="19" y="0" width="4" height="16" rx="1"/>
+                </svg>
+
+                <!-- WLAN -->
+                <svg viewBox="0 0 24 20" class="wifi-icon"
+                     aria-label="WLAN">
+                    <path d="M2 5 Q12 -2 22 5"
+                          fill="none" stroke="currentColor"
+                          stroke-width="3" stroke-linecap="round"/>
+                    <path d="M6 10 Q12 5 18 10"
+                          fill="none" stroke="currentColor"
+                          stroke-width="3" stroke-linecap="round"/>
+                    <path d="M9 14 Q12 11 15 14"
+                          fill="none" stroke="currentColor"
+                          stroke-width="3" stroke-linecap="round"/>
+                    <circle cx="12" cy="18" r="1.7"/>
+                </svg>
+
+                <!-- Akku -->
+                <svg viewBox="0 0 32 17" class="battery-icon"
+                     aria-label="Akkustand 87 Prozent">
+                    <rect x="1" y="1" width="27" height="15"
+                          rx="4" fill="none"
+                          stroke="currentColor" stroke-width="1.4"/>
+                    <rect x="3.5" y="3.5" width="19.1" height="10"
+                          rx="2"/>
+                    <rect x="29.5" y="5" width="2" height="7" rx="1"/>
+                </svg>
+
+            </div>
         </header>
 
-        <!-- Sperrbildschirm -->
+        <!-- SPERRBILDSCHIRM -->
+
         <section id="lockscreen">
 
-            <div class="lock-icon">🔒</div>
+            <div class="lock-icon">
+                <svg viewBox="0 0 24 24">
+                    <rect x="5" y="10" width="14" height="11"
+                          rx="3" fill="currentColor"/>
+                    <path d="M8 10 V6 A4 4 0 0 1 16 6 V10"
+                          fill="none" stroke="currentColor"
+                          stroke-width="2.5"/>
+                </svg>
+            </div>
+
             <div id="clock">00:00</div>
             <div id="date"></div>
 
             <div class="pin-area">
-                <p id="pin-message">PIN eingeben</p>
+
+                <p id="pin-message" aria-live="polite">
+                    PIN eingeben
+                </p>
 
                 <div id="pin-dots">
                     <span></span>
@@ -39,6 +95,7 @@
                 </div>
 
                 <div class="keypad">
+
                     <button data-key="1">1<small>&nbsp;</small></button>
                     <button data-key="2">2<small>ABC</small></button>
                     <button data-key="3">3<small>DEF</small></button>
@@ -50,113 +107,128 @@
                     <button data-key="9">9<small>WXYZ</small></button>
 
                     <div></div>
+
                     <button data-key="0">0</button>
-                    <button data-key="delete" class="delete">⌫</button>
+
+                    <button data-key="delete"
+                            class="delete"
+                            aria-label="Löschen">
+                        ⌫
+                    </button>
+
                 </div>
             </div>
 
             <div class="branding">
-                <span>🥒</span>
                 <strong>PickolOS</strong>
+                <span>Christmas Edition</span>
             </div>
 
         </section>
 
-        <!-- Homescreen -->
-        <section id="homescreen" hidden>
+        <!-- HOMESCREEN -->
 
-            <div class="home-heading">
-                <h1>Hallo Pickolo!</h1>
-                <p id="home-date"></p>
-            </div>
+        <section id="homescreen" hidden>
 
             <div class="app-grid">
 
-                <button class="app" data-app="Nachrichten">
-                    <span class="app-icon green">💬</span>
-                    <span>Nachrichten</span>
-                </button>
-
                 <button class="app" data-app="Fotos">
-                    <span class="app-icon white">🌈</span>
+                    <img class="app-icon"
+                         src="assets/icons/photos.png" alt="">
                     <span>Fotos</span>
                 </button>
 
                 <button class="app" data-app="Kalender">
-                    <span class="app-icon red">📅</span>
+                    <img class="app-icon"
+                         src="assets/icons/calendar.png" alt="">
                     <span>Kalender</span>
                 </button>
 
                 <button class="app" data-app="Notizen">
-                    <span class="app-icon yellow">📝</span>
+                    <img class="app-icon"
+                         src="assets/icons/notes.png" alt="">
                     <span>Notizen</span>
                 </button>
 
                 <button class="app" data-app="Kontakte">
-                    <span class="app-icon gray">👤</span>
+                    <img class="app-icon"
+                         src="assets/icons/contacts.png" alt="">
                     <span>Kontakte</span>
                 </button>
 
-                <button class="app" data-app="Mail">
-                    <span class="app-icon blue">✉️</span>
-                    <span>Mail</span>
+                <button class="app" data-app="WichtelMail">
+                    <img class="app-icon"
+                         src="assets/icons/mail.png" alt="">
+                    <span>WichtelMail</span>
                 </button>
 
-                <button class="app" data-app="Browser">
-                    <span class="app-icon blue">🧭</span>
-                    <span>Browser</span>
+                <button class="app" data-app="NordpolNet">
+                    <img class="app-icon"
+                         src="assets/icons/browser.png" alt="">
+                    <span>NordpolNet</span>
                 </button>
 
                 <button class="app" data-app="Sprachmemos">
-                    <span class="app-icon black">🎙️</span>
+                    <img class="app-icon"
+                         src="assets/icons/voice.png" alt="">
                     <span>Sprachmemos</span>
                 </button>
 
-                <button class="app" data-app="Dateien">
-                    <span class="app-icon blue">📁</span>
-                    <span>Dateien</span>
-                </button>
-
-                <button class="app" data-app="Einstellungen">
-                    <span class="app-icon gray">⚙️</span>
-                    <span>Einstellungen</span>
+                <button class="app" data-app="WichtelMaps">
+                    <img class="app-icon"
+                         src="assets/icons/maps.png" alt="">
+                    <span>WichtelMaps</span>
                 </button>
 
             </div>
 
+            <!-- DOCK -->
+
             <div class="dock">
 
-                <button class="app" data-app="Telefon">
-                    <span class="app-icon green">📞</span>
+                <button class="app" data-app="Telefon"
+                        aria-label="Telefon">
+                    <img class="app-icon"
+                         src="assets/icons/phone.png" alt="">
                 </button>
 
-                <button class="app" data-app="Nachrichten">
-                    <span class="app-icon green">💬</span>
+                <button class="app" data-app="WichtelChat"
+                        aria-label="WichtelChat">
+                    <img class="app-icon"
+                         src="assets/icons/messages.png" alt="">
                 </button>
 
-                <button class="app" data-app="Kamera">
-                    <span class="app-icon gray">📷</span>
+                <button class="app" data-app="Kamera"
+                        aria-label="Kamera">
+                    <img class="app-icon"
+                         src="assets/icons/camera.png" alt="">
                 </button>
 
-                <button class="app" id="lock-button" aria-label="Gerät sperren">
-                    <span class="app-icon black">🔒</span>
+                <button class="app" id="lock-button"
+                        aria-label="Gerät sperren">
+                    <img class="app-icon"
+                         src="assets/icons/lock.png" alt="">
                 </button>
 
             </div>
 
         </section>
 
-        <!-- Geöffnete App -->
+        <!-- GEÖFFNETE APP -->
+
         <section id="appscreen" hidden>
+
             <header class="app-header">
                 <button id="back-button">‹ Zurück</button>
                 <h2 id="app-title"></h2>
             </header>
 
             <div id="app-content"></div>
+
         </section>
 
-        <button id="home-indicator" aria-label="Home"></button>
+        <button id="home-indicator"
+                aria-label="Zum Homescreen"></button>
 
     </div>
 </main>
