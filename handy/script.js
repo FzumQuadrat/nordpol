@@ -1,4 +1,8 @@
 
+/* =========================================
+   PICKOLOS 2.0 – CHRISTMAS EDITION
+   ========================================= */
+
 const CORRECT_PIN = "2412";
 
 let enteredPin = "";
@@ -13,16 +17,18 @@ const pinMessage = document.getElementById("pin-message");
 const pinDots = document.getElementById("pin-dots");
 const dots = document.querySelectorAll("#pin-dots span");
 
-/* Uhrzeit und Datum */
+/* =========================================
+   UHRZEIT UND DATUM
+   ========================================= */
 
 function updateClock() {
+
     const now = new Date();
 
-    document.getElementById("clock").textContent =
-        now.toLocaleTimeString("de-DE", {
-            hour: "2-digit",
-            minute: "2-digit"
-        });
+    const time = now.toLocaleTimeString("de-DE", {
+        hour: "2-digit",
+        minute: "2-digit"
+    });
 
     const date = now.toLocaleDateString("de-DE", {
         weekday: "long",
@@ -30,125 +36,200 @@ function updateClock() {
         month: "long"
     });
 
+    document.getElementById("clock").textContent = time;
+
+    document.getElementById("status-clock").textContent = time;
+
     document.getElementById("date").textContent = date;
-    document.getElementById("home-date").textContent = date;
 }
 
 updateClock();
+
 setInterval(updateClock, 1000);
 
-/* PIN-Anzeige */
+/* =========================================
+   PIN-ANZEIGE
+   ========================================= */
 
 function updateDots() {
+
     dots.forEach((dot, index) => {
+
         dot.classList.toggle(
             "filled",
             index < enteredPin.length
         );
+
     });
 }
 
-/* PIN-Eingabe */
+/* =========================================
+   PIN-EINGABE
+   ========================================= */
 
 function handleKey(key) {
+
     if (unlocked || checking) return;
 
     pinMessage.textContent = "PIN eingeben";
 
     if (key === "delete") {
+
         enteredPin = enteredPin.slice(0, -1);
+
         updateDots();
+
         return;
     }
 
     if (!/^\d$/.test(key)) return;
+
     if (enteredPin.length >= 4) return;
 
     enteredPin += key;
+
     updateDots();
 
     if (enteredPin.length === 4) {
+
         checking = true;
+
         setTimeout(checkPin, 180);
     }
 }
 
+/* Bildschirmtastatur */
+
 document.querySelectorAll("[data-key]").forEach(button => {
+
     button.addEventListener("click", () => {
+
         handleKey(button.dataset.key);
+
     });
+
 });
 
-/* Eingabe über physische Tastatur */
+/* Physische Tastatur */
 
 document.addEventListener("keydown", event => {
+
     if (unlocked) return;
 
     if (/^\d$/.test(event.key)) {
+
         handleKey(event.key);
     }
 
     if (event.key === "Backspace") {
+
         event.preventDefault();
+
         handleKey("delete");
     }
+
 });
 
-/* PIN überprüfen */
+/* =========================================
+   PIN ÜBERPRÜFEN
+   ========================================= */
 
 function checkPin() {
+
     if (enteredPin === CORRECT_PIN) {
+
         pinMessage.textContent = "Gerät wird entsperrt …";
+
         lockscreen.classList.add("unlocking");
 
-        setTimeout(() => {
-            unlockPhone();
-        }, 300);
+        setTimeout(unlockPhone, 300);
 
     } else {
+
         pinMessage.textContent = "Falsche PIN";
+
         pinDots.classList.add("shake", "error");
 
         if (navigator.vibrate) {
+
             navigator.vibrate(150);
         }
 
         setTimeout(() => {
+
             enteredPin = "";
+
             checking = false;
+
             pinDots.classList.remove("shake", "error");
+
             updateDots();
+
         }, 500);
     }
 }
 
-/* Gerät entsperren */
+/* =========================================
+   GERÄT ENTSPERREN
+   ========================================= */
 
 function unlockPhone() {
+
     unlocked = true;
+
     checking = false;
 
-    localStorage.setItem("pickolos-unlocked", "true");
+    enteredPin = "";
+
+    updateDots();
+
+    try {
+
+        localStorage.setItem("pickolos-unlocked", "true");
+
+    } catch (error) {
+
+        console.warn("Entsperrstatus konnte nicht gespeichert werden.");
+    }
 
     lockscreen.hidden = true;
+
     appscreen.hidden = true;
+
     homescreen.hidden = false;
 }
 
-/* Gerät sperren */
+/* =========================================
+   GERÄT SPERREN
+   ========================================= */
 
 function lockPhone() {
+
     unlocked = false;
+
     checking = false;
+
     enteredPin = "";
 
-    localStorage.removeItem("pickolos-unlocked");
+    try {
+
+        localStorage.removeItem("pickolos-unlocked");
+
+    } catch (error) {
+
+        console.warn("Entsperrstatus konnte nicht gelöscht werden.");
+    }
 
     homescreen.hidden = true;
+
     appscreen.hidden = true;
+
     lockscreen.hidden = false;
 
     lockscreen.classList.remove("unlocking");
+
+    pinDots.classList.remove("shake", "error");
+
     pinMessage.textContent = "PIN eingeben";
 
     updateDots();
@@ -157,55 +238,98 @@ function lockPhone() {
 document.getElementById("lock-button")
     .addEventListener("click", lockPhone);
 
+/* =========================================
+   APP-SYSTEM
+   ========================================= */
+
+/*
+   Hier registrieren wir später unsere
+   einzelnen Apps und ihre Funktionen.
+*/
+
+const appRegistry = {};
+
+function registerApp(name, renderFunction) {
+
+    appRegistry[name] = renderFunction;
+}
+
+/* Platzhalter für noch nicht verfügbare Apps */
+
+function renderUnavailableApp(content) {
+
+    content.innerHTML = `
+        <div class="notice">
+
+            <strong>⚠ Datenwiederherstellung</strong>
+
+            <p>
+                Die Daten dieser Anwendung werden derzeit
+                von der kriminaltechnischen Untersuchungsstelle
+                Nordpol ausgewertet.
+            </p>
+
+            <p>
+                Bitte versuchen Sie es zu einem
+                späteren Zeitpunkt erneut.
+            </p>
+
+        </div>
+    `;
+}
+
 /* Apps öffnen */
 
 function openApp(name) {
+
     if (!unlocked) return;
 
     homescreen.hidden = true;
+
     appscreen.hidden = false;
 
     document.getElementById("app-title").textContent = name;
 
     const content = document.getElementById("app-content");
 
-    if (name === "Einstellungen") {
-        content.innerHTML = `
-            <div class="notice">
-                <strong>Geräteinformationen</strong>
-                <p>Gerätename: Pickolos Handy</p>
-                <p>Betriebssystem: PickolOS 1.0</p>
-                <p>Mobilfunkanbieter: WichtelNet</p>
-                <p>Eigentümer: Pickolo</p>
-            </div>
-        `;
+    content.innerHTML = "";
+
+    content.scrollTop = 0;
+
+    if (typeof appRegistry[name] === "function") {
+
+        appRegistry[name](content);
+
     } else {
-        content.innerHTML = `
-            <div class="notice">
-                <strong>⚠ Datenwiederherstellung</strong>
-                <p>
-                    Die Daten dieser Anwendung werden derzeit
-                    von der kriminaltechnischen Untersuchungsstelle
-                    Nordpol ausgewertet.
-                </p>
-                <p>Bitte versuchen Sie es zu einem späteren Zeitpunkt erneut.</p>
-            </div>
-        `;
+
+        renderUnavailableApp(content);
     }
+
+    content.scrollTop = 0;
 }
 
+/* App-Buttons aktivieren */
+
 document.querySelectorAll("[data-app]").forEach(button => {
+
     button.addEventListener("click", () => {
+
         openApp(button.dataset.app);
+
     });
+
 });
 
-/* Zurück zum Homescreen */
+/* =========================================
+   ZURÜCK ZUM HOMESCREEN
+   ========================================= */
 
 function goHome() {
+
     if (!unlocked) return;
 
     appscreen.hidden = true;
+
     homescreen.hidden = false;
 }
 
@@ -215,9 +339,18 @@ document.getElementById("back-button")
 document.getElementById("home-indicator")
     .addEventListener("click", goHome);
 
-/* Gespeicherten Entsperrstatus wiederherstellen */
+/* =========================================
+   GESPEICHERTEN STATUS WIEDERHERSTELLEN
+   ========================================= */
 
-if (localStorage.getItem("pickolos-unlocked") === "true") {
-    unlockPhone();
+try {
+
+    if (localStorage.getItem("pickolos-unlocked") === "true") {
+
+        unlockPhone();
+    }
+
+} catch (error) {
+
+    console.warn("Gespeicherter Status nicht verfügbar.");
 }
-
