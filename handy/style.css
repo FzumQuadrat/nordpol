@@ -405,3 +405,78 @@ button {
     }
 }
 
+
+/* =========================================
+   PICKOLOS WALLPAPER
+   ========================================= */
+
+/* Sperrbildschirm */
+
+#lockscreen {
+    background-image:
+        linear-gradient(
+            rgba(0, 0, 0, 0.15),
+            rgba(0, 0, 0, 0.25)
+        ),
+        url("assets/wallpapers/lockscreen.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* Homescreen */
+
+#homescreen {
+    background-image:
+        linear-gradient(
+            rgba(0, 0, 0, 0.08),
+            rgba(0, 0, 0, 0.08)
+        ),
+        url("assets/wallpapers/homescreen.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* Lesbarkeit der Texte */
+
+#clock,
+#date,
+#pin-message,
+.branding,
+.status-bar,
+.app {
+    text-shadow: 0 2px 5px rgba(0, 0, 0, 0.6);
+}
+
+/* Milchglas-Effekt der PIN-Tastatur */
+
+.keypad button {
+    background: rgba(255, 255, 255, 0.22);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+}
+
+.keypad .delete {
+    background: transparent;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+}
+
+/* Begrüßung auf dem Homescreen entfernen */
+
+.home-heading {
+    display: none;
+}
+
+/* Transparenteres App-Dock */
+
+.dock {
+    background: rgba(255, 255, 255, 0.25);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+}
+
+
