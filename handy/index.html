@@ -1,15 +1,165 @@
+
 <!DOCTYPE html>
 <html lang="de">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#101712">
     <title>PickolOS</title>
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
-    <h1>PickolOS</h1>
-    <p>Dieses Gerät ist gesperrt.</p>
 
-    <script src="script.js"></script>
+<main class="phone">
+    <div class="screen">
+
+        <div class="dynamic-island"></div>
+
+        <header class="status-bar">
+            <span>WichtelNet 5G</span>
+            <span>▂▄▆█ ▰</span>
+        </header>
+
+        <!-- Sperrbildschirm -->
+        <section id="lockscreen">
+
+            <div class="lock-icon">🔒</div>
+            <div id="clock">00:00</div>
+            <div id="date"></div>
+
+            <div class="pin-area">
+                <p id="pin-message">PIN eingeben</p>
+
+                <div id="pin-dots">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+
+                <div class="keypad">
+                    <button data-key="1">1<small>&nbsp;</small></button>
+                    <button data-key="2">2<small>ABC</small></button>
+                    <button data-key="3">3<small>DEF</small></button>
+                    <button data-key="4">4<small>GHI</small></button>
+                    <button data-key="5">5<small>JKL</small></button>
+                    <button data-key="6">6<small>MNO</small></button>
+                    <button data-key="7">7<small>PQRS</small></button>
+                    <button data-key="8">8<small>TUV</small></button>
+                    <button data-key="9">9<small>WXYZ</small></button>
+
+                    <div></div>
+                    <button data-key="0">0</button>
+                    <button data-key="delete" class="delete">⌫</button>
+                </div>
+            </div>
+
+            <div class="branding">
+                <span>🥒</span>
+                <strong>PickolOS</strong>
+            </div>
+
+        </section>
+
+        <!-- Homescreen -->
+        <section id="homescreen" hidden>
+
+            <div class="home-heading">
+                <h1>Hallo Pickolo!</h1>
+                <p id="home-date"></p>
+            </div>
+
+            <div class="app-grid">
+
+                <button class="app" data-app="Nachrichten">
+                    <span class="app-icon green">💬</span>
+                    <span>Nachrichten</span>
+                </button>
+
+                <button class="app" data-app="Fotos">
+                    <span class="app-icon white">🌈</span>
+                    <span>Fotos</span>
+                </button>
+
+                <button class="app" data-app="Kalender">
+                    <span class="app-icon red">📅</span>
+                    <span>Kalender</span>
+                </button>
+
+                <button class="app" data-app="Notizen">
+                    <span class="app-icon yellow">📝</span>
+                    <span>Notizen</span>
+                </button>
+
+                <button class="app" data-app="Kontakte">
+                    <span class="app-icon gray">👤</span>
+                    <span>Kontakte</span>
+                </button>
+
+                <button class="app" data-app="Mail">
+                    <span class="app-icon blue">✉️</span>
+                    <span>Mail</span>
+                </button>
+
+                <button class="app" data-app="Browser">
+                    <span class="app-icon blue">🧭</span>
+                    <span>Browser</span>
+                </button>
+
+                <button class="app" data-app="Sprachmemos">
+                    <span class="app-icon black">🎙️</span>
+                    <span>Sprachmemos</span>
+                </button>
+
+                <button class="app" data-app="Dateien">
+                    <span class="app-icon blue">📁</span>
+                    <span>Dateien</span>
+                </button>
+
+                <button class="app" data-app="Einstellungen">
+                    <span class="app-icon gray">⚙️</span>
+                    <span>Einstellungen</span>
+                </button>
+
+            </div>
+
+            <div class="dock">
+
+                <button class="app" data-app="Telefon">
+                    <span class="app-icon green">📞</span>
+                </button>
+
+                <button class="app" data-app="Nachrichten">
+                    <span class="app-icon green">💬</span>
+                </button>
+
+                <button class="app" data-app="Kamera">
+                    <span class="app-icon gray">📷</span>
+                </button>
+
+                <button class="app" id="lock-button" aria-label="Gerät sperren">
+                    <span class="app-icon black">🔒</span>
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- Geöffnete App -->
+        <section id="appscreen" hidden>
+            <header class="app-header">
+                <button id="back-button">‹ Zurück</button>
+                <h2 id="app-title"></h2>
+            </header>
+
+            <div id="app-content"></div>
+        </section>
+
+        <button id="home-indicator" aria-label="Home"></button>
+
+    </div>
+</main>
+
 </body>
 </html>
