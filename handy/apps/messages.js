@@ -1,36 +1,40 @@
 
 registerApp("WichtelChat", function (content) {
 
-    // Ungelesene Nachrichten verwalten
-    
-// Ungelesene Nachrichten dauerhaft verwalten
+    // =========================================
+    // LESESTATUS
+    // =========================================
 
-const unreadCounts = Object.fromEntries(
-    wichtelChats.map(chat => [chat.id, chat.unread || 0])
-);
-
-try {
-    const savedUnread = JSON.parse(
-        localStorage.getItem("pickolo-chat-unread") || "{}"
+    const unreadCounts = Object.fromEntries(
+        wichtelChats.map(chat => [chat.id, chat.unread || 0])
     );
 
-    Object.assign(unreadCounts, savedUnread);
-
-} catch (error) {
-    console.warn("Lesestatus konnte nicht geladen werden.");
-}
-
-function saveUnreadCounts() {
     try {
-        localStorage.setItem(
-            "pickolo-chat-unread",
-            JSON.stringify(unreadCounts)
+        const savedUnread = JSON.parse(
+            localStorage.getItem("pickolo-chat-unread") || "{}"
         );
-    } catch (error) {
-        console.warn("Lesestatus konnte nicht gespeichert werden.");
-    }
-}
 
+        Object.assign(unreadCounts, savedUnread);
+
+    } catch (error) {
+        console.warn("Lesestatus konnte nicht geladen werden.");
+    }
+
+    function saveUnreadCounts() {
+        try {
+            localStorage.setItem(
+                "pickolo-chat-unread",
+                JSON.stringify(unreadCounts)
+            );
+        } catch (error) {
+            console.warn("Lesestatus konnte nicht gespeichert werden.");
+        }
+    }
+
+
+    // =========================================
+    // HILFSFUNKTIONEN
+    // =========================================
 
     function escapeHTML(value) {
         return String(value ?? "").replace(
@@ -45,7 +49,6 @@ function saveUnreadCounts() {
         );
     }
 
-    // Profilbild mit Emoji als Ersatz
     function renderAvatar(chat) {
         return `
             <div class="wc-avatar"
@@ -58,7 +61,6 @@ function saveUnreadCounts() {
         `;
     }
 
-    // Vorschau der letzten Nachricht
     function getPreview(message) {
         if (!message) return "";
 
@@ -77,7 +79,6 @@ function saveUnreadCounts() {
         return message.text || "";
     }
 
-    // Datum für die Sortierung umwandeln
     function getTimestamp(message) {
         if (!message) return 0;
 
@@ -93,10 +94,12 @@ function saveUnreadCounts() {
         ).getTime();
     }
 
-    // Chatübersicht
-    function showChatList() {
 
-        content.classList.add("wc-content");
+    // =========================================
+    // CHATÜBERSICHT
+    // =========================================
+
+    function showChatList() {
 
         const sortedChats = [...wichtelChats].sort((a, b) =>
             getTimestamp(b.messages.at(-1)) -
@@ -117,53 +120,11 @@ function saveUnreadCounts() {
                     <input
                         class="wc-search"
                         type="search"
-                        placeholder="Chats durchsuchen"
-                        aria-label="Chats durchsuchen">
+                        placeholder="Chats und Nachrichten durchsuchen"
+                        aria-label="Chats und Nachrichten durchsuchen">
                 </div>
 
-                <div class="wc-chat-list">
-                    ${sortedChats.map(chat => {
-
-                        const last = chat.messages.at(-1);
-                        const unread = unreadCounts[chat.id];
-
-                        return `
-                            <button class="wc-chat-row"
-                                    data-chat="${chat.id}">
-
-                                ${renderAvatar(chat)}
-
-                                <div class="wc-chat-info">
-                                    <div class="wc-chat-name">
-                                        ${escapeHTML(chat.name)}
-                                    </div>
-
-                                    <div class="wc-preview">
-                                        ${last?.from === "me"
-                                            ? "✓✓ "
-                                            : ""}
-                                        ${escapeHTML(getPreview(last))}
-                                    </div>
-                                </div>
-
-                                <div class="wc-chat-meta">
-                                    <span class="wc-list-date
-                                        ${unread ? "wc-unread-date" : ""}">
-                                        ${last
-                                            ? escapeHTML(last.date.slice(0, 6))
-                                            : ""}
-                                    </span>
-
-                                    ${unread ? `
-                                        <span class="wc-unread">
-                                            ${unread}
-                                        </span>
-                                    ` : ""}
-                                </div>
-                            </button>
-                        `;
-                    }).join("")}
-                </div>
+                <div class="wc-chat-list"></div>
 
                 <div class="wc-list-footer">
                     🔒 Sichergestellter Nachrichtenbestand
@@ -172,134 +133,213 @@ function saveUnreadCounts() {
             </div>
         `;
 
-        content.querySelectorAll(".wc-chat-row")
-            .forEach(button => {
-                button.addEventListener("click", () => {
-                    openChat(button.dataset.chat);
-                });
-            });
-
-        // Chats nach Namen filtern
-        
-content.querySelector(".wc-search")
-    .addEventListener("input", event => {
-
-        const query = event.target.value
-            .trim()
-            .toLowerCase();
-
         const list = content.querySelector(".wc-chat-list");
+        const search = content.querySelector(".wc-search");
 
-        if (!query) {
-            showChatList();
-            content.querySelector(".wc-search").focus();
-            return;
+        function renderChatList() {
+
+            list.innerHTML = sortedChats.map(chat => {
+
+                const last = chat.messages.at(-1);
+                const unread = unreadCounts[chat.id];
+
+                return `
+                    <button class="wc-chat-row"
+                            data-chat="${chat.id}">
+
+                        ${renderAvatar(chat)}
+
+                        <div class="wc-chat-info">
+
+                            <div class="wc-chat-name">
+                                ${escapeHTML(chat.name)}
+                            </div>
+
+                            <div class="wc-preview">
+                                ${last?.from === "me" ? "✓✓ " : ""}
+                                ${escapeHTML(getPreview(last))}
+                            </div>
+
+                        </div>
+
+                        <div class="wc-chat-meta">
+
+                            <span class="wc-list-date
+                                ${unread ? "wc-unread-date" : ""}">
+
+                                ${last
+                                    ? escapeHTML(last.date.slice(0, 6))
+                                    : ""}
+
+                            </span>
+
+                            ${unread ? `
+                                <span class="wc-unread">
+                                    ${unread}
+                                </span>
+                            ` : ""}
+
+                        </div>
+
+                    </button>
+                `;
+
+            }).join("");
         }
 
-        const matchingChats = sortedChats.filter(chat =>
-            chat.name.toLowerCase().includes(query)
-        );
 
-        const matchingMessages = [];
+        // =========================================
+        // SUCHFUNKTION
+        // =========================================
 
-        sortedChats.forEach(chat => {
-            chat.messages.forEach((message, index) => {
+        function renderSearchResults(query) {
 
-                if (
-                    !message.deleted &&
-                    (message.text || "")
-                        .toLowerCase()
-                        .includes(query)
-                ) {
-                    matchingMessages.push({
-                        chat,
-                        message,
-                        index
-                    });
-                }
+            const matchingChats = sortedChats.filter(chat =>
+                chat.name.toLowerCase().includes(query)
+            );
+
+            const matchingMessages = [];
+
+            sortedChats.forEach(chat => {
+
+                chat.messages.forEach((message, index) => {
+
+                    if (
+                        !message.deleted &&
+                        (message.text || "")
+                            .toLowerCase()
+                            .includes(query)
+                    ) {
+                        matchingMessages.push({
+                            chat,
+                            message,
+                            index
+                        });
+                    }
+
+                });
+
             });
+
+            matchingMessages.sort((a, b) =>
+                getTimestamp(b.message) -
+                getTimestamp(a.message)
+            );
+
+            list.innerHTML = `
+
+                ${matchingChats.length ? `
+                    <div class="wc-search-heading">
+                        Chats
+                    </div>
+                ` : ""}
+
+                ${matchingChats.map(chat => `
+                    <button class="wc-chat-row"
+                            data-chat="${chat.id}">
+
+                        ${renderAvatar(chat)}
+
+                        <div class="wc-chat-info">
+                            <div class="wc-chat-name">
+                                ${escapeHTML(chat.name)}
+                            </div>
+                        </div>
+
+                    </button>
+                `).join("")}
+
+                <div class="wc-search-heading">
+                    Nachrichten · ${matchingMessages.length} Treffer
+                </div>
+
+                ${matchingMessages.map(result => `
+                    <button class="wc-chat-row"
+                            data-chat="${result.chat.id}"
+                            data-message="${result.index}">
+
+                        ${renderAvatar(result.chat)}
+
+                        <div class="wc-chat-info">
+
+                            <div class="wc-chat-name">
+                                ${escapeHTML(result.chat.name)}
+                            </div>
+
+                            <div class="wc-search-preview">
+                                ${escapeHTML(result.message.text)}
+                            </div>
+
+                        </div>
+
+                        <div class="wc-chat-meta">
+
+                            <span class="wc-list-date">
+                                ${escapeHTML(
+                                    result.message.date.slice(0, 6)
+                                )}
+                            </span>
+
+                        </div>
+
+                    </button>
+                `).join("")}
+
+                ${!matchingChats.length &&
+                  !matchingMessages.length ? `
+
+                    <div class="wc-no-results">
+                        Keine Ergebnisse gefunden.
+                    </div>
+
+                ` : ""}
+
+            `;
+        }
+
+        search.addEventListener("input", event => {
+
+            const query = event.target.value
+                .trim()
+                .toLowerCase();
+
+            if (!query) {
+                renderChatList();
+                return;
+            }
+
+            renderSearchResults(query);
+
+            list.scrollTop = 0;
         });
 
-        matchingMessages.sort((a, b) =>
-            getTimestamp(b.message) -
-            getTimestamp(a.message)
-        );
+        // Klicks auf Chats und Suchergebnisse
 
-        list.innerHTML = `
-            ${matchingChats.length ? `
-                <div class="wc-search-heading">
-                    Chats
-                </div>
-            ` : ""}
+        list.addEventListener("click", event => {
 
-            ${matchingChats.map(chat => `
-                <button class="wc-chat-row"
-                        data-chat="${chat.id}">
-                    ${renderAvatar(chat)}
+            const button = event.target.closest("[data-chat]");
 
-                    <div class="wc-chat-info">
-                        <div class="wc-chat-name">
-                            ${escapeHTML(chat.name)}
-                        </div>
-                    </div>
-                </button>
-            `).join("")}
+            if (!button) return;
 
-            <div class="wc-search-heading">
-                Nachrichten · ${matchingMessages.length} Treffer
-            </div>
+            const index = button.dataset.message;
 
-            ${matchingMessages.map(result => `
-                <button class="wc-chat-row"
-                        data-chat="${result.chat.id}"
-                        data-message="${result.index}">
+            openChat(
+                button.dataset.chat,
+                index === undefined ? null : Number(index)
+            );
 
-                    ${renderAvatar(result.chat)}
+        });
 
-                    <div class="wc-chat-info">
-                        <div class="wc-chat-name">
-                            ${escapeHTML(result.chat.name)}
-                        </div>
+        renderChatList();
 
-                        <div class="wc-search-preview">
-                            ${escapeHTML(result.message.text)}
-                        </div>
-                    </div>
+        content.scrollTop = 0;
+    }
 
-                    <div class="wc-chat-meta">
-                        <span class="wc-list-date">
-                            ${escapeHTML(result.message.date.slice(0, 6))}
-                        </span>
-                    </div>
-                </button>
-            `).join("")}
 
-            ${!matchingChats.length &&
-              !matchingMessages.length ? `
-                <div class="wc-no-results">
-                    Keine Ergebnisse gefunden.
-                </div>
-            ` : ""}
-        `;
+    // =========================================
+    // EINZELNEN CHAT ÖFFNEN
+    // =========================================
 
-        list.querySelectorAll("[data-chat]")
-            .forEach(button => {
-
-                button.addEventListener("click", () => {
-
-                    const index = button.dataset.message;
-
-                    openChat(
-                        button.dataset.chat,
-                        index === undefined
-                            ? null
-                            : Number(index)
-                    );
-                });
-            });
-    });
-
-    // Einzelnen Chat öffnen
     function openChat(chatId, targetIndex = null) {
 
         const chat = wichtelChats.find(c => c.id === chatId);
@@ -307,6 +347,7 @@ content.querySelector(".wc-search")
         if (!chat) return;
 
         unreadCounts[chatId] = 0;
+
         saveUnreadCounts();
 
         let previousDate = "";
@@ -331,34 +372,45 @@ content.querySelector(".wc-search")
             let body = escapeHTML(message.text);
 
             // Gelöschte Nachrichten
+
             if (message.deleted) {
-                body = `
-                    <span class="wc-deleted">
-                        ⊘ Diese Nachricht wurde gelöscht.
-                    </span>
-                `;
+
+                body = `<span class="wc-deleted">⊘ Diese Nachricht wurde gelöscht.</span>`;
+
+            } else {
+
+                // Bilder
+
+                if (message.image) {
+
+                    body = `<img class="wc-message-image" src="${escapeHTML(message.image)}" alt="Chatfoto">${escapeHTML(message.text)}`;
+
+                }
+
+                // Sprachnachrichten
+
+                if (message.audio) {
+
+                    body = `<audio class="wc-audio" controls preload="none" src="${escapeHTML(message.audio)}"></audio>${escapeHTML(message.text)}`;
+
+                }
             }
 
-            // Bilder
-            if (message.image) {
-                body = `
-                    <img class="wc-message-image"
-                         src="${escapeHTML(message.image)}"
-                         alt="Chatfoto">
-                    ${escapeHTML(message.text)}
-                `;
-            }
+            // Absender bei Gruppennachrichten
 
-            // Sprachnachrichten
-            if (message.audio) {
-                body = `
-                    <audio class="wc-audio" controls
-                           preload="none"
-                           src="${escapeHTML(message.audio)}">
-                    </audio>
-                    ${escapeHTML(message.text)}
-                `;
-            }
+            const senderHTML =
+                chat.group && !outgoing && message.sender
+                    ? `<div class="wc-sender">${escapeHTML(message.sender)}</div>`
+                    : "";
+
+            // Zustellungs- und Lesehäkchen
+
+            const ticksHTML = outgoing
+                ? `<span class="wc-ticks ${message.read === false ? "wc-ticks-gray" : ""}">✓✓</span>`
+                : "";
+
+            // Nachrichtenblase ohne unnötige Leerzeichen
+            // und Zeilenumbrüche innerhalb des Textes
 
             return `
                 ${dateSeparator}
@@ -367,39 +419,17 @@ content.querySelector(".wc-search")
                      class="wc-message-row
                      ${outgoing ? "wc-outgoing" : "wc-incoming"}">
 
-                    <div class="wc-bubble">
+                    <div class="wc-bubble">${senderHTML}<span class="wc-message-text">${body}</span><span class="wc-message-meta"><span>${escapeHTML(message.time)}</span>${ticksHTML}</span></div>
 
-                        ${chat.group && !outgoing && message.sender
-                            ? `<div class="wc-sender">
-                                ${escapeHTML(message.sender)}
-                               </div>`
-                            : ""}
-
-                        <div class="wc-message-text">
-                            ${body}
-                        </div>
-
-                        <div class="wc-message-meta">
-
-                            <span>
-                                ${escapeHTML(message.time)}
-                            </span>
-
-                            ${outgoing
-                                ? `<span class="wc-ticks
-                                    ${message.read === false
-                                        ? "wc-ticks-gray"
-                                        : ""}">
-                                    ✓✓
-                                   </span>`
-                                : ""}
-
-                        </div>
-
-                    </div>
                 </div>
             `;
+
         }).join("");
+
+
+        // =========================================
+        // CHAT DARSTELLEN
+        // =========================================
 
         content.innerHTML = `
             <div class="wc-conversation">
@@ -441,41 +471,57 @@ content.querySelector(".wc-search")
         content.querySelector(".wc-back")
             .addEventListener("click", showChatList);
 
-        // Beim Öffnen zur letzten Nachricht scrollen
+
+        // =========================================
+        // SCROLLPOSITION
+        // =========================================
+
         const messageArea = content.querySelector(".wc-messages");
 
-        
-requestAnimationFrame(() => {
+        requestAnimationFrame(() => {
 
-    if (targetIndex !== null) {
+            if (targetIndex !== null) {
 
-        const target = content.querySelector(
-            `#wc-message-${targetIndex}`
-        );
+                const target = content.querySelector(
+                    `#wc-message-${targetIndex}`
+                );
 
-        if (target) {
-            target.scrollIntoView({
-                block: "center",
-                behavior: "instant"
-            });
+                if (target) {
 
-            target.classList.add("wc-highlight");
+                    const areaRect =
+                        messageArea.getBoundingClientRect();
 
-            setTimeout(() => {
-                target.classList.remove("wc-highlight");
-            }, 2500);
+                    const targetRect =
+                        target.getBoundingClientRect();
 
-            return;
-        }
-    }
+                    messageArea.scrollTop +=
+                        targetRect.top -
+                        areaRect.top -
+                        messageArea.clientHeight / 2 +
+                        target.clientHeight / 2;
 
-    messageArea.scrollTop = messageArea.scrollHeight;
-});
+                    target.classList.add("wc-highlight");
+
+                    setTimeout(() => {
+                        target.classList.remove("wc-highlight");
+                    }, 2500);
+
+                    return;
+                }
+            }
+
+            messageArea.scrollTop = messageArea.scrollHeight;
+
+        });
 
 
-        // Chatbilder vergrößern
+        // =========================================
+        // CHATBILDER VERGRÖSSERN
+        // =========================================
+
         content.querySelectorAll(".wc-message-image")
             .forEach(img => {
+
                 img.addEventListener("click", () => {
 
                     const overlay = document.createElement("div");
@@ -483,6 +529,7 @@ requestAnimationFrame(() => {
                     overlay.className = "wc-image-overlay";
 
                     const fullImage = document.createElement("img");
+
                     fullImage.src = img.src;
 
                     overlay.appendChild(fullImage);
@@ -492,10 +539,18 @@ requestAnimationFrame(() => {
                     });
 
                     content.appendChild(overlay);
+
                 });
+
             });
+
     }
 
-    showChatList();
-});
 
+    // =========================================
+    // APP STARTEN
+    // =========================================
+
+    showChatList();
+
+});
