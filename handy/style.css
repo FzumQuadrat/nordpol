@@ -535,40 +535,56 @@ button:focus-visible {
    FOTO-APP
    ========================= */
 
+
+/* =========================
+   FOTO-APP
+   ========================= */
+
 .photo-summary {
     color: #777;
     font-size: 3.5cqw;
     margin-bottom: 4cqw;
 }
 
-.photo-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 2px;
+#app-content .photo-grid {
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 4px;
+    width: 100%;
+    box-sizing: border-box;
 }
 
-.photo-thumbnail {
-    display: block;
+#app-content .photo-thumbnail {
+    display: flex;
+    align-items: center;
+    justify-content: center;
     width: 100%;
-    aspect-ratio: 1;
+    min-width: 0;
+    aspect-ratio: 1 / 1;
     padding: 0;
+    margin: 0;
     border: none;
-    background: #ddd;
+    border-radius: 3px;
+    background: #e8e8e8;
     overflow: hidden;
     cursor: pointer;
 }
 
-.photo-thumbnail img {
+#app-content .photo-thumbnail img {
     display: block;
     width: 100%;
     height: 100%;
-    object-fit: cover;
+    min-width: 0;
+    object-fit: contain;
 }
+
+/* Großansicht */
 
 .photo-viewer {
     display: flex;
     flex-direction: column;
-    gap: 5cqw;
+    gap: 4cqw;
+    width: 100%;
     min-height: 100%;
 }
 
@@ -585,7 +601,8 @@ button:focus-visible {
     display: flex;
     align-items: center;
     justify-content: center;
-    flex: 1;
+    width: 100%;
+    height: 110cqw;
     background: #000;
     border-radius: 2cqw;
     overflow: hidden;
@@ -594,7 +611,7 @@ button:focus-visible {
 .photo-full img {
     display: block;
     width: 100%;
-    max-height: 115cqw;
+    height: 100%;
     object-fit: contain;
 }
 
