@@ -67,9 +67,9 @@ const phoneContacts = {
         number: "+999 200 001",
         emoji: "🏛️"
     },
-    unbekannt: {
-        name: "+999 730 241",
-        number: "+999 730 241",
+        unbekannt: {
+        name: "Private Nummer",
+        number: "Rufnummer unterdrückt",
         emoji: "?",
         unknown: true
     }
