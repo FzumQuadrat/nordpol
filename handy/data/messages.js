@@ -452,66 +452,379 @@ const wichtelChats = [
     ]
 },
     {
-        id: "pickolo",
-        name: "Pickolo (Du)",
-        avatar: "assets/contacts/pickolo.png",
-        emoji: "🥒",
-        color: "#c4dbb5",
-        status: "Nachrichten an dich selbst",
-        unread: 0,
-        messages: [
-            {
-                date: "26.11.2026",
-                time: "12:00",
-                from: "me",
-                text: "Hallo Pickolo!"
-            },
-            {
-                date: "26.11.2026",
-                time: "12:01",
-                from: "me",
-                text: "Achso. Das bin ja ich."
-            },
-            {
-                date: "26.11.2026",
-                time: "12:03",
-                from: "me",
-                text: "WICHTIG!!! Nicht vergessen!!!"
-            }
-        ]
-    },
+    id: "pickolo",
+    name: "Pickolo (Du)",
+    avatar: "assets/contacts/pickolo.png",
+    emoji: "🥒",
+    color: "#c4dbb5",
+    status: "Nachrichten an dich selbst",
+    unread: 0,
+    messages: [
+
+        // NOVEMBER 2025 – Pickolo entdeckt den Chat mit sich selbst
+
+        {date:"25.11.2025",time:"19:12",from:"me",text:"Hallo"},
+        {date:"25.11.2025",time:"19:13",from:"me",text:"HALLO"},
+        {date:"25.11.2025",time:"19:15",from:"me",text:"Warum antwortest du nicht?"},
+        {date:"25.11.2025",time:"19:17",from:"me",text:"Achso das bin ja ich"},
+        {date:"25.11.2025",time:"19:18",from:"me",text:"Hallo ich ❤️"},
+
+        // DEZEMBER 2025
+
+        {date:"02.12.2025",time:"08:32",from:"me",text:"WICHTIG!!!"},
+        {date:"02.12.2025",time:"08:32",from:"me",text:"Nicht vergessen!!!"},
+        {date:"02.12.2025",time:"12:42",from:"me",text:"Was nicht vergessen?"},
+
+        {date:"05.12.2025",time:"16:32",from:"me",text:"Einkaufsliste"},
+        {date:"05.12.2025",time:"16:33",from:"me",text:"Mehl"},
+        {date:"05.12.2025",time:"16:33",from:"me",text:"Zucker"},
+        {date:"05.12.2025",time:"16:34",from:"me",text:"Schokolade"},
+        {date:"05.12.2025",time:"16:34",from:"me",text:"Schokolade"},
+        {date:"05.12.2025",time:"16:35",from:"me",text:"Schokolade"},
+        {date:"05.12.2025",time:"16:36",from:"me",text:"Und was Gesundes"},
+        {date:"05.12.2025",time:"16:37",from:"me",text:"Schokolade mit Nüssen"},
+
+        {date:"12.12.2025",time:"18:32",from:"me",text:"Johanna ist die beste Johanna auf der ganzen Welt ❤️"},
+        {date:"12.12.2025",time:"18:33",from:"me",text:"Merken!!!"},
+
+        {date:"24.12.2025",time:"23:42",from:"me",text:"Frohe Weihnachten Pickolo!!!"},
+        {date:"24.12.2025",time:"23:43",from:"me",text:"Danke Pickolo!!!"},
+
+        // JANUAR 2026 – Gute Vorsätze
+
+        {date:"01.01.2026",time:"10:32",from:"me",text:"Gute Vorsätze für 2026"},
+        {date:"01.01.2026",time:"10:33",from:"me",text:"1. Weniger vergessen"},
+        {date:"01.01.2026",time:"10:34",from:"me",text:"2. Mehr Plätzchen essen"},
+        {date:"01.01.2026",time:"10:35",from:"me",text:"3. Weiß ich nicht mehr"},
+        {date:"01.01.2026",time:"10:36",from:"me",text:"Punkt 1 läuft schon mal nicht so gut"},
+
+        // FEBRUAR 2026
+
+        {date:"13.02.2026",time:"14:32",from:"me",text:"GENIALE GESCHÄFTSIDEE"},
+        {date:"13.02.2026",time:"14:33",from:"me",text:"Adventskalender für das ganze Jahr"},
+        {date:"13.02.2026",time:"14:34",from:"me",text:"365 Türchen"},
+        {date:"13.02.2026",time:"14:35",from:"me",text:"In Schaltjahren 367"},
+        {date:"13.02.2026",time:"14:36",from:"me",text:"Ich werde reich!!!"},
+
+        // MÄRZ 2026
+
+        {date:"17.03.2026",time:"11:32",from:"me",text:"Warum heißt es eigentlich Gewürzgurke?"},
+        {date:"17.03.2026",time:"11:33",from:"me",text:"Bin ich ein Gewürz?"},
+        {date:"17.03.2026",time:"11:34",from:"me",text:"Bin ich scharf?"},
+        {date:"17.03.2026",time:"11:35",from:"me",text:"😏"},
+
+        // MAI 2026
+
+        {date:"08.05.2026",time:"15:32",from:"me",text:"Dillbert schreiben!!!"},
+        {date:"08.05.2026",time:"15:33",from:"me",text:"Diesmal wirklich"},
+        {date:"08.05.2026",time:"15:34",from:"me",text:"Nicht wieder vergessen"},
+
+        // JUNI 2026
+
+        {date:"21.06.2026",time:"12:32",from:"me",text:"Mir ist warm"},
+        {date:"21.06.2026",time:"12:33",from:"me",text:"Kann man als Gurke Sonnenbrand bekommen?"},
+        {date:"21.06.2026",time:"12:34",from:"me",text:"Oder wird man dann zur Essiggurke?"},
+
+        // AUGUST 2026
+
+        {date:"14.08.2026",time:"17:32",from:"me",text:"Wäsche waschen"},
+        {date:"14.08.2026",time:"17:33",from:"me",text:"Welche Wäsche eigentlich"},
+        {date:"14.08.2026",time:"17:34",from:"me",text:"Ich hab nur eine Mütze und einen Schal"},
+
+        // SEPTEMBER 2026
+
+        {date:"12.09.2026",time:"10:42",from:"me",text:"BALD IST WEIHNACHTEN"},
+        {date:"12.09.2026",time:"10:43",from:"me",text:"BALD IST WEIHNACHTEN"},
+        {date:"12.09.2026",time:"10:44",from:"me",text:"BALD IST WEIHNACHTEN"},
+        {date:"12.09.2026",time:"10:45",from:"me",text:"ICH LIEBE WEIHNACHTEN"},
+
+        // OKTOBER 2026
+
+        {date:"31.10.2026",time:"18:32",from:"me",text:"Halloweenkostüm überlegen"},
+        {date:"31.10.2026",time:"18:34",from:"me",text:"Ich könnte als Gurke gehen"},
+        {date:"31.10.2026",time:"18:35",from:"me",text:"Spart Geld"},
+
+        // NOVEMBER 2026 – Weihnachtsvorbereitungen
+
+        {date:"09.11.2026",time:"14:32",from:"me",text:"Geschenke für Johanna vorbereiten!!!"},
+        {date:"09.11.2026",time:"14:33",from:"me",text:"Dieses Jahr wird alles noch schöner ❤️"},
+
+        {date:"15.11.2026",time:"17:32",from:"me",text:"Geschenkpapier kaufen"},
+        {date:"15.11.2026",time:"17:33",from:"me",text:"Klebeband kaufen"},
+        {date:"15.11.2026",time:"17:34",from:"me",text:"Schere suchen"},
+        {date:"15.11.2026",time:"17:35",from:"me",text:"Schere kaufen"},
+        {date:"15.11.2026",time:"17:36",from:"me",text:"Alte Schere gefunden"},
+        {date:"15.11.2026",time:"17:37",from:"me",text:"Neue Schere zurückbringen"},
+
+        {date:"21.11.2026",time:"11:32",from:"me",text:"Ich muss noch einen Brief abschicken"},
+        {date:"21.11.2026",time:"11:33",from:"me",text:"BRIEFMARKE!!!"},
+
+        {date:"26.11.2026",time:"16:32",from:"me",text:"Plätzchen backen"},
+        {date:"26.11.2026",time:"17:42",from:"me",text:"Fenster aufmachen"},
+        {date:"26.11.2026",time:"17:43",from:"me",text:"Rauchmelder ausmachen"},
+        {date:"26.11.2026",time:"18:12",from:"me",text:"Neue Plätzchen backen"},
+
+        {date:"28.11.2026",time:"14:32",from:"me",text:"Geschenke verstecken"},
+        {date:"28.11.2026",time:"16:42",from:"me",text:"Geschenke suchen"},
+        {date:"28.11.2026",time:"18:12",from:"me",text:"Wer versteckt denn Geschenke an so dummen Orten?!"},
+        {date:"28.11.2026",time:"18:13",from:"me",text:"Achso"},
+
+        // ERSTER ADVENT
+
+        {date:"29.11.2026",time:"08:32",from:"me",text:"ERSTER ADVENT!!! 🕯️"},
+        {date:"29.11.2026",time:"08:33",from:"me",text:"Nur noch 25 Mal schlafen!!!"},
+        {date:"29.11.2026",time:"08:34",from:"me",text:"Wenn ich Mittagsschlaf mache 50 Mal"},
+
+        // 30. NOVEMBER 2026
+
+        {date:"30.11.2026",time:"09:12",from:"me",text:"Heute noch ganz viele Sachen erledigen"},
+        {date:"30.11.2026",time:"09:13",from:"me",text:"Morgen geht es endlich los!!!"},
+        {date:"30.11.2026",time:"09:14",from:"me",text:"Johanna ich kommeeeee ❤️❤️❤️"}
+
+    ]
+},
     {
-        id: "wichtelgruppe",
-        name: "Wichtelgruppe 🎄",
-        avatar: "assets/contacts/wichtelgruppe.png",
-        emoji: "🎄",
-        color: "#b8d2bb",
-        status: "Weihnachten 2026",
-        group: true,
-        unread: 3,
-        messages: [
-            {
-                date: "01.12.2026",
-                time: "08:30",
-                from: "them",
-                sender: "Frieda Flocke",
-                text: "Guten Morgen zusammen!"
-            },
-            {
-                date: "01.12.2026",
-                time: "08:32",
-                from: "them",
-                sender: "Bert Bastelbart",
-                text: "Wer übernimmt die Geschenkestation?"
-            },
-            {
-                date: "01.12.2026",
-                time: "08:45",
-                from: "them",
-                sender: "Frieda Flocke",
-                text: "Hat jemand Pickolo gesehen?"
-            }
-        ]
-    }
+    id: "wichtelgruppe",
+    name: "Wichtelgruppe 🎄",
+    avatar: "assets/contacts/wichtelgruppe.png",
+    emoji: "🎄",
+    color: "#b8d2bb",
+    status: "8 Mitglieder",
+    group: true,
+    unread: 8,
+    messages: [
+
+        // NOVEMBER 2025 – Ein neuer Kollege
+
+        {date:"25.11.2025",time:"15:12",from:"them",sender:"Bert Bastelbart",text:"Hallo zusammen! Wir haben einen neuen Kollegen in unserer Runde. Herzlich willkommen, Pickolo!"},
+        {date:"25.11.2025",time:"15:13",from:"them",sender:"Frieda Flocke",text:"Herzlich willkommen! ❤️"},
+        {date:"25.11.2025",time:"15:14",from:"them",sender:"Hilda Himmelsstern",text:"Wie schön!!! 🎄"},
+        {date:"25.11.2025",time:"15:15",from:"me",text:"HALLOOOOOOOO"},
+        {date:"25.11.2025",time:"15:15",from:"me",text:"ICH BIN PICKOLO"},
+        {date:"25.11.2025",time:"15:16",from:"me",text:"ICH BIN EINE GURKE"},
+        {date:"25.11.2025",time:"15:17",from:"them",sender:"Gustav Glöckchen",text:"Eine was?"},
+        {date:"25.11.2025",time:"15:17",from:"me",text:"GURKE 🥒"},
+        {date:"25.11.2025",time:"15:18",from:"them",sender:"Erwin Eiszapfen",text:"Das wird ein interessantes Jahr."},
+        {date:"25.11.2025",time:"15:19",from:"them",sender:"Wilma Winterstern",text:"Seit wann stellen die denn Gemüse ein?"},
+        {date:"25.11.2025",time:"15:20",from:"them",sender:"Bert Bastelbart",text:"Bitte benehmt euch."},
+        {date:"25.11.2025",time:"15:21",from:"me",text:"Ich freu mich auf euch alle ❤️❤️❤️"},
+
+        // Die Gruppenregeln
+
+        {date:"26.11.2025",time:"08:12",from:"them",sender:"Bert Bastelbart",text:"Zur Erinnerung: Diese Gruppe dient ausschließlich dem Austausch wichtiger dienstlicher Informationen."},
+        {date:"26.11.2025",time:"08:13",from:"me",text:"Okay!!!"},
+        {date:"26.11.2025",time:"08:14",from:"me",text:"Was ist euer Lieblingsplätzchen?"},
+        {date:"26.11.2025",time:"08:15",from:"them",sender:"Gustav Glöckchen",text:"Das fängt ja gut an."},
+        {date:"26.11.2025",time:"08:16",from:"them",sender:"Frieda Flocke",text:"Zimtsterne 😊"},
+        {date:"26.11.2025",time:"08:17",from:"them",sender:"Hilda Himmelsstern",text:"Vanillekipferl!!!"},
+        {date:"26.11.2025",time:"08:18",from:"them",sender:"Bert Bastelbart",text:"Leute."},
+        {date:"26.11.2025",time:"08:19",from:"me",text:"Ich mag alle ❤️"},
+
+        // Das erste Planungstreffen
+
+        {date:"28.11.2025",time:"14:32",from:"them",sender:"Bert Bastelbart",text:"Morgen um 10 Uhr findet die gemeinsame Einsatzbesprechung statt. Bitte pünktlich erscheinen."},
+        {date:"28.11.2025",time:"14:33",from:"me",text:"Bin dabei!!!"},
+        {date:"29.11.2025",time:"10:12",from:"them",sender:"Bert Bastelbart",text:"Pickolo, wo bist du?"},
+        {date:"29.11.2025",time:"10:14",from:"me",text:"Zuhause"},
+        {date:"29.11.2025",time:"10:15",from:"them",sender:"Bert Bastelbart",text:"Wir warten auf dich."},
+        {date:"29.11.2025",time:"10:16",from:"me",text:"Wieso?"},
+        {date:"29.11.2025",time:"10:17",from:"them",sender:"Gustav Glöckchen",text:"Ich geh wieder."},
+        {date:"29.11.2025",time:"10:18",from:"me",text:"ACH DAS TREFFEN"},
+        {date:"29.11.2025",time:"10:18",from:"me",text:"KOMMEEEE"},
+
+        // DEZEMBER 2025 – Wichtelalltag
+
+        {date:"04.12.2025",time:"18:32",from:"them",sender:"Frieda Flocke",text:"Wie läuft es bei euch mit den Familien?"},
+        {date:"04.12.2025",time:"18:34",from:"them",sender:"Hilda Himmelsstern",text:"Meine Kinder haben mir heute einen winzigen Weihnachtsbaum gebastelt 😍"},
+        {date:"04.12.2025",time:"18:35",from:"them",sender:"Erwin Eiszapfen",text:"Meine haben meine Tür zugeklebt."},
+        {date:"04.12.2025",time:"18:36",from:"me",text:"JOHANNA IST SOOOOO TOLL"},
+        {date:"04.12.2025",time:"18:36",from:"me",text:"Ich hab die beste Johanna bekommen!!!"},
+        {date:"04.12.2025",time:"18:37",from:"them",sender:"Wilma Winterstern",text:"Wie viele Johannas standen denn zur Auswahl?"},
+        {date:"04.12.2025",time:"18:38",from:"me",text:"Eine"},
+        {date:"04.12.2025",time:"18:38",from:"me",text:"Aber die beste!!!"},
+
+        // Beschwerden
+
+        {date:"11.12.2025",time:"07:32",from:"them",sender:"Gustav Glöckchen",text:"Ich habe langsam keine Lust mehr auf diese täglichen Statusberichte."},
+        {date:"11.12.2025",time:"07:34",from:"them",sender:"Erwin Eiszapfen",text:"Ich kopiere seit einer Woche denselben Bericht."},
+        {date:"11.12.2025",time:"07:35",from:"them",sender:"Bert Bastelbart",text:"Das möchte ich nicht gelesen haben."},
+        {date:"11.12.2025",time:"07:36",from:"me",text:"Welche Statusberichte?"},
+        {date:"11.12.2025",time:"07:37",from:"them",sender:"Bert Bastelbart",text:"Pickolo. Das haben wir ausführlich besprochen."},
+        {date:"11.12.2025",time:"07:38",from:"me",text:"Achso ja klar"},
+        {date:"11.12.2025",time:"07:39",from:"me",text:"Kannst du es nochmal besprechen?"},
+
+        // Weihnachten
+
+        {date:"24.12.2025",time:"08:12",from:"me",text:"FROHE WEIHNACHTEN IHR LIEBEN WICHTEL ❤️🎄❤️🎄"},
+        {date:"24.12.2025",time:"08:14",from:"them",sender:"Frieda Flocke",text:"Frohe Weihnachten euch allen! ❤️"},
+        {date:"24.12.2025",time:"08:15",from:"them",sender:"Hilda Himmelsstern",text:"Wir haben es geschafft!!! 🎄"},
+        {date:"24.12.2025",time:"08:16",from:"them",sender:"Gustav Glöckchen",text:"Endlich Urlaub."},
+        {date:"24.12.2025",time:"08:17",from:"them",sender:"Erwin Eiszapfen",text:"Weckt mich im November."},
+        {date:"24.12.2025",time:"08:18",from:"me",text:"Nur noch 365 Tage bis Weihnachten!!!"},
+        {date:"24.12.2025",time:"08:19",from:"them",sender:"Gustav Glöckchen",text:"Bitte nicht."},
+
+        // JANUAR 2026 – Neujahr
+
+        {date:"01.01.2026",time:"00:01",from:"me",text:"FROHES NEUES JAHR!!!"},
+        {date:"01.01.2026",time:"00:02",from:"me",text:"Dieses Jahr werde ich nichts mehr vergessen"},
+        {date:"01.01.2026",time:"00:03",from:"them",sender:"Erwin Eiszapfen",text:"Mutige Aussage."},
+        {date:"01.01.2026",time:"00:04",from:"me",text:"Was denn?"},
+
+        // FEBRUAR 2026 – Wichtel-Gossip
+
+        {date:"12.02.2026",time:"16:32",from:"them",sender:"Wilma Winterstern",text:"Habt ihr eigentlich mitbekommen, dass Knitterbart bald in Rente gehen soll?"},
+        {date:"12.02.2026",time:"16:34",from:"them",sender:"Frieda Flocke",text:"Echt? Der arbeitet doch schon ewig in der Verwaltung."},
+        {date:"12.02.2026",time:"16:35",from:"them",sender:"Gustav Glöckchen",text:"Seit der Sache mit der Katze."},
+        {date:"12.02.2026",time:"16:36",from:"them",sender:"Wilma Winterstern",text:"PSSSSST 😂"},
+        {date:"12.02.2026",time:"16:37",from:"me",text:"Ich mag Katzen"},
+        {date:"12.02.2026",time:"16:38",from:"them",sender:"Erwin Eiszapfen",text:"Knut nicht."},
+        {date:"12.02.2026",time:"16:39",from:"them",sender:"Bert Bastelbart",text:"Ich möchte euch nochmal an den dienstlichen Zweck dieser Gruppe erinnern."},
+        {date:"12.02.2026",time:"16:40",from:"them",sender:"Wilma Winterstern",text:"Jaja Bert."},
+
+        // APRIL 2026 – Ostern
+
+        {date:"05.04.2026",time:"09:12",from:"me",text:"FROHE WEIHNACHTEN"},
+        {date:"05.04.2026",time:"09:13",from:"me",text:"Ach nee"},
+        {date:"05.04.2026",time:"09:13",from:"me",text:"FROHE OSTERN 🐰"},
+        {date:"05.04.2026",time:"09:15",from:"them",sender:"Hilda Himmelsstern",text:"Frohe Ostern! ❤️"},
+        {date:"05.04.2026",time:"09:16",from:"me",text:"Kennt jemand den Osterhasen persönlich?"},
+        {date:"05.04.2026",time:"09:17",from:"me",text:"Der Weihnachtsmann antwortet mir irgendwie nicht."},
+
+        // JUNI 2026 – Sommerurlaub
+
+        {date:"18.06.2026",time:"14:32",from:"them",sender:"Wilma Winterstern",text:"Wo macht ihr dieses Jahr Urlaub?"},
+        {date:"18.06.2026",time:"14:33",from:"them",sender:"Frieda Flocke",text:"Südpol! 😊"},
+        {date:"18.06.2026",time:"14:34",from:"them",sender:"Erwin Eiszapfen",text:"Balkon."},
+        {date:"18.06.2026",time:"14:35",from:"me",text:"Wann ist Weihnachten?"},
+        {date:"18.06.2026",time:"14:36",from:"them",sender:"Gustav Glöckchen",text:"Im Dezember. Wie jedes Jahr."},
+        {date:"18.06.2026",time:"14:37",from:"me",text:"Okay dann warte ich noch bisschen"},
+
+        // SEPTEMBER 2026 – Vorbereitungen beginnen
+
+        {date:"01.09.2026",time:"08:32",from:"them",sender:"Bert Bastelbart",text:"Guten Morgen! Die diesjährigen Weihnachtsvorbereitungen beginnen offiziell am 1. Oktober."},
+        {date:"01.09.2026",time:"08:33",from:"me",text:"JAAAAAAAAAAAAA"},
+        {date:"01.09.2026",time:"08:34",from:"them",sender:"Gustav Glöckchen",text:"Nein."},
+        {date:"01.09.2026",time:"08:35",from:"them",sender:"Hilda Himmelsstern",text:"Endlich wieder Weihnachtsmusik!!!"},
+        {date:"01.09.2026",time:"08:36",from:"them",sender:"Erwin Eiszapfen",text:"Ich bin noch nicht bereit."},
+        {date:"01.09.2026",time:"08:37",from:"me",text:"ICH BIN BEREIT"},
+        {date:"01.09.2026",time:"08:38",from:"me",text:"Wofür nochmal?"},
+
+        // OKTOBER 2026 – Der Gemeinschaftskühlschrank
+
+        {date:"14.10.2026",time:"12:32",from:"them",sender:"Gustav Glöckchen",text:"WER HAT MEINEN SCHOKOPUDDING GEGESSEN?"},
+        {date:"14.10.2026",time:"12:33",from:"them",sender:"Wilma Winterstern",text:"Oh jetzt wirds spannend 👀"},
+        {date:"14.10.2026",time:"12:34",from:"me",text:"Ich hab heute auch Schokopudding gegessen"},
+        {date:"14.10.2026",time:"12:35",from:"them",sender:"Gustav Glöckchen",text:"Stand da Gustav drauf?"},
+        {date:"14.10.2026",time:"12:36",from:"me",text:"Jaaaa"},
+        {date:"14.10.2026",time:"12:36",from:"me",text:"Voll lecker!!!"},
+        {date:"14.10.2026",time:"12:37",from:"them",sender:"Gustav Glöckchen",text:"PICKOLO"},
+        {date:"14.10.2026",time:"12:38",from:"me",text:"Ich dachte Gustav wäre die Marke"},
+        {date:"14.10.2026",time:"12:39",from:"them",sender:"Erwin Eiszapfen",text:"😂"},
+        {date:"14.10.2026",time:"12:40",from:"them",sender:"Bert Bastelbart",text:"Bitte beschriftet eure Lebensmittel eindeutig."},
+        {date:"14.10.2026",time:"12:41",from:"them",sender:"Gustav Glöckchen",text:"HAB ICH DOCH"},
+
+        // NOVEMBER 2026 – Weihnachtsstress
+
+        {date:"09.11.2026",time:"16:32",from:"them",sender:"Bert Bastelbart",text:"Bitte denkt daran, eure Materialbestellungen bis Freitag einzureichen."},
+        {date:"09.11.2026",time:"16:33",from:"me",text:"Ich brauche Glitzer"},
+        {date:"09.11.2026",time:"16:34",from:"them",sender:"Bert Bastelbart",text:"Wie viel?"},
+        {date:"09.11.2026",time:"16:35",from:"me",text:"Ja"},
+        {date:"09.11.2026",time:"16:36",from:"them",sender:"Bert Bastelbart",text:"Eine Mengenangabe bitte."},
+        {date:"09.11.2026",time:"16:37",from:"me",text:"Viel"},
+        {date:"09.11.2026",time:"16:38",from:"them",sender:"Erwin Eiszapfen",text:"Sehr präzise."},
+
+        // Noch mehr Gossip
+
+        {date:"16.11.2026",time:"18:32",from:"them",sender:"Wilma Winterstern",text:"Rudolph hat schon wieder einen neuen Werbevertrag abgeschlossen."},
+        {date:"16.11.2026",time:"18:33",from:"them",sender:"Gustav Glöckchen",text:"Wofür diesmal?"},
+        {date:"16.11.2026",time:"18:34",from:"them",sender:"Wilma Winterstern",text:"Nasenspray 😂"},
+        {date:"16.11.2026",time:"18:35",from:"them",sender:"Erwin Eiszapfen",text:"Natürlich."},
+        {date:"16.11.2026",time:"18:36",from:"them",sender:"Frieda Flocke",text:"Irgendwie tut mir Rüdiger immer noch leid."},
+        {date:"16.11.2026",time:"18:37",from:"them",sender:"Wilma Winterstern",text:"Ja schon. Aber der ist mittlerweile echt unangenehm geworden."},
+        {date:"16.11.2026",time:"18:38",from:"me",text:"Ich mag Rüdiger ❤️"},
+        {date:"16.11.2026",time:"18:39",from:"them",sender:"Gustav Glöckchen",text:"Du bist wahrscheinlich der Einzige."},
+
+        // Die Weihnachtsfeier
+
+        {date:"21.11.2026",time:"11:32",from:"them",sender:"Hilda Himmelsstern",text:"Wer bringt was zur Weihnachtsfeier mit?"},
+        {date:"21.11.2026",time:"11:33",from:"them",sender:"Frieda Flocke",text:"Ich mache Kinderpunsch!"},
+        {date:"21.11.2026",time:"11:34",from:"them",sender:"Wilma Winterstern",text:"Nudelsalat"},
+        {date:"21.11.2026",time:"11:35",from:"me",text:"ICH BACKE PLÄTZCHEN"},
+        {date:"21.11.2026",time:"11:36",from:"them",sender:"Gustav Glöckchen",text:"Bitte nicht."},
+        {date:"21.11.2026",time:"11:37",from:"them",sender:"Erwin Eiszapfen",text:"Ich bringe einen Feuerlöscher mit."},
+        {date:"21.11.2026",time:"11:38",from:"me",text:"Oh wie lieb ❤️"},
+        {date:"21.11.2026",time:"11:39",from:"them",sender:"Oskar Ohrenmütze",text:"Welche Weihnachtsfeier?"},
+
+        // Pickolos großer Moment
+
+        {date:"23.11.2026",time:"16:42",from:"me",text:"LEUTE"},
+        {date:"23.11.2026",time:"16:42",from:"me",text:"LEUTE"},
+        {date:"23.11.2026",time:"16:43",from:"me",text:"LEUTE"},
+        {date:"23.11.2026",time:"16:43",from:"them",sender:"Gustav Glöckchen",text:"WAS"},
+        {date:"23.11.2026",time:"16:44",from:"me",text:"DER WEIHNACHTSMANN HAT MIR GESCHRIEBEN"},
+        {date:"23.11.2026",time:"16:45",from:"them",sender:"Frieda Flocke",text:"Oh schön! Was denn?"},
+        {date:"23.11.2026",time:"16:46",from:"me",text:"Nein"},
+        {date:"23.11.2026",time:"16:47",from:"them",sender:"Wilma Winterstern",text:"Was nein?"},
+        {date:"23.11.2026",time:"16:48",from:"me",text:"Das hat er geschrieben"},
+        {date:"23.11.2026",time:"16:49",from:"them",sender:"Erwin Eiszapfen",text:"Glückwunsch."},
+        {date:"23.11.2026",time:"16:50",from:"me",text:"DANKE ❤️❤️❤️"},
+
+        // 29. NOVEMBER 2026 – Erster Advent
+
+        {date:"29.11.2026",time:"08:12",from:"them",sender:"Hilda Himmelsstern",text:"Einen wunderschönen ersten Advent euch allen!!! 🕯️🎄"},
+        {date:"29.11.2026",time:"08:13",from:"me",text:"FROHE WEIHNACHTEN"},
+        {date:"29.11.2026",time:"08:14",from:"them",sender:"Gustav Glöckchen",text:"Noch nicht."},
+        {date:"29.11.2026",time:"08:15",from:"me",text:"Aber bald ❤️"},
+        {date:"29.11.2026",time:"08:16",from:"them",sender:"Bert Bastelbart",text:"Morgen bitte alle letzten Vorbereitungen abschließen. Ab Dienstag beginnt der offizielle Wichteleinsatz."},
+        {date:"29.11.2026",time:"08:17",from:"me",text:"Ich bin so aufgeregt!!!"},
+        {date:"29.11.2026",time:"08:18",from:"me",text:"Ich hab Johanna sooooo vermisst"},
+        {date:"29.11.2026",time:"08:19",from:"them",sender:"Frieda Flocke",text:"Sie freut sich bestimmt auch schon auf dich ❤️"},
+
+        // 30. NOVEMBER 2026 – Der letzte Kontakt
+
+        {date:"30.11.2026",time:"08:32",from:"them",sender:"Bert Bastelbart",text:"Ich wünsche euch allen einen erfolgreichen letzten Vorbereitungstag."},
+        {date:"30.11.2026",time:"08:33",from:"me",text:"DANKE BERT"},
+        {date:"30.11.2026",time:"08:34",from:"me",text:"Ich muss heute noch ganz viel machen"},
+        {date:"30.11.2026",time:"08:35",from:"me",text:"Aber diesmal vergesse ich nichts!!!"},
+        {date:"30.11.2026",time:"08:36",from:"them",sender:"Erwin Eiszapfen",text:"Wir glauben an dich."},
+        {date:"30.11.2026",time:"08:37",from:"me",text:"❤️"},
+
+        // 1. DEZEMBER 2026 – Pickolo fehlt
+
+        {date:"01.12.2026",time:"08:12",from:"them",sender:"Bert Bastelbart",text:"Guten Morgen! Bitte denkt an eure Ankunftsbestätigungen."},
+        {date:"01.12.2026",time:"08:32",from:"them",sender:"Frieda Flocke",text:"Bin angekommen! 😊"},
+        {date:"01.12.2026",time:"08:42",from:"them",sender:"Hilda Himmelsstern",text:"Ich auch!!!"},
+        {date:"01.12.2026",time:"09:12",from:"them",sender:"Erwin Eiszapfen",text:"Angekommen."},
+        {date:"01.12.2026",time:"17:32",from:"them",sender:"Bert Bastelbart",text:"Mir fehlen noch die Bestätigungen von Pickolo und Oskar."},
+        {date:"01.12.2026",time:"18:12",from:"them",sender:"Oskar Ohrenmütze",text:"Bin seit heute Morgen da. Sorry."},
+        {date:"01.12.2026",time:"18:14",from:"them",sender:"Gustav Glöckchen",text:"Pickolo hat es bestimmt wieder vergessen."},
+        {date:"01.12.2026",time:"18:15",from:"them",sender:"Bert Bastelbart",text:"Vermutlich."},
+
+        // 3. DEZEMBER 2026
+
+        {date:"03.12.2026",time:"10:32",from:"them",sender:"Frieda Flocke",text:"Hat eigentlich jemand was von Pickolo gehört?"},
+        {date:"03.12.2026",time:"10:34",from:"them",sender:"Wilma Winterstern",text:"Jetzt wo du es sagst. Hier ist es ungewöhnlich ruhig."},
+        {date:"03.12.2026",time:"10:35",from:"them",sender:"Gustav Glöckchen",text:"Genießt es."},
+        {date:"03.12.2026",time:"10:36",from:"them",sender:"Bert Bastelbart",text:"Die Direktion kümmert sich darum."},
+
+        // 6. DEZEMBER 2026
+
+        {date:"06.12.2026",time:"08:12",from:"them",sender:"Hilda Himmelsstern",text:"Einen schönen Nikolaustag euch allen! 🎅"},
+        {date:"06.12.2026",time:"08:14",from:"them",sender:"Frieda Flocke",text:"Danke! Euch auch ❤️"},
+        {date:"06.12.2026",time:"08:15",from:"them",sender:"Oskar Ohrenmütze",text:"Ist heute Nikolaus?"},
+
+        // 7. DEZEMBER 2026
+
+        {date:"07.12.2026",time:"17:32",from:"them",sender:"Frieda Flocke",text:"Ich mache mir langsam wirklich Sorgen um Pickolo."},
+        {date:"07.12.2026",time:"17:34",from:"them",sender:"Wilma Winterstern",text:"Er hat nicht mal an Nikolaus irgendwas geschrieben. Das ist echt komisch."},
+        {date:"07.12.2026",time:"17:36",from:"them",sender:"Gustav Glöckchen",text:"Okay. Langsam finde ich es auch merkwürdig."},
+        {date:"07.12.2026",time:"17:38",from:"them",sender:"Bert Bastelbart",text:"Sollte jemand Kontakt zu ihm haben, bitte umgehend bei mir melden."},
+
+        // 8. DEZEMBER 2026
+
+        {date:"08.12.2026",time:"09:12",from:"them",sender:"Frieda Flocke",text:"Hoffentlich geht es ihm gut. ❤️"}
+
+    ]
+}
 ];
 
