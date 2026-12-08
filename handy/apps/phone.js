@@ -268,7 +268,7 @@ registerApp("Telefon", function (content) {
                 <div class="ph-profile-name">${contact.name}</div>
                 <div class="ph-profile-number">${contact.number}</div>
                 ${contact.unknown
-                    ? '<div class="ph-unknown">Nicht gespeicherter Kontakt</div>'
+                    ? '<div class="ph-unknown">Anrufer-ID nicht verfügbar</div>'
                     : ""}
             </div>
 
