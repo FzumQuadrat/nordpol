@@ -1,1 +1,456 @@
 
+/* =========================================
+   POLIZEI NORDPOL – ERMITTLUNGSPORTAL
+   ========================================= */
+
+:root {
+    --police-red: #b3262d;
+    --police-blue: #1b2e43;
+    --police-grey: #64748b;
+
+    --background: #f0f2f5;
+    --surface: #ffffff;
+    --text: #243142;
+    --muted: #748091;
+    --border: #dce1e7;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+body {
+    margin: 0;
+    min-height: 100dvh;
+
+    display: flex;
+    flex-direction: column;
+
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--background);
+    color: var(--text);
+}
+
+button {
+    font: inherit;
+    cursor: pointer;
+}
+
+
+/* =========================================
+   HEADER UND POLIZEILOGO
+   ========================================= */
+
+.portal-header {
+    background: white;
+    box-shadow: 0 2px 8px #0000000d;
+}
+
+.police-brand {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 24px 32px;
+}
+
+.police-logo {
+    display: block;
+    width: 360px;
+    max-width: 100%;
+    height: auto;
+}
+
+.portal-label {
+    padding: 15px max(24px, calc((100% - 1136px) / 2));
+
+    background: var(--police-blue);
+    color: white;
+
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 0.6px;
+}
+
+
+/* =========================================
+   ERMITTLUNGSAKTE
+   ========================================= */
+
+.portal-main {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 32px;
+
+    flex: 1;
+}
+
+.breadcrumb {
+    color: var(--muted);
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1.3px;
+
+    margin-bottom: 16px;
+}
+
+h1 {
+    margin: 0 0 14px;
+    font-size: 32px;
+    color: var(--police-blue);
+}
+
+h2 {
+    color: var(--police-blue);
+}
+
+.case-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+
+    padding: 8px 12px;
+    border-radius: 5px;
+
+    background: #fff3dc;
+    color: #966018;
+
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.status-dot {
+    width: 8px;
+    height: 8px;
+
+    border-radius: 50%;
+    background: #d99124;
+
+    animation: status-pulse 2s infinite;
+}
+
+@keyframes status-pulse {
+    0%, 100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0.4;
+    }
+}
+
+
+/* =========================================
+   FALLINFORMATIONEN
+   ========================================= */
+
+.case-information {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+
+    margin: 28px 0 36px;
+
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+
+    overflow: hidden;
+}
+
+.case-information > div {
+    padding: 22px;
+}
+
+.case-information > div + div {
+    border-left: 1px solid var(--border);
+}
+
+.case-information small {
+    display: block;
+    margin-bottom: 8px;
+
+    font-size: 12px;
+    color: var(--muted);
+}
+
+.case-information strong {
+    display: block;
+    font-size: 15px;
+}
+
+
+/* =========================================
+   ASSERVATENLISTE
+   ========================================= */
+
+.evidence-section h2 {
+    font-size: 22px;
+    margin-bottom: 8px;
+}
+
+.evidence-section > p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.6;
+
+    margin-bottom: 24px;
+}
+
+#evidence-list {
+    display: grid;
+    gap: 14px;
+}
+
+.evidence-card {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+    width: 100%;
+    padding: 20px;
+
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+
+    text-align: left;
+    color: var(--text);
+
+    transition:
+        transform 0.2s,
+        box-shadow 0.2s,
+        border-color 0.2s;
+}
+
+.evidence-card:hover {
+    transform: translateY(-2px);
+    border-color: #9daaba;
+    box-shadow: 0 5px 16px #0000000c;
+}
+
+.evidence-card:active {
+    transform: translateY(0);
+}
+
+.evidence-card:focus-visible,
+#back-button:focus-visible {
+    outline: 3px solid #6c98c5;
+    outline-offset: 3px;
+}
+
+.evidence-thumbnail {
+    width: 120px;
+    height: 85px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #f0ede7;
+    border-radius: 5px;
+
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.evidence-thumbnail img {
+    width: 90%;
+    height: 90%;
+    object-fit: contain;
+}
+
+.evidence-information {
+    flex: 1;
+    min-width: 0;
+}
+
+.evidence-number {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: var(--muted);
+
+    margin-bottom: 7px;
+}
+
+.evidence-title {
+    font-size: 17px;
+    font-weight: 700;
+
+    margin-bottom: 7px;
+}
+
+.evidence-description {
+    font-size: 13px;
+    line-height: 1.5;
+    color: var(--muted);
+}
+
+.evidence-arrow {
+    font-size: 26px;
+    color: var(--muted);
+}
+
+.evidence-new {
+    display: inline-block;
+
+    margin-left: 8px;
+    padding: 3px 6px;
+
+    background: var(--police-red);
+    color: white;
+    border-radius: 3px;
+
+    font-size: 10px;
+    font-weight: bold;
+}
+
+
+/* =========================================
+   ASSERVATENBETRACHTER
+   ========================================= */
+
+.viewer-header {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+
+    margin-bottom: 22px;
+}
+
+#back-button {
+    align-self: flex-start;
+
+    padding: 10px 15px;
+
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 5px;
+
+    color: var(--police-blue);
+    font-size: 13px;
+    font-weight: 600;
+
+    transition: background 0.2s;
+}
+
+#back-button:hover {
+    background: #e6ebf0;
+}
+
+#evidence-id {
+    color: var(--muted);
+    font-size: 12px;
+    letter-spacing: 1.2px;
+    font-weight: bold;
+}
+
+#evidence-title {
+    margin: 7px 0 0;
+    font-size: 26px;
+}
+
+#viewer-content {
+    min-height: 400px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+
+/* =========================================
+   FOOTER
+   ========================================= */
+
+.portal-footer {
+    padding: 25px;
+
+    background: var(--police-blue);
+    color: #b9c4d1;
+
+    text-align: center;
+    font-size: 11px;
+    line-height: 1.8;
+}
+
+
+/* =========================================
+   SMARTPHONE-ANSICHT
+   ========================================= */
+
+@media (max-width: 650px) {
+
+    .police-brand {
+        padding: 18px 20px;
+    }
+
+    .police-logo {
+        width: 280px;
+    }
+
+    .portal-label {
+        padding: 12px 20px;
+        font-size: 13px;
+    }
+
+    .portal-main {
+        padding: 24px 16px;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+
+    .case-information {
+        grid-template-columns: 1fr;
+        margin: 22px 0 28px;
+    }
+
+    .case-information > div {
+        padding: 15px 18px;
+    }
+
+    .case-information > div + div {
+        border-left: none;
+        border-top: 1px solid var(--border);
+    }
+
+    .evidence-card {
+        padding: 14px;
+        gap: 12px;
+    }
+
+    .evidence-thumbnail {
+        width: 80px;
+        height: 65px;
+    }
+
+    .evidence-title {
+        font-size: 15px;
+    }
+
+    .evidence-description {
+        font-size: 12px;
+    }
+
+    #evidence-title {
+        font-size: 22px;
+    }
+
+    #viewer-content {
+        min-height: 350px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+}
+
