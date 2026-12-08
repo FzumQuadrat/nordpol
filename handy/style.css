@@ -2644,3 +2644,234 @@ button:focus-visible {
     font-size: 3cqw;
     text-align: center;
 }
+
+
+/* =========================================
+   GESCHENKEFÄNGER
+   ========================================= */
+
+.gc-game,
+.gc-game * {
+    box-sizing: border-box;
+}
+
+.gc-game {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+    padding: 3% 4%;
+    gap: 3cqw;
+    overflow-y: auto;
+    background:
+        radial-gradient(
+            ellipse at top,
+            #783b43,
+            transparent 75%
+        ),
+        #411f29;
+    color: #f7e8ce;
+    user-select: none;
+    -webkit-user-select: none;
+}
+
+
+/* PUNKTEANZEIGE */
+
+.gc-scoreboard {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    flex-shrink: 0;
+    padding: 3% 4%;
+    gap: 2cqw;
+    border: 1px solid #ffffff25;
+    border-radius: 3cqw;
+    background: #ffffff0c;
+}
+
+.gc-scoreboard > div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5cqw;
+}
+
+.gc-scoreboard small {
+    color: #e0c3bd;
+    font-size: 2.5cqw;
+    font-weight: 700;
+    letter-spacing: 0.2cqw;
+}
+
+.gc-scoreboard strong {
+    color: #f6e1b5;
+    font-size: 7cqw;
+    line-height: 1;
+    font-weight: 850;
+}
+
+.gc-scoreboard .gc-highscore {
+    color: #f5cf7a;
+}
+
+.gc-scoreboard .gc-lives {
+    color: #ff7777;
+    font-size: 5.5cqw;
+    letter-spacing: 0.5cqw;
+    white-space: nowrap;
+}
+
+.gc-pause {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 10cqw;
+    height: 10cqw;
+    flex-shrink: 0;
+    border: 1px solid #ffffff30;
+    border-radius: 3cqw;
+    background: #ffffff10;
+    color: #f7e8ce;
+    font-size: 5.5cqw;
+    font-weight: 800;
+}
+
+
+/* SPIELFELD */
+
+.gc-board {
+    position: relative;
+    flex-shrink: 0;
+    width: 100%;
+    aspect-ratio: 360 / 460;
+    overflow: hidden;
+    border: 2px solid #e3c9b0;
+    border-radius: 3cqw;
+    box-shadow:
+        0 0 0 3px #ffffff0b,
+        0 5px 15px #00000040;
+}
+
+.gc-canvas {
+    display: block;
+    width: 100%;
+    height: 100%;
+    touch-action: none;
+}
+
+
+/* START- UND PAUSENBILDSCHIRM */
+
+.gc-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: 5;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 3cqw;
+    padding: 6%;
+    background: #411f29e8;
+    backdrop-filter: blur(3px);
+    text-align: center;
+}
+
+.gc-overlay[hidden] {
+    display: none !important;
+}
+
+.gc-overlay-icon {
+    font-size: 22cqw;
+    line-height: 1.1;
+}
+
+.gc-overlay .gc-overlay-title {
+    margin: 0;
+    font-size: 6.5cqw;
+    font-weight: 850;
+    color: #f5dfb9;
+}
+
+.gc-overlay .gc-overlay-text {
+    margin: 0;
+    font-size: 3.8cqw;
+    line-height: 1.6;
+    color: #ead4cc;
+}
+
+.gc-start {
+    width: 85%;
+    padding: 4%;
+    margin-top: 3%;
+    border: none;
+    border-radius: 3cqw;
+    background: #b73c43;
+    color: #fff3dc;
+    font-size: 4.5cqw;
+    font-weight: 750;
+    box-shadow: 0 4px 0 #74282d;
+}
+
+.gc-start:active {
+    transform: translateY(3px);
+    box-shadow: 0 1px 0 #74282d;
+}
+
+
+/* STEUERUNG */
+
+.gc-controls {
+    display: flex;
+    width: 100%;
+    gap: 4cqw;
+    flex-shrink: 0;
+    justify-content: center;
+    touch-action: none;
+}
+
+.gc-controls button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 45%;
+    height: 14cqw;
+    padding: 0;
+    border: 1px solid #ffffff30;
+    border-radius: 3cqw;
+    background:
+        linear-gradient(
+            #9b4d55,
+            #72313c
+        );
+    color: #f5dfb9;
+    font-size: 7cqw;
+    font-weight: 800;
+    box-shadow: 0 3px 0 #2e141c;
+    touch-action: none;
+}
+
+.gc-controls button:active {
+    background: #bc656b;
+    transform: translateY(2px);
+    box-shadow: 0 1px 0 #2e141c;
+}
+
+.gc-hint {
+    flex-shrink: 0;
+    padding: 1%;
+    color: #c9a6a7;
+    font-size: 3cqw;
+    text-align: center;
+}
+
+
+/* ROTER APP-RAHMEN WÄHREND DES SPIELS */
+
+#appscreen:has(.gc-game) {
+    background: #411f29;
+}
