@@ -454,3 +454,297 @@ h2 {
     }
 }
 
+
+/* =========================================
+   INTERAKTIVER BRIEFBETRACHTER
+   ========================================= */
+
+.lv-app {
+    background: #30271f;
+    color: #f3ede4;
+
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.lv-topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+
+    padding: 18px 22px;
+
+    background: #251e18;
+    border-bottom: 1px solid #ffffff15;
+}
+
+.lv-evidence-label {
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    font-weight: bold;
+    color: #d3c4b1;
+}
+
+.lv-zoom-value {
+    font-size: 12px;
+    white-space: nowrap;
+    color: #d3c4b1;
+}
+
+
+/* =========================================
+   UNTERSUCHUNGSTISCH
+   ========================================= */
+
+.lv-viewport {
+    width: 100%;
+    max-height: 75dvh;
+    min-height: 300px;
+
+    overflow: auto;
+
+    background:
+        radial-gradient(
+            ellipse at center,
+            #927557 0%,
+            #66503c 65%,
+            #49382a 100%
+        );
+
+    scrollbar-color: #b19b82 #49382a;
+}
+
+.lv-stage {
+    min-height: 400px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 45px 30px;
+
+    perspective: 1400px;
+}
+
+.lv-object {
+    width: 100%;
+    max-width: 760px;
+
+    position: relative;
+
+    transform-origin: center;
+    transform-style: preserve-3d;
+}
+
+.lv-evidence-image {
+    display: block;
+
+    width: 100%;
+    height: auto;
+
+    object-fit: contain;
+
+    user-select: none;
+
+    filter: drop-shadow(
+        5px 12px 12px #00000045
+    );
+}
+
+.lv-object[data-state="letter-folded"] {
+    max-width: 650px;
+}
+
+
+/* =========================================
+   BRIEFPAPIER
+   ========================================= */
+
+.lv-paper {
+    width: 100%;
+    min-height: 1050px;
+
+    background-color: #f4e7ca;
+
+    background-size: 100% 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    box-shadow: 5px 12px 20px #00000045;
+
+    container-type: inline-size;
+}
+
+.lv-paper-text {
+    padding: 15% 11% 13%;
+
+    font-family:
+        "Caveat",
+        "Segoe Print",
+        cursive;
+
+    font-size: 3.5cqw;
+    font-weight: 500;
+    line-height: 1.15;
+
+    color: #263d64;
+
+    overflow-wrap: break-word;
+}
+
+.lv-paper-text p {
+    margin: 0 0 0.8em;
+}
+
+.lv-paper-text strong {
+    font-weight: 700;
+}
+
+.letter-date {
+    text-align: right;
+    margin-bottom: 1.2em;
+}
+
+.letter-signature {
+    font-size: 1.5em;
+    font-weight: 700;
+
+    transform: rotate(-3deg);
+
+    margin: 1em 0 !important;
+}
+
+
+/* =========================================
+   BEDIENELEMENTE
+   ========================================= */
+
+.lv-status {
+    padding: 20px 15px 12px;
+
+    text-align: center;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.lv-actions {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+
+    padding: 8px 18px 18px;
+}
+
+.lv-action-button {
+    padding: 12px 18px;
+
+    border: 1px solid #d5c3a7;
+    border-radius: 6px;
+
+    background: #e8dcc8;
+    color: #382d22;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    transition: background 0.2s;
+}
+
+.lv-action-button:hover {
+    background: #fff3de;
+}
+
+.lv-tools {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+
+    padding: 15px;
+
+    border-top: 1px solid #ffffff15;
+}
+
+.lv-tools button {
+    min-width: 44px;
+    min-height: 40px;
+
+    padding: 8px 14px;
+
+    border: 1px solid #ffffff30;
+    border-radius: 5px;
+
+    background: #ffffff0d;
+    color: #f3ede4;
+
+    font-size: 15px;
+}
+
+.lv-tools button:hover {
+    background: #ffffff25;
+}
+
+.lv-app button:disabled {
+    opacity: 0.45;
+    cursor: default;
+}
+
+.lv-app button:focus-visible {
+    outline: 3px solid #e8dcc8;
+    outline-offset: 3px;
+}
+
+.lv-hint {
+    padding: 0 20px 22px;
+
+    text-align: center;
+    font-size: 12px;
+    line-height: 1.5;
+
+    color: #b9aa97;
+}
+
+
+/* =========================================
+   MOBILE ANSICHT
+   ========================================= */
+
+@media (max-width: 650px) {
+
+    .lv-topbar {
+        padding: 14px 12px;
+    }
+
+    .lv-evidence-label {
+        font-size: 9px;
+        letter-spacing: 0.7px;
+    }
+
+    .lv-stage {
+        min-height: 280px;
+        padding: 30px 12px;
+    }
+
+    .lv-paper {
+        min-height: 0;
+        aspect-ratio: 1 / 1.55;
+    }
+
+    .lv-paper-text {
+        padding: 15% 11% 13%;
+    }
+
+    .lv-action-button {
+        font-size: 12px;
+        padding: 11px 13px;
+    }
+
+    .lv-status {
+        font-size: 13px;
+    }
+
+    .lv-hint {
+        font-size: 11px;
+    }
+}
