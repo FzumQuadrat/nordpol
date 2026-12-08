@@ -1921,3 +1921,480 @@ button:focus-visible {
     font-size: 4cqw;
     font-weight: 600;
 }
+
+
+/* =========================================
+   WICHTELARCADE
+   ========================================= */
+
+#appscreen:has(.ga-app) {
+    background: #102b24;
+}
+
+#appscreen:has(.ga-app) .app-header h2 {
+    display: none;
+}
+
+#appscreen:has(.ga-app) .app-header button {
+    color: #f5dfb9;
+}
+
+.screen:has(.ga-app) .status-bar {
+    color: #ffffff;
+}
+
+.screen:has(.ga-app) #home-indicator {
+    background: #ffffff;
+}
+
+#app-content:has(.ga-app) {
+    padding: 0;
+    overflow: hidden;
+}
+
+.ga-app,
+.ga-app * {
+    box-sizing: border-box;
+}
+
+.ga-app {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+    color: #f7e8ce;
+    background:
+        radial-gradient(
+            ellipse at top,
+            #295443,
+            transparent 65%
+        ),
+        #102b24;
+}
+
+.ga-app button {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.ga-app h1,
+.ga-app h2,
+.ga-app h3,
+.ga-app p {
+    margin: 0;
+}
+
+/* KOPFBEREICH */
+
+.ga-header {
+    flex-shrink: 0;
+    text-align: center;
+    padding: 2% 4% 5%;
+}
+
+.ga-logo {
+    font-size: 10cqw;
+    line-height: 1.2;
+}
+
+.ga-header h1 {
+    font-size: 7.5cqw;
+    font-weight: 850;
+    color: #f5dfb9;
+    letter-spacing: -0.2cqw;
+}
+
+.ga-header p {
+    margin-top: 1%;
+    font-size: 3.2cqw;
+    color: #b6c8b7;
+}
+
+/* HAUPTBEREICH */
+
+.ga-main {
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+    padding: 3% 5%;
+    scrollbar-width: none;
+}
+
+.ga-main::-webkit-scrollbar {
+    display: none;
+}
+
+.ga-profile {
+    display: flex;
+    align-items: center;
+    gap: 3cqw;
+    padding: 3%;
+    margin-bottom: 5%;
+    background: #ffffff0c;
+    border: 1px solid #ffffff15;
+    border-radius: 3cqw;
+}
+
+.ga-profile img {
+    width: 12cqw;
+    height: 12cqw;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.ga-profile strong {
+    font-size: 4.2cqw;
+}
+
+.ga-profile small {
+    display: block;
+    margin-top: 1cqw;
+    color: #b6c8b7;
+    font-size: 3cqw;
+}
+
+.ga-profile-trophy {
+    margin-left: auto;
+    font-size: 6cqw;
+}
+
+.ga-app .ga-section-title {
+    margin: 3% 0 4%;
+    font-size: 4.8cqw;
+    font-weight: 750;
+}
+
+/* SPIELBANNER */
+
+.ga-game-card {
+    display: block;
+    width: 100%;
+    padding: 0;
+    margin-bottom: 4%;
+    border: 1px solid #ffffff25;
+    border-radius: 3.5cqw;
+    background: #ffffff0a;
+    overflow: hidden;
+    text-align: left;
+    color: #f7e8ce;
+}
+
+.ga-game-card:active {
+    transform: scale(0.98);
+}
+
+.ga-banner {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 3 / 1;
+    overflow: hidden;
+    border-radius: 3cqw;
+}
+
+.ga-game-card .ga-banner {
+    border-radius: 0;
+}
+
+.ga-banner img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.ga-banner-fallback {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5cqw;
+    height: 100%;
+    padding: 5%;
+}
+
+.ga-banner-fallback span {
+    font-size: 14cqw;
+}
+
+.ga-banner-fallback strong {
+    font-size: 6cqw;
+    font-weight: 850;
+    text-align: center;
+}
+
+.ga-game-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 3% 4%;
+    font-size: 3.3cqw;
+}
+
+.ga-game-footer span {
+    color: #c5d2c4;
+}
+
+.ga-game-footer strong {
+    color: #f7dfb0;
+}
+
+/* NAVIGATION */
+
+.ga-nav {
+    display: flex;
+    flex-shrink: 0;
+    justify-content: space-around;
+    padding: 2% 4%;
+    border-top: 1px solid #ffffff18;
+    background: #102b24;
+}
+
+.ga-nav button {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1cqw;
+    width: 45%;
+    padding: 2%;
+    border: none;
+    border-radius: 2.5cqw;
+    background: transparent;
+    color: #8ca497;
+    font-size: 3.1cqw;
+}
+
+.ga-nav button span {
+    font-size: 6cqw;
+}
+
+.ga-nav button.active {
+    color: #f5dfb9;
+    background: #ffffff0d;
+}
+
+.ga-back {
+    flex-shrink: 0;
+    padding: 3% 5%;
+    border: none;
+    background: transparent;
+    color: #f5dfb9;
+    text-align: left;
+    font-size: 4cqw;
+}
+
+/* SPIELMENÜ */
+
+.ga-app .ga-game-title {
+    margin: 6% 0;
+    text-align: center;
+    font-size: 7cqw;
+    font-weight: 850;
+}
+
+.ga-record {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2cqw;
+    padding: 5%;
+    margin-bottom: 5%;
+    background: #ffffff0c;
+    border: 1px solid #ffffff20;
+    border-radius: 3cqw;
+}
+
+.ga-record span {
+    font-size: 3.6cqw;
+    color: #c9d5c7;
+}
+
+.ga-record strong {
+    font-size: 10cqw;
+    color: #f5cf7a;
+}
+
+.ga-instructions {
+    padding: 5%;
+    margin-bottom: 5%;
+    border-radius: 3cqw;
+    background: #ffffff08;
+}
+
+.ga-instructions h3 {
+    margin-bottom: 2%;
+    font-size: 4.5cqw;
+}
+
+.ga-instructions p {
+    margin-bottom: 5%;
+    color: #d3ddd0;
+    font-size: 3.8cqw;
+    line-height: 1.5;
+}
+
+.ga-instructions p:last-child {
+    margin-bottom: 0;
+}
+
+.ga-primary,
+.ga-secondary {
+    display: block;
+    width: 100%;
+    padding: 5%;
+    margin-bottom: 3%;
+    border-radius: 3cqw;
+    font-size: 4.5cqw;
+    font-weight: 750;
+}
+
+.ga-primary {
+    border: none;
+    background: #b73c43;
+    color: #fff3dc;
+    box-shadow: 0 3px 0 #74282d;
+}
+
+.ga-secondary {
+    border: 1px solid #ffffff30;
+    background: #ffffff0a;
+    color: #f7e8ce;
+}
+
+/* BESTENLISTEN */
+
+.ga-ranking-block {
+    margin-bottom: 7%;
+}
+
+.ga-ranking-block h3 {
+    margin-bottom: 3%;
+    font-size: 4.7cqw;
+}
+
+.ga-ranking-table {
+    overflow: hidden;
+    border: 1px solid #ffffff15;
+    border-radius: 3cqw;
+    background: #ffffff08;
+}
+
+.ga-ranking-row {
+    display: flex;
+    align-items: center;
+    gap: 2cqw;
+    padding: 4%;
+    border-bottom: 1px solid #ffffff10;
+    font-size: 3.5cqw;
+}
+
+.ga-ranking-row:last-child {
+    border-bottom: none;
+}
+
+.ga-rank {
+    width: 7cqw;
+    flex-shrink: 0;
+    text-align: center;
+    font-size: 4.5cqw;
+}
+
+.ga-player {
+    flex: 1;
+}
+
+.ga-ranking-row strong {
+    color: #f5cf7a;
+}
+
+.ga-ranking-own {
+    background: #ffffff12;
+    color: #c1e49a;
+}
+
+/* SPIELFLÄCHE */
+
+.ga-play-area {
+    flex: 1;
+    min-height: 0;
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+    touch-action: none;
+}
+
+/* GAME OVER */
+
+.ga-gameover {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+}
+
+.ga-gameover-emoji {
+    font-size: 20cqw;
+    margin-bottom: 5%;
+}
+
+.ga-gameover h1 {
+    font-size: 8cqw;
+}
+
+.ga-final-score {
+    margin-top: 5%;
+    font-size: 20cqw;
+    font-weight: 850;
+    color: #f5cf7a;
+}
+
+.ga-gameover p {
+    margin-bottom: 7%;
+    color: #c5d2c4;
+}
+
+/* KTU-HINWEIS */
+
+.ga-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: 50;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #00000088;
+}
+
+.ga-dialog {
+    width: 82%;
+    overflow: hidden;
+    padding-top: 5%;
+    border-radius: 4cqw;
+    background: #f5f0e7;
+    color: #242424;
+    text-align: center;
+}
+
+.ga-dialog strong {
+    display: block;
+    padding: 0 5%;
+    font-size: 4.5cqw;
+}
+
+.ga-dialog p {
+    padding: 5%;
+    font-size: 3.6cqw;
+    line-height: 1.5;
+}
+
+.ga-dialog button {
+    width: 100%;
+    padding: 5%;
+    border: none;
+    border-top: 1px solid #cccccc;
+    background: transparent;
+    color: #245b39;
+    font-size: 4.5cqw;
+    font-weight: 700;
+}
