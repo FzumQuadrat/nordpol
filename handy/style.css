@@ -1146,3 +1146,475 @@ button:focus-visible {
 #appscreen:has(.wc-conversation) .app-header h2 {
     display: none;
 }
+
+/* =========================================
+   PICKOLOS TELEFON-APP
+   ========================================= */
+
+#appscreen:has(.ph-app) {
+    background: #ffffff;
+}
+
+#appscreen:has(.ph-app) .app-header h2 {
+    display: none;
+}
+
+#app-content:has(.ph-app) {
+    padding: 0;
+    overflow: hidden;
+}
+
+.ph-app,
+.ph-app * {
+    box-sizing: border-box;
+}
+
+.ph-app {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+    background: #ffffff;
+    color: #171717;
+    font-family: inherit;
+}
+
+.ph-app button {
+    font-family: inherit;
+    cursor: pointer;
+    border: none;
+    background: none;
+    color: inherit;
+    padding: 0;
+}
+
+.ph-main {
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+    scrollbar-width: none;
+}
+
+.ph-main::-webkit-scrollbar {
+    display: none;
+}
+
+/* ÜBERSCHRIFT */
+
+.ph-heading {
+    font-size: 8cqw;
+    font-weight: 750;
+    letter-spacing: -0.3cqw;
+    padding: 3% 5%;
+}
+
+/* FILTER */
+
+.ph-filter {
+    display: flex;
+    margin: 1% 5% 4%;
+    padding: 1%;
+    border-radius: 2cqw;
+    background: #e9e9ee;
+}
+
+.ph-filter button {
+    flex: 1;
+    padding: 2%;
+    border-radius: 1.6cqw;
+    font-size: 3.6cqw;
+    font-weight: 500;
+}
+
+.ph-filter button.active {
+    background: #ffffff;
+    box-shadow: 0 1px 4px #00000018;
+}
+
+/* SUCHE */
+
+.ph-search {
+    display: block;
+    width: 90%;
+    margin: 0 5% 3%;
+    padding: 3%;
+    border: none;
+    border-radius: 2.5cqw;
+    outline: none;
+    background: #ededf0;
+    color: #222222;
+    font-family: inherit;
+    font-size: 3.7cqw;
+}
+
+/* DATUM */
+
+.ph-date {
+    padding: 2.5% 5%;
+    background: #f5f5f7;
+    color: #777780;
+    font-size: 3.2cqw;
+    font-weight: 600;
+}
+
+/* ANRUFLISTE */
+
+.ph-call-row,
+.ph-contact-row {
+    display: flex;
+    align-items: center;
+    gap: 2.5cqw;
+    padding: 3% 4%;
+    min-height: 15cqw;
+    border-bottom: 1px solid #eeeeee;
+    cursor: pointer;
+}
+
+.ph-avatar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 10.5cqw;
+    height: 10.5cqw;
+    flex-shrink: 0;
+    border-radius: 50%;
+    overflow: hidden;
+    background: #e4e5e9;
+    color: #888892;
+    font-size: 5cqw;
+    font-weight: 600;
+}
+
+.ph-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.ph-call-text {
+    flex: 1;
+    min-width: 0;
+}
+
+.ph-call-name {
+    font-size: 4cqw;
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+
+.ph-call-type {
+    margin-top: 0.6cqw;
+    font-size: 3cqw;
+    color: #85858d;
+}
+
+.ph-call-time {
+    font-size: 3.2cqw;
+    color: #85858d;
+    flex-shrink: 0;
+}
+
+.ph-app .missed {
+    color: #e53935;
+}
+
+.ph-app .ph-info {
+    color: #007aff;
+    font-size: 6cqw;
+    flex-shrink: 0;
+    padding: 0.5cqw;
+}
+
+.ph-chevron {
+    color: #aaaaaa;
+    font-size: 6cqw;
+}
+
+/* NAVIGATION UNTEN */
+
+.ph-nav {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-shrink: 0;
+    padding: 2.5% 1%;
+    border-top: 1px solid #dddddd;
+    background: #fafafa;
+}
+
+.ph-app .ph-nav-button {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.7cqw;
+    width: 20%;
+    font-size: 2.4cqw;
+    color: #9999a0;
+}
+
+.ph-nav-icon {
+    font-size: 6.5cqw;
+    line-height: 1.1;
+}
+
+.ph-app .ph-nav-button.active {
+    color: #007aff;
+}
+
+/* DETAILANSICHT */
+
+.ph-app .ph-back {
+    padding: 3% 5%;
+    color: #007aff;
+    font-size: 4cqw;
+}
+
+.ph-profile {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 5%;
+    text-align: center;
+}
+
+.ph-profile .ph-avatar {
+    width: 25cqw;
+    height: 25cqw;
+    font-size: 12cqw;
+}
+
+.ph-profile-name {
+    margin-top: 4%;
+    font-size: 6cqw;
+    font-weight: 700;
+}
+
+.ph-profile-number {
+    margin-top: 2%;
+    font-size: 4cqw;
+    color: #777780;
+}
+
+.ph-unknown {
+    margin-top: 2%;
+    font-size: 3cqw;
+    color: #888888;
+}
+
+.ph-actions {
+    display: flex;
+    justify-content: center;
+    margin: 0 5% 5%;
+}
+
+.ph-app .ph-action-call {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1cqw;
+    background: #f0f5ff;
+    color: #007aff;
+    border-radius: 3cqw;
+    padding: 3% 10%;
+    font-size: 3.5cqw;
+}
+
+.ph-action-call span {
+    font-size: 7cqw;
+}
+
+.ph-section {
+    margin: 3% 5% 6%;
+    border-radius: 3cqw;
+    overflow: hidden;
+    background: #f5f5f7;
+}
+
+.ph-section-title {
+    padding: 4%;
+    font-size: 3.6cqw;
+    font-weight: 650;
+    color: #666670;
+}
+
+.ph-detail-row,
+.ph-history-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2cqw;
+    padding: 4%;
+    border-top: 1px solid #e4e4e8;
+    font-size: 3.5cqw;
+}
+
+.ph-detail-row strong {
+    font-weight: 500;
+    text-align: right;
+}
+
+.ph-history-row {
+    cursor: pointer;
+}
+
+.ph-history-row strong {
+    font-size: 3.5cqw;
+    font-weight: 500;
+}
+
+.ph-history-row > span {
+    flex-shrink: 0;
+    color: #777780;
+    font-size: 3cqw;
+}
+
+.ph-app .ph-show-history {
+    display: block;
+    width: 90%;
+    margin: 5%;
+    padding: 4%;
+    border-radius: 3cqw;
+    background: #f0f5ff;
+    color: #007aff;
+    font-size: 3.7cqw;
+}
+
+/* ZIFFERNBLOCK */
+
+.ph-dial-display {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 17cqw;
+    padding: 3%;
+    font-size: 7cqw;
+    overflow-wrap: anywhere;
+    text-align: center;
+}
+
+.ph-keypad {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 4cqw;
+    width: 80%;
+    margin: 0 auto;
+    justify-items: center;
+}
+
+.ph-app .ph-key {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 20cqw;
+    height: 20cqw;
+    border-radius: 50%;
+    background: #e9e9ed;
+}
+
+.ph-key span {
+    font-size: 8cqw;
+    line-height: 1.1;
+}
+
+.ph-key small {
+    font-size: 2.5cqw;
+    font-weight: 600;
+    letter-spacing: 0.5cqw;
+}
+
+.ph-app .ph-key:active {
+    background: #ccccd2;
+}
+
+.ph-dial-actions {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    align-items: center;
+    justify-items: center;
+    width: 80%;
+    margin: 5% auto;
+}
+
+.ph-app .ph-dial-call {
+    width: 18cqw;
+    height: 18cqw;
+    border-radius: 50%;
+    background: #30c759;
+    color: white;
+    font-size: 9cqw;
+}
+
+.ph-app .ph-delete {
+    font-size: 7cqw;
+    color: #888888;
+}
+
+/* LEERE ANSICHTEN */
+
+.ph-empty {
+    padding: 15% 8%;
+    text-align: center;
+    color: #888890;
+    font-size: 3.8cqw;
+    line-height: 1.5;
+}
+
+.ph-empty-icon {
+    font-size: 15cqw;
+    margin-bottom: 5%;
+}
+
+.ph-empty strong {
+    color: #333333;
+}
+
+/* KTU-SPERRHINWEIS */
+
+.ph-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: 50;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #00000055;
+}
+
+.ph-dialog {
+    width: 80%;
+    overflow: hidden;
+    border-radius: 4cqw;
+    background: #f7f7fa;
+    text-align: center;
+    padding-top: 5%;
+}
+
+.ph-dialog strong {
+    display: block;
+    padding: 0 5%;
+    font-size: 4.5cqw;
+}
+
+.ph-dialog p {
+    padding: 0 6%;
+    font-size: 3.5cqw;
+    line-height: 1.4;
+}
+
+.ph-dialog .ph-case-number {
+    font-size: 3cqw;
+    color: #888888;
+}
+
+.ph-dialog button {
+    width: 100%;
+    padding: 5%;
+    border-top: 1px solid #cccccc;
+    color: #007aff;
+    font-size: 4cqw;
+    font-weight: 600;
+}
