@@ -1,1 +1,118 @@
 
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ermittlungsportal | Polizei Nordpol</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <script defer src="data/letters.js"></script>
+    <script defer src="viewers/letter.js"></script>
+    <script defer src="script.js"></script>
+</head>
+
+<body>
+
+    <header class="portal-header">
+
+        <div class="police-brand">
+            <div class="brand-name">
+                <span class="police">POLIZEI</span>
+                <span class="northpole">NORDPOL</span>
+            </div>
+
+            <div class="department">
+                Dezernat für besondere Weihnachtsangelegenheiten
+            </div>
+        </div>
+
+        <div class="portal-label">
+            Digitales Ermittlungsportal
+        </div>
+
+    </header>
+
+    <main class="portal-main">
+
+        <section id="case-overview">
+
+            <div class="breadcrumb">
+                Ermittlungsakten / WKP-2026-2412-P
+            </div>
+
+            <h1>Vermisstenfall Pickolo</h1>
+
+            <div class="case-status">
+                <span class="status-dot"></span>
+                Ermittlungen laufen
+            </div>
+
+            <div class="case-information">
+                <div>
+                    <small>Sonderermittlerin</small>
+                    <strong>Johanna Steuper</strong>
+                </div>
+
+                <div>
+                    <small>Ermittlungsleitung</small>
+                    <strong>Klaus Klingelbart</strong>
+                </div>
+
+                <div>
+                    <small>Aktenzeichen</small>
+                    <strong>WKP-2026-2412-P</strong>
+                </div>
+            </div>
+
+            <section class="evidence-section">
+
+                <h2>Freigegebene Asservate</h2>
+
+                <p>
+                    Die nachfolgenden Beweismittel wurden
+                    zur eigenständigen Untersuchung freigegeben.
+                </p>
+
+                <div id="evidence-list"></div>
+
+            </section>
+
+        </section>
+
+        <section id="evidence-viewer" hidden>
+
+            <div class="viewer-header">
+
+                <button id="back-button" type="button">
+                    ← Zur Ermittlungsakte
+                </button>
+
+                <div>
+                    <small id="evidence-id"></small>
+                    <h2 id="evidence-title"></h2>
+                </div>
+
+            </div>
+
+            <div id="viewer-content"></div>
+
+        </section>
+
+    </main>
+
+    <footer class="portal-footer">
+        Wichtelpolizeidirektion Nordpol
+        <br>
+        Vertraulich – Nur für autorisierte Ermittler
+    </footer>
+
+</body>
+</html>
+
