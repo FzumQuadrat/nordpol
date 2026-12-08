@@ -376,34 +376,81 @@ const wichtelChats = [
     ]
 },
     {
-        id: "weihnachtsmann",
-        name: "Weihnachtsmann",
-        avatar: "assets/contacts/weihnachtsmann.png",
-        emoji: "🎅",
-        color: "#eac5c5",
-        status: "Beschäftigt",
-        unread: 0,
-        messages: [
-            {
-                date: "24.11.2026",
-                time: "08:00",
-                from: "me",
-                text: "Hallo Weihnachtsmann!"
-            },
-            {
-                date: "24.11.2026",
-                time: "08:01",
-                from: "me",
-                text: "Bald ist Weihnachten!!!"
-            },
-            {
-                date: "24.11.2026",
-                time: "12:45",
-                from: "them",
-                text: "Das weiß ich, Pickolo."
-            }
-        ]
-    },
+    id: "weihnachtsmann",
+    name: "Weihnachtsmann",
+    avatar: "assets/contacts/weihnachtsmann.png",
+    emoji: "🎅",
+    color: "#eac5c5",
+    status: "Beschäftigt",
+    unread: 0,
+    messages: [
+
+        // NOVEMBER 2025 – Der neue Job
+
+        {date:"25.11.2025",time:"18:12",from:"me",text:"HALLO WEIHNACHTSMANN!!! 🎅❤️"},
+        {date:"25.11.2025",time:"18:12",from:"me",text:"ICH BIN JETZT AUCH WICHTEL"},
+        {date:"25.11.2025",time:"18:13",from:"me",text:"Also wir sind jetzt Kollegen!!!"},
+        {date:"25.11.2025",time:"18:14",from:"me",text:"Hier ist übrigens Pickolo"},
+        {date:"25.11.2025",time:"18:14",from:"me",text:"Die Gurke"},
+
+        {date:"28.11.2025",time:"14:32",from:"me",text:"Hallo Kollege!!!"},
+        {date:"28.11.2025",time:"14:33",from:"me",text:"Wollen wir mal zusammen Mittagessen?"},
+        {date:"28.11.2025",time:"14:34",from:"me",text:"Ich hab ein Brot dabei"},
+        {date:"28.11.2025",time:"14:35",from:"me",text:"Also ein halbes"},
+        {date:"28.11.2025",time:"14:38",from:"me",text:"Jetzt nicht mehr"},
+
+        // DEZEMBER 2025 – Wichtige berufliche Fragen
+
+        {date:"03.12.2025",time:"10:32",from:"me",text:"Du Weihnachtsmann?"},
+        {date:"03.12.2025",time:"10:33",from:"me",text:"Bekommen Weihnachtswichtel eigentlich auch Weihnachtsgeschenke?"},
+        {date:"03.12.2025",time:"10:34",from:"me",text:"Und wer bringt dir deine Geschenke?"},
+        {date:"03.12.2025",time:"10:35",from:"me",text:"Gibt es noch einen Weihnachtsmann für Weihnachtsmänner?"},
+
+        {date:"06.12.2025",time:"08:12",from:"me",text:"ALLES GUTE ZUM GEBURTSTAG!!!"},
+        {date:"06.12.2025",time:"08:14",from:"me",text:"Ach nee das ist der Nikolaus"},
+        {date:"06.12.2025",time:"08:14",from:"me",text:"Sorry"},
+
+        {date:"24.12.2025",time:"07:32",from:"me",text:"FROHE WEIHNACHTEN CHEF!!! 🎄"},
+        {date:"24.12.2025",time:"07:33",from:"me",text:"Viel Spaß beim Fliegen!!!"},
+        {date:"24.12.2025",time:"07:34",from:"me",text:"Kannst du mich nächstes Jahr mitnehmen?"},
+
+        // JANUAR 2026
+
+        {date:"01.01.2026",time:"00:02",from:"me",text:"FROHES NEUES JAHR BESTER FREUND!!! ❤️"},
+
+        // FEBRUAR 2026
+
+        {date:"14.02.2026",time:"09:32",from:"me",text:"Alles Gute zum Valentinstag 🌹"},
+
+        // JUNI 2026
+
+        {date:"18.06.2026",time:"14:32",from:"me",text:"Trägst du im Sommer eigentlich auch den dicken Mantel?"},
+        {date:"18.06.2026",time:"14:33",from:"me",text:"Schwitzt du dann nicht?"},
+        {date:"18.06.2026",time:"14:35",from:"me",text:"Oder hast du einen Sommerweihnachtsmannmantel?"},
+
+        // SEPTEMBER 2026
+
+        {date:"12.09.2026",time:"10:32",from:"me",text:"NUR NOCH 103 TAGE BIS WEIHNACHTEN!!!"},
+        {date:"12.09.2026",time:"10:33",from:"me",text:"Falls du das vergessen hast"},
+
+        // NOVEMBER 2026 – Die erste Antwort
+
+        {date:"23.11.2026",time:"16:32",from:"me",text:"WEIHNACHTSMANN!!!"},
+        {date:"23.11.2026",time:"16:33",from:"me",text:"Ich hab eine Idee!!!"},
+        {date:"23.11.2026",time:"16:34",from:"me",text:"Kann ich dieses Jahr deinen Schlitten fahren?"},
+        {date:"23.11.2026",time:"16:35",from:"them",text:"Nein."},
+        {date:"23.11.2026",time:"16:35",from:"me",text:"DU HAST MIR GEANTWORTET 😍😍😍"},
+        {date:"23.11.2026",time:"16:36",from:"me",text:"ICH WUSSTE DASS WIR FREUNDE SIND"},
+        {date:"23.11.2026",time:"16:37",from:"me",text:"Das ist der schönste Tag meines Lebens ❤️"},
+
+        // 29. NOVEMBER 2026 – Erster Advent
+
+        {date:"29.11.2026",time:"09:32",from:"me",text:"Schönen ersten Advent mein Freund!!! 🕯️"},
+        {date:"29.11.2026",time:"09:33",from:"me",text:"Ich freu mich schon so auf Johanna!!!"},
+        {date:"29.11.2026",time:"09:34",from:"me",text:"Dieses Jahr wird das beste Weihnachten überhaupt ❤️"}
+
+    ]
+},
     {
         id: "pickolo",
         name: "Pickolo (Du)",
