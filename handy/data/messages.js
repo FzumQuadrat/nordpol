@@ -254,34 +254,127 @@ const wichtelChats = [
     ]
 },
     {
-        id: "ruediger",
-        name: "Rüdiger Rotnase",
-        avatar: "assets/contacts/ruediger.png",
-        emoji: "🦌",
-        color: "#d5bba5",
-        status: "",
-        unread: 0,
-        messages: [
-            {
-                date: "25.11.2026",
-                time: "16:12",
-                from: "me",
-                text: "Hallo Rüdiger! 🎄"
-            },
-            {
-                date: "25.11.2026",
-                time: "16:14",
-                from: "me",
-                text: "Magst du eigentlich Plätzchen?"
-            },
-            {
-                date: "25.11.2026",
-                time: "18:30",
-                from: "them",
-                text: "Was willst du?"
-            }
-        ]
-    },
+    id: "ruediger",
+    name: "Rüdiger Rotnase",
+    avatar: "assets/contacts/ruediger.png",
+    emoji: "🦌",
+    color: "#d5bba5",
+    status: "",
+    unread: 0,
+    messages: [
+
+        // SEPTEMBER 2024 – Erste Kontaktaufnahme nach dem Unfall
+
+        {date:"12.09.2024",time:"14:32",from:"me",text:"Hallo Rüdiger!!!"},
+        {date:"12.09.2024",time:"14:33",from:"me",text:"Ich hab deine Nummer von Gustav bekommen"},
+        {date:"12.09.2024",time:"14:34",from:"me",text:"Ich wollte mich nochmal entschuldigen für das was passiert ist 😔"},
+        {date:"12.09.2024",time:"14:35",from:"me",text:"Das wollte ich wirklich nicht"},
+
+        {date:"12.09.2024",time:"16:42",from:"them",text:"Du hast echt die Frechheit mir zu schreiben?"},
+        {date:"12.09.2024",time:"16:42",from:"them",text:"DU BIST SCHULD."},
+        {date:"12.09.2024",time:"16:43",from:"them",text:"An allem."},
+        {date:"12.09.2024",time:"16:43",from:"them",text:"Das ist alles nur wegen dir passiert."},
+        {date:"12.09.2024",time:"16:44",from:"me",text:"Es tut mir wirklich leid 😢"},
+        {date:"12.09.2024",time:"16:44",from:"them",text:"Was soll ich mit deiner Entschuldigung anfangen?!"},
+        {date:"12.09.2024",time:"16:45",from:"them",text:"Davon wird auch nichts mehr so wie vorher."},
+        {date:"12.09.2024",time:"16:45",from:"them",text:"Du hast mir ALLES kaputt gemacht."},
+        {date:"12.09.2024",time:"16:46",from:"me",text:"Kann ich das irgendwie wieder gut machen?"},
+        {date:"12.09.2024",time:"16:46",from:"them",text:"NEIN"},
+        {date:"12.09.2024",time:"16:47",from:"them",text:"Ich hasse dich."},
+        {date:"12.09.2024",time:"16:47",from:"them",text:"Lass mich einfach in Ruhe."},
+        {date:"12.09.2024",time:"16:49",from:"me",text:"Okay 😔"},
+        {date:"12.09.2024",time:"16:52",from:"me",text:"Gute Besserung trotzdem ❤️"},
+
+        // Erneuter Kontaktversuch
+
+        {date:"28.09.2024",time:"10:12",from:"me",text:"Hallo Rüdiger wie geht es dir mittlerweile?"},
+        {date:"28.09.2024",time:"10:13",from:"me",text:"Schon besser?"},
+        {date:"28.09.2024",time:"12:32",from:"them",text:"Was genau hast du an LASS MICH IN RUHE nicht verstanden?"},
+        {date:"28.09.2024",time:"12:34",from:"me",text:"Oh stimmt"},
+        {date:"28.09.2024",time:"12:34",from:"me",text:"Hab ich vergessen 😔"},
+
+        // OKTOBER 2024
+
+        {date:"17.10.2024",time:"17:32",from:"me",text:"Hallo Rüdiger!"},
+        {date:"17.10.2024",time:"17:33",from:"me",text:"Kann ich dich mal besuchen kommen?"},
+        {date:"17.10.2024",time:"19:12",from:"them",text:"Nein."},
+        {date:"17.10.2024",time:"19:13",from:"me",text:"Okay vielleicht ein anderes Mal 😊"},
+
+        // WEIHNACHTEN 2024
+
+        {date:"24.12.2024",time:"09:32",from:"me",text:"FROHE WEIHNACHTEN RÜDIGER 🎄❤️"},
+        {date:"24.12.2024",time:"09:33",from:"me",text:"Ich hoffe du hast einen ganz tollen Tag!!!"},
+        {date:"24.12.2024",time:"11:42",from:"them",text:"Willst du mich eigentlich verarschen?"},
+        {date:"24.12.2024",time:"11:42",from:"them",text:"Ausgerechnet DU wünschst mir frohe Weihnachten?"},
+        {date:"24.12.2024",time:"11:43",from:"them",text:"Dank dir kann ich heute hier rumsitzen und den anderen dabei zuschauen."},
+        {date:"24.12.2024",time:"11:44",from:"them",text:"Vielen Dank auch."},
+        {date:"24.12.2024",time:"11:46",from:"me",text:"Das wollte ich nicht 😢"},
+        {date:"24.12.2024",time:"11:47",from:"them",text:"Halt einfach den Mund."},
+
+        // MÄRZ 2025
+
+        {date:"14.03.2025",time:"12:42",from:"me",text:"Hallo Rüdiger! Ich wollte mal hören wie es dir geht 😊"},
+
+        // JUNI 2025
+
+        {date:"23.06.2025",time:"16:12",from:"me",text:"Rüdiger???"},
+        {date:"23.06.2025",time:"16:13",from:"me",text:"Hast du eine neue Nummer?"},
+        {date:"23.06.2025",time:"18:42",from:"them",text:"Nein."},
+        {date:"23.06.2025",time:"18:43",from:"me",text:"Ah gut!!!"},
+
+        // SEPTEMBER 2025
+
+        {date:"18.09.2025",time:"14:32",from:"me",text:"Wollen wir mal zusammen einen Kakao trinken?"},
+        {date:"18.09.2025",time:"14:33",from:"me",text:"Ich lade dich ein!!!"},
+
+        // NOVEMBER 2025 – Pickolos neuer Beruf
+
+        {date:"25.11.2025",time:"17:12",from:"me",text:"RÜDIGER ICH BIN JETZT WEIHNACHTSWICHTEL!!!"},
+        {date:"25.11.2025",time:"17:13",from:"me",text:"Ist das nicht toll???"},
+        {date:"25.11.2025",time:"19:32",from:"them",text:"Herzlichen Glückwunsch."},
+        {date:"25.11.2025",time:"19:33",from:"me",text:"DANKE ❤️"},
+
+        // WEIHNACHTEN 2025
+
+        {date:"24.12.2025",time:"08:42",from:"me",text:"Frohe Weihnachten Rüdiger!!! 🎄🎁"},
+        {date:"24.12.2025",time:"12:32",from:"them",text:"Für mich gibt es kein Weihnachten mehr."},
+        {date:"24.12.2025",time:"12:33",from:"me",text:"Wieso? 😢"},
+
+        // APRIL 2026
+
+        {date:"08.04.2026",time:"13:42",from:"me",text:"Hallo Rüdiger! Ich hab heute an dich gedacht ❤️"},
+
+        // JULI 2026
+
+        {date:"17.07.2026",time:"15:32",from:"me",text:"Wollen wir uns mal wiedersehen?"},
+        {date:"17.07.2026",time:"18:12",from:"them",text:"Was willst du eigentlich von mir?"},
+        {date:"17.07.2026",time:"18:13",from:"me",text:"Dich wiedersehen 😊"},
+
+        // OKTOBER 2026
+
+        {date:"12.10.2026",time:"10:32",from:"me",text:"Hallo Rüdiger!!!"},
+        {date:"12.10.2026",time:"10:33",from:"me",text:"Bist du noch böse auf mich?"},
+        {date:"12.10.2026",time:"14:42",from:"them",text:"Was glaubst du denn?"},
+        {date:"12.10.2026",time:"14:43",from:"me",text:"Weiß nicht deswegen frag ich ja"},
+
+        // 27. NOVEMBER 2026 – Die Verabredung
+
+        {date:"27.11.2026",time:"10:12",from:"me",text:"Hallo Rüdiger!"},
+        {date:"27.11.2026",time:"10:12",from:"me",text:"Ich hab Plätzchen gebacken!"},
+        {date:"27.11.2026",time:"10:13",from:"me",text:"Also manche davon sind Plätzchen geworden."},
+        {date:"27.11.2026",time:"10:14",from:"me",text:"Soll ich dir welche vorbeibringen?"},
+        {date:"27.11.2026",time:"13:42",from:"them",text:"Du gibst wohl nie auf, oder?"},
+        {date:"27.11.2026",time:"13:43",from:"me",text:"Was soll ich denn aufgeben?"},
+        {date:"27.11.2026",time:"13:45",from:"them",text:"Na schön. Montag. 16 Uhr."},
+        {date:"27.11.2026",time:"13:46",from:"me",text:"JAAAAAAAAAA 🥳"},
+        {date:"27.11.2026",time:"13:47",from:"them",text:"Bei mir zu Hause. Und komm bloß nicht zu spät."},
+        {date:"27.11.2026",time:"13:48",from:"me",text:"Ich freu mich!!! ❤️"},
+        {date:"27.11.2026",time:"13:49",from:"me",text:"Welcher Montag?"},
+        {date:"27.11.2026",time:"13:50",from:"them",text:"Der 30. November."},
+        {date:"27.11.2026",time:"13:51",from:"me",text:"Okay schreib ich mir auf!!!"}
+
+    ]
+},
     {
         id: "weihnachtsmann",
         name: "Weihnachtsmann",
