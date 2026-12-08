@@ -2870,6 +2870,226 @@ button:focus-visible {
 }
 
 
+/* =========================================
+   FLAPPY RUDOLPH
+   ========================================= */
+
+.fr-game,
+.fr-game * {
+    box-sizing: border-box;
+}
+
+.fr-game {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+    padding: 3% 4%;
+    gap: 3cqw;
+    overflow-y: auto;
+    background:
+        radial-gradient(
+            ellipse at top,
+            #315b7b,
+            transparent 75%
+        ),
+        #152e48;
+    color: #e5f4ff;
+    user-select: none;
+    -webkit-user-select: none;
+}
+
+
+/* PUNKTEANZEIGE */
+
+.fr-scoreboard {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    flex-shrink: 0;
+    padding: 3% 5%;
+    border: 1px solid #ffffff25;
+    border-radius: 3cqw;
+    background: #ffffff0c;
+}
+
+.fr-scoreboard > div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1cqw;
+}
+
+.fr-scoreboard small {
+    color: #b7d2e4;
+    font-size: 2.8cqw;
+    font-weight: 700;
+    letter-spacing: 0.3cqw;
+}
+
+.fr-scoreboard strong {
+    color: #f4f8ff;
+    font-size: 8cqw;
+    line-height: 1;
+    font-weight: 850;
+}
+
+.fr-scoreboard .fr-highscore {
+    color: #f5cf7a;
+}
+
+.fr-pause {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 11cqw;
+    height: 11cqw;
+    border: 1px solid #ffffff30;
+    border-radius: 3cqw;
+    background: #ffffff10;
+    color: #e5f4ff;
+    font-size: 6cqw;
+    font-weight: 800;
+}
+
+
+/* SPIELFELD */
+
+.fr-board {
+    position: relative;
+    flex-shrink: 0;
+    width: 100%;
+    aspect-ratio: 360 / 500;
+    overflow: hidden;
+    border: 2px solid #c1deed;
+    border-radius: 3cqw;
+    box-shadow:
+        0 0 0 3px #ffffff0b,
+        0 5px 15px #00000040;
+}
+
+.fr-canvas {
+    display: block;
+    width: 100%;
+    height: 100%;
+    touch-action: none;
+}
+
+
+/* START- UND PAUSENBILDSCHIRM */
+
+.fr-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: 5;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 3cqw;
+    padding: 6%;
+    background: #152e48e8;
+    backdrop-filter: blur(3px);
+    text-align: center;
+}
+
+.fr-overlay[hidden] {
+    display: none !important;
+}
+
+.fr-overlay-icon {
+    font-size: 23cqw;
+    line-height: 1.1;
+}
+
+.fr-overlay .fr-overlay-title {
+    margin: 0;
+    font-size: 7cqw;
+    font-weight: 850;
+    color: #e5f4ff;
+}
+
+.fr-overlay .fr-overlay-text {
+    margin: 0;
+    font-size: 3.8cqw;
+    line-height: 1.6;
+    color: #c6dce9;
+}
+
+.fr-start {
+    width: 85%;
+    padding: 4%;
+    margin-top: 3%;
+    border: none;
+    border-radius: 3cqw;
+    background: #b73c43;
+    color: #fff3dc;
+    font-size: 4.5cqw;
+    font-weight: 750;
+    box-shadow: 0 4px 0 #74282d;
+}
+
+.fr-start:active {
+    transform: translateY(3px);
+    box-shadow: 0 1px 0 #74282d;
+}
+
+
+/* FLUGSTEUERUNG */
+
+.fr-fly {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 14cqw;
+    flex-shrink: 0;
+    padding: 0;
+    border: 1px solid #ffffff30;
+    border-radius: 3cqw;
+    background:
+        linear-gradient(
+            #46789c,
+            #285271
+        );
+    color: #e5f4ff;
+    font-size: 5.5cqw;
+    font-weight: 850;
+    letter-spacing: 0.5cqw;
+    box-shadow: 0 3px 0 #10283e;
+    touch-action: none;
+}
+
+.fr-fly:active {
+    background: #649cbe;
+    transform: translateY(2px);
+    box-shadow: 0 1px 0 #10283e;
+}
+
+.fr-hint {
+    flex-shrink: 0;
+    padding: 1%;
+    color: #9ebcd0;
+    font-size: 3cqw;
+    text-align: center;
+}
+
+
+/* BLAUER APP-RAHMEN */
+
+#appscreen:has(.fr-game) {
+    background: #152e48;
+}
+
+#appscreen:has(.fr-game) .app-header button {
+    color: #e5f4ff;
+}
+
+
+
 /* ROTER APP-RAHMEN WÄHREND DES SPIELS */
 
 #appscreen:has(.gc-game) {
