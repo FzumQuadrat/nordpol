@@ -3095,3 +3095,578 @@ button:focus-visible {
 #appscreen:has(.gc-game) {
     background: #411f29;
 }
+
+
+/* =====================================================
+   PICKOLOS KALENDER
+   ===================================================== */
+
+#appscreen:has(.cal-app) {
+    background: #ffffff;
+}
+
+#appscreen:has(.cal-app) .app-header {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+#appscreen:has(.cal-app) .app-header h2 {
+    display: none;
+}
+
+#appscreen:has(.cal-app) #app-content {
+    padding: 0;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.cal-app {
+    --cal-red: #ff3b30;
+    --cal-text: #171717;
+    --cal-secondary: #8e8e93;
+    --cal-border: #e5e5ea;
+
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-height: 0;
+    width: 100%;
+    overflow: hidden;
+
+    background: #ffffff;
+    color: var(--cal-text);
+
+    font-family: -apple-system, BlinkMacSystemFont,
+                 "Segoe UI", sans-serif;
+}
+
+.cal-app *,
+.cal-app *::before,
+.cal-app *::after {
+    box-sizing: border-box;
+}
+
+.cal-app button {
+    appearance: none;
+    border: none;
+    background: transparent;
+    font: inherit;
+    color: inherit;
+    padding: 0;
+    margin: 0;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+}
+
+.cal-app button:active {
+    opacity: 0.6;
+}
+
+
+/* =====================================================
+   NAVIGATION
+   ===================================================== */
+
+.cal-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-shrink: 0;
+
+    padding: 2% 5%;
+    min-height: 10cqw;
+}
+
+.cal-toolbar button {
+    color: var(--cal-red);
+    font-size: 4.3cqw;
+    font-weight: 500;
+}
+
+.cal-search-button {
+    width: 7cqw;
+    height: 7cqw;
+}
+
+.cal-search-button svg {
+    width: 100%;
+    height: 100%;
+}
+
+.cal-month-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 4%;
+}
+
+.cal-month-heading h2 {
+    font-size: 8.5cqw;
+    font-weight: 750;
+    letter-spacing: -0.06em;
+    margin: 0;
+}
+
+.cal-month-arrows {
+    display: flex;
+    align-items: center;
+    gap: 4cqw;
+}
+
+.cal-month-arrows button {
+    color: var(--cal-red);
+    font-size: 9cqw;
+    line-height: 1;
+    min-width: 7cqw;
+}
+
+
+/* =====================================================
+   MONATSKALENDER
+   ===================================================== */
+
+.cal-month-panel {
+    flex-shrink: 0;
+    padding: 2% 4% 3%;
+    touch-action: pan-y;
+}
+
+.cal-weekdays,
+.cal-month-grid {
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+}
+
+.cal-weekdays {
+    margin-bottom: 2%;
+}
+
+.cal-weekdays span {
+    text-align: center;
+    font-size: 3.2cqw;
+    color: var(--cal-secondary);
+    font-weight: 500;
+}
+
+.cal-app .cal-day,
+.cal-empty-day {
+    height: 11cqw;
+    min-width: 0;
+}
+
+.cal-app .cal-day {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1cqw;
+}
+
+.cal-day-number {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 8.5cqw;
+    height: 8.5cqw;
+
+    border-radius: 50%;
+    font-size: 4.5cqw;
+    font-weight: 500;
+    line-height: 1;
+}
+
+.cal-weekend .cal-day-number {
+    color: #77777c;
+}
+
+.cal-today .cal-day-number {
+    color: var(--cal-red);
+    font-weight: 750;
+}
+
+.cal-selected .cal-day-number {
+    background: var(--cal-red);
+    color: #ffffff;
+    font-weight: 650;
+}
+
+.cal-dots {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.55cqw;
+
+    min-height: 1.3cqw;
+}
+
+.cal-dot {
+    display: block;
+    width: 1.15cqw;
+    height: 1.15cqw;
+    border-radius: 50%;
+}
+
+
+/* =====================================================
+   TAGESAGENDA
+   ===================================================== */
+
+.cal-agenda {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-height: 0;
+
+    border-top: 1px solid var(--cal-border);
+}
+
+.cal-agenda-heading {
+    padding: 4% 5% 3%;
+    font-size: 3.8cqw;
+    font-weight: 650;
+    flex-shrink: 0;
+}
+
+.cal-agenda-events {
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    padding: 0 4%;
+}
+
+.cal-app .cal-event-row {
+    display: flex;
+    align-items: center;
+    text-align: left;
+    gap: 2.5cqw;
+
+    width: 100%;
+    min-height: 13cqw;
+    padding: 3% 1%;
+
+    border-bottom: 1px solid var(--cal-border);
+}
+
+.cal-event-color {
+    display: block;
+    width: 1cqw;
+    align-self: stretch;
+    min-height: 8cqw;
+    border-radius: 1cqw;
+    flex-shrink: 0;
+}
+
+.cal-event-info {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-width: 0;
+    gap: 0.8cqw;
+}
+
+.cal-event-title {
+    font-size: 3.8cqw;
+    font-weight: 600;
+    line-height: 1.25;
+    overflow-wrap: anywhere;
+}
+
+.cal-event-location {
+    font-size: 3cqw;
+    color: var(--cal-secondary);
+    line-height: 1.3;
+}
+
+.cal-event-time {
+    font-size: 3cqw;
+    color: var(--cal-secondary);
+    text-align: right;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+.cal-chevron {
+    color: #c7c7cc;
+    font-size: 5.5cqw;
+    flex-shrink: 0;
+}
+
+.cal-no-events {
+    text-align: center;
+    color: var(--cal-secondary);
+    font-size: 3.8cqw;
+    padding: 10% 5%;
+    line-height: 1.5;
+}
+
+
+/* =====================================================
+   UNTERE NAVIGATIONSLEISTE
+   ===================================================== */
+
+.cal-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-shrink: 0;
+
+    padding: 4% 6%;
+    border-top: 1px solid var(--cal-border);
+    background: #ffffff;
+}
+
+.cal-footer button {
+    color: var(--cal-red);
+    font-size: 4.2cqw;
+    font-weight: 500;
+}
+
+
+/* =====================================================
+   JAHRESÜBERSICHT
+   ===================================================== */
+
+.cal-year-heading {
+    font-size: 10cqw;
+    font-weight: 750;
+    letter-spacing: -0.06em;
+    padding: 1% 5% 4%;
+    flex-shrink: 0;
+}
+
+.cal-year-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-content: start;
+
+    gap: 5cqw 3cqw;
+    padding: 2% 5% 6%;
+
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+    touch-action: pan-y;
+}
+
+.cal-app .cal-mini-month {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    min-width: 0;
+}
+
+.cal-mini-title {
+    color: var(--cal-red);
+    font-size: 3.8cqw;
+    font-weight: 700;
+    margin-bottom: 2cqw;
+}
+
+.cal-mini-grid {
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    gap: 0.7cqw 0;
+    width: 100%;
+}
+
+.cal-mini-grid span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 2.5cqw;
+    height: 3.6cqw;
+}
+
+.cal-mini-today {
+    background: var(--cal-red);
+    color: white;
+    border-radius: 50%;
+}
+
+
+/* =====================================================
+   TERMINDETAILS
+   ===================================================== */
+
+.cal-details {
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+    padding: 2% 5% 8%;
+}
+
+.cal-detail-main {
+    padding: 4% 0 6%;
+}
+
+.cal-detail-main h2 {
+    font-size: 7.5cqw;
+    font-weight: 750;
+    line-height: 1.15;
+    letter-spacing: -0.04em;
+    margin: 0 0 5%;
+    overflow-wrap: anywhere;
+}
+
+.cal-detail-date {
+    font-size: 4cqw;
+    line-height: 1.5;
+}
+
+.cal-detail-time {
+    font-size: 4cqw;
+    color: var(--cal-secondary);
+    margin-top: 1%;
+}
+
+.cal-detail-section {
+    display: flex;
+    flex-direction: column;
+    gap: 2cqw;
+
+    border-top: 1px solid var(--cal-border);
+    padding: 5% 0;
+}
+
+.cal-detail-label {
+    color: var(--cal-secondary);
+    font-size: 3.4cqw;
+}
+
+.cal-detail-value {
+    font-size: 4.2cqw;
+    line-height: 1.5;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.cal-detail-category {
+    display: flex;
+    align-items: center;
+    gap: 2cqw;
+    font-size: 4.2cqw;
+}
+
+.cal-category-dot {
+    display: block;
+    width: 3cqw;
+    height: 3cqw;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+
+/* =====================================================
+   SUCHE
+   ===================================================== */
+
+.cal-page-title {
+    font-size: 8.5cqw;
+    font-weight: 750;
+    letter-spacing: -0.05em;
+    margin: 2% 5% 4%;
+}
+
+.cal-search-box {
+    display: flex;
+    align-items: center;
+    gap: 2cqw;
+
+    background: #efeff4;
+    border-radius: 3cqw;
+
+    padding: 3%;
+    margin: 0 5% 4%;
+    flex-shrink: 0;
+}
+
+.cal-search-box svg {
+    width: 5cqw;
+    height: 5cqw;
+    color: var(--cal-secondary);
+    flex-shrink: 0;
+}
+
+.cal-search-input {
+    width: 100%;
+    min-width: 0;
+
+    border: none;
+    outline: none;
+    background: transparent;
+    color: var(--cal-text);
+
+    font: inherit;
+    font-size: 4.2cqw;
+}
+
+.cal-search-results {
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+    padding: 0 5% 5%;
+}
+
+.cal-search-count {
+    font-size: 3.3cqw;
+    color: var(--cal-secondary);
+    padding: 2% 0 4%;
+}
+
+
+/* =====================================================
+   KALENDERFILTER
+   ===================================================== */
+
+.cal-filter-list {
+    margin: 2% 5%;
+    overflow-y: auto;
+}
+
+.cal-app .cal-filter-row {
+    display: flex;
+    align-items: center;
+    text-align: left;
+    gap: 4cqw;
+
+    width: 100%;
+    padding: 5% 1%;
+    font-size: 4.3cqw;
+
+    border-bottom: 1px solid var(--cal-border);
+}
+
+.cal-filter-check {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 6cqw;
+    height: 6cqw;
+    flex-shrink: 0;
+
+    border: 2px solid;
+    border-radius: 50%;
+
+    color: #ffffff;
+    font-size: 4cqw;
+    font-weight: 700;
+}
+
+.cal-app .cal-toggle-all {
+    color: var(--cal-red);
+    font-size: 4.2cqw;
+    text-align: left;
+    padding: 5% 6%;
+}
+
+.cal-filter-hint {
+    color: var(--cal-secondary);
+    font-size: 3.4cqw;
+    line-height: 1.5;
+    padding: 0 6%;
+}
