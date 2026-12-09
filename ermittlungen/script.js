@@ -15,6 +15,24 @@ document.addEventListener("DOMContentLoaded", () => {
     let activeEvidence = null;
     let lastOpenedCard = null;
 
+    // Bereits betrachtete Asservate laden
+const viewedEvidence = new Set(
+    JSON.parse(
+        localStorage.getItem("nordpol-viewed-evidence") || "[]"
+    )
+);
+
+function markEvidenceAsViewed(id) {
+
+    viewedEvidence.add(id);
+
+    localStorage.setItem(
+        "nordpol-viewed-evidence",
+        JSON.stringify([...viewedEvidence])
+    );
+
+}
+
 
     // =====================================
     // ASSERVATENLISTE ERSTELLEN
@@ -44,10 +62,10 @@ document.addEventListener("DOMContentLoaded", () => {
                     <div class="evidence-number">
                         ${evidence.id} · SCHRIFTSTÜCK
 
-                        ${evidence.isNew
-                            ? '<span class="evidence-new">NEU</span>'
-                            : ''
-                        }
+                        ${evidence.isNew && !viewedEvidence.has(evidence.id)
+    ? '<span class="evidence-new">NEU</span>'
+    : ''
+}
                     </div>
 
                     <div class="evidence-title">
@@ -71,10 +89,19 @@ document.addEventListener("DOMContentLoaded", () => {
 
             card.addEventListener("click", () => {
 
-                lastOpenedCard = card;
-                openEvidence(evidence);
+    lastOpenedCard = card;
 
-            });
+    openEvidence(evidence);
+
+    markEvidenceAsViewed(evidence.id);
+
+    const newBadge = card.querySelector(".evidence-new");
+
+    if (newBadge) {
+        newBadge.remove();
+    }
+
+});
 
             evidenceList.appendChild(card);
 
