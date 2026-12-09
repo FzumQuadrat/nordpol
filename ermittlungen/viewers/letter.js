@@ -571,12 +571,14 @@ function renderLetterViewer(container, evidence) {
 
     function updateZoom() {
 
-        stage.style.width = `${zoom * 100}%`;
+    stage.style.width = "100%";
 
-        zoomValue.textContent =
-            `${Math.round(zoom * 100)} %`;
+    object.style.zoom = zoom;
 
-    }
+    zoomValue.textContent =
+        `${Math.round(zoom * 100)} %`;
+
+}
 
     function changeZoom(amount) {
 
