@@ -995,3 +995,29 @@ h2 {
     padding: 2px 20px 20px;
 }
 
+
+/* =========================================
+   Dillbert – Individuelle Briefgestaltung
+   ========================================= */
+
+.lv-dillbert .lv-paper-text {
+    font-family: "Kalam", cursive;
+    font-weight: 400;
+    font-size: 2.9cqw;
+    line-height: 1.45;
+    color: #26354b;
+    padding: 8% 9%;
+    letter-spacing: 0.01em;
+}
+
+.lv-dillbert .lv-paper-text p {
+    margin: 0 0 0.85em;
+}
+
+.lv-dillbert .lv-paper-text .signature {
+    font-family: "Kalam", cursive;
+    font-size: 1.2em;
+    font-weight: 400;
+    transform: none;
+    margin-top: 1em;
+}
