@@ -146,7 +146,7 @@ const dillbertAssets = {
     envelopeBack: "assets/dillbert/envelope-back.png",
     envelopeOpen: "assets/dillbert/envelope-open.png",
     letterFolded: "assets/dillbert/letter-folded.png",
-    letterPaper: "assets/dillbert/letter-paper.png"
+    letterPaper: "assets/dillbert/letter-open.png"
 };
 
 letters.push(
