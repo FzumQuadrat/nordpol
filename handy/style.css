@@ -4082,3 +4082,435 @@ button:focus-visible {
     border-color: #d6ad2b;
     color: #ffffff;
 }
+
+
+/* =====================================================
+   PICKOLOCAM
+   ===================================================== */
+
+#appscreen:has(.cam-app) {
+    background: #080808;
+}
+
+#appscreen:has(.cam-app) .app-header h2 {
+    display: none;
+}
+
+#appscreen:has(.cam-app) .app-header {
+    border-bottom: none;
+}
+
+#appscreen:has(.cam-app) .status-bar {
+    color: #ffffff;
+}
+
+.screen:has(.cam-app):has(#appscreen:not([hidden]))
+.status-bar {
+    color: #ffffff;
+}
+
+#appscreen:has(.cam-app) #app-content {
+    padding: 0;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.cam-app {
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-height: 0;
+
+    background: #080808;
+    color: #ffffff;
+
+    overflow: hidden;
+
+    font-family: -apple-system, BlinkMacSystemFont,
+                 "Segoe UI", sans-serif;
+}
+
+.cam-app * {
+    box-sizing: border-box;
+}
+
+.cam-app [hidden] {
+    display: none !important;
+}
+
+.cam-app button {
+    appearance: none;
+    border: none;
+    background: transparent;
+    color: inherit;
+    font: inherit;
+    cursor: pointer;
+    margin: 0;
+    padding: 0;
+
+    -webkit-tap-highlight-color: transparent;
+}
+
+.cam-app button:active {
+    opacity: 0.65;
+}
+
+
+/* =====================================================
+   OBERE NAVIGATION
+   ===================================================== */
+
+.cam-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 3% 5%;
+    flex-shrink: 0;
+
+    font-size: 4.5cqw;
+    font-weight: 650;
+}
+
+.cam-app .cam-timer {
+    color: #e7c64e;
+    font-size: 3.8cqw;
+}
+
+
+/* =====================================================
+   KAMERABILD
+   ===================================================== */
+
+.cam-viewfinder {
+    position: relative;
+
+    flex: 1;
+    min-height: 0;
+    width: 100%;
+
+    background: #151515;
+    overflow: hidden;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cam-video {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.cam-canvas {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: contain;
+}
+
+.cam-status {
+    position: absolute;
+    inset: 0;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    background: #151515;
+
+    padding: 8%;
+    text-align: center;
+}
+
+.cam-status-icon {
+    font-size: 15cqw;
+    margin-bottom: 5%;
+}
+
+.cam-status strong {
+    font-size: 5cqw;
+}
+
+.cam-status p {
+    font-size: 3.8cqw;
+    line-height: 1.5;
+    color: #aaaaaa;
+    margin: 5% 0;
+}
+
+.cam-status button {
+    background: #e7c64e;
+    color: #151515;
+
+    border-radius: 3cqw;
+    padding: 4% 6%;
+
+    font-size: 4cqw;
+    font-weight: 650;
+}
+
+
+/* =====================================================
+   SELBSTAUSLÖSER UND BLITZ
+   ===================================================== */
+
+.cam-countdown {
+    position: absolute;
+    inset: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: rgba(0,0,0,0.2);
+    color: white;
+
+    font-size: 25cqw;
+    font-weight: 750;
+
+    pointer-events: none;
+}
+
+.cam-flash {
+    position: absolute;
+    inset: 0;
+
+    background: #ffffff;
+    opacity: 0;
+
+    pointer-events: none;
+}
+
+.cam-flash-active {
+    animation: pickoloCameraFlash 0.25s ease-out;
+}
+
+@keyframes pickoloCameraFlash {
+    from { opacity: 0.9; }
+    to { opacity: 0; }
+}
+
+
+/* =====================================================
+   FILTER
+   ===================================================== */
+
+.cam-filter-name {
+    text-align: center;
+    font-size: 3cqw;
+    letter-spacing: 0.12em;
+    font-weight: 600;
+
+    color: #e7c64e;
+
+    padding: 3% 0 1%;
+    flex-shrink: 0;
+}
+
+.cam-filters {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 2cqw;
+
+    overflow-x: auto;
+    scrollbar-width: none;
+
+    padding: 2% 4% 3%;
+    flex-shrink: 0;
+}
+
+.cam-filters::-webkit-scrollbar {
+    display: none;
+}
+
+.cam-app .cam-filter {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    gap: 1.5cqw;
+    flex-shrink: 0;
+
+    color: #aaaaaa;
+    font-size: 2.8cqw;
+}
+
+.cam-filter-circle {
+    display: block;
+
+    width: 10cqw;
+    height: 10cqw;
+
+    border-radius: 50%;
+    border: 2px solid #444444;
+}
+
+.cam-filter-active .cam-filter-circle {
+    border-color: #e7c64e;
+    outline: 1px solid #e7c64e;
+    outline-offset: 2px;
+}
+
+.cam-app .cam-filter-active {
+    color: #e7c64e;
+}
+
+
+/* =====================================================
+   KAMERA-BEDIENELEMENTE
+   ===================================================== */
+
+.cam-controls {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 3% 9% 5%;
+    flex-shrink: 0;
+}
+
+.cam-app .cam-shutter {
+    width: 18cqw;
+    height: 18cqw;
+
+    border: 3px solid #ffffff;
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 1cqw;
+}
+
+.cam-shutter span {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    background: #ffffff;
+    border-radius: 50%;
+}
+
+.cam-app .cam-thumbnail {
+    width: 12cqw;
+    height: 12cqw;
+
+    background: #252525;
+    border: 1px solid #555555;
+    border-radius: 2cqw;
+
+    overflow: hidden;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 6cqw;
+    color: #aaaaaa;
+}
+
+.cam-thumbnail img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.cam-app .cam-switch {
+    width: 12cqw;
+    height: 12cqw;
+
+    background: #292929;
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cam-switch svg {
+    width: 7cqw;
+    height: 7cqw;
+}
+
+
+/* =====================================================
+   FOTOVORSCHAU
+   ===================================================== */
+
+.cam-photo-preview {
+    position: absolute;
+    inset: 0;
+    z-index: 20;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    background: #080808;
+    padding: 3% 4% 5%;
+}
+
+.cam-preview-toolbar {
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 2% 1% 5%;
+    flex-shrink: 0;
+
+    font-size: 4cqw;
+}
+
+.cam-preview-toolbar button {
+    color: #e7c64e;
+}
+
+.cam-preview-image {
+    flex: 1;
+    min-height: 0;
+
+    width: 100%;
+    object-fit: contain;
+}
+
+.cam-save-status {
+    color: #aaaaaa;
+
+    font-size: 3.2cqw;
+    line-height: 1.4;
+    text-align: center;
+
+    padding: 4% 2%;
+}
+
+.cam-app .cam-save-button {
+    background: #e7c64e;
+    color: #171717;
+
+    padding: 4%;
+    width: 90%;
+
+    border-radius: 3cqw;
+
+    font-size: 4.2cqw;
+    font-weight: 650;
+
+    flex-shrink: 0;
+}
+
