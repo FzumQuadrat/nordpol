@@ -102,6 +102,10 @@ function renderLetterViewer(container, evidence) {
 
     const app = container.querySelector(".lv-app");
 
+    if (evidence.id.startsWith("A-014-")) {
+        app.classList.add("lv-dillbert");
+    }
+
     const object = app.querySelector(".lv-object");
     const stage = app.querySelector(".lv-stage");
     const viewport = app.querySelector(".lv-viewport");
