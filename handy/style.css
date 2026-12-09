@@ -4514,3 +4514,84 @@ button:focus-visible {
     flex-shrink: 0;
 }
 
+
+/* =====================================================
+   PICKOLOCAM – INTEGRATION IN DIE MEDIATHEK
+   ===================================================== */
+
+.photo-library {
+    width: 100%;
+}
+
+.photo-thumbnail {
+    position: relative;
+}
+
+.photo-camera-badge {
+    position: absolute;
+    bottom: 5%;
+    right: 5%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: rgba(0, 0, 0, 0.65);
+    color: #ffffff;
+
+    border-radius: 1.5cqw;
+    padding: 1cqw;
+
+    font-size: 3cqw;
+    line-height: 1;
+
+    pointer-events: none;
+}
+
+.photo-camera-summary {
+    color: #8e8e93;
+    font-size: 3.3cqw;
+    font-weight: 400;
+    margin-top: 1.5cqw;
+}
+
+.photo-capture-info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    gap: 1cqw;
+    padding: 2% 0 4%;
+
+    text-align: center;
+}
+
+.photo-capture-info strong {
+    font-size: 4cqw;
+    font-weight: 650;
+}
+
+.photo-capture-info span {
+    font-size: 3.2cqw;
+    color: #8e8e93;
+}
+
+.photo-download {
+    display: block;
+
+    width: fit-content;
+    margin: 4% auto;
+
+    padding: 3% 6%;
+
+    border: none;
+    border-radius: 3cqw;
+
+    background: #e4e9f2;
+    color: #3478c6;
+
+    font-size: 4cqw;
+    font-weight: 600;
+
+    cursor: pointer;
+}
