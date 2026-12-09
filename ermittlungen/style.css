@@ -1021,3 +1021,20 @@ h2 {
     transform: none;
     margin-top: 1em;
 }
+
+/* =========================================
+   BRIEFBETRACHTER – ZOOM-KORREKTUR
+   ========================================= */
+
+.lv-stage {
+    width: 100%;
+    min-width: max-content;
+}
+
+.lv-object {
+    flex-shrink: 0;
+}
+
+.lv-viewport {
+    overflow: auto;
+}
