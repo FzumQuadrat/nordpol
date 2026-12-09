@@ -3670,3 +3670,415 @@ button:focus-visible {
     line-height: 1.5;
     padding: 0 6%;
 }
+
+
+/* =====================================================
+   PICKOLOS NOTIZEN
+   ===================================================== */
+
+#appscreen:has(.nt-app) {
+    background: #f2f2f7;
+}
+
+#appscreen:has(.nt-app) .app-header h2 {
+    display: none;
+}
+
+#appscreen:has(.nt-app) .app-header {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+#appscreen:has(.nt-app) #app-content {
+    padding: 0;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.nt-app {
+    --nt-gold: #b58b13;
+    --nt-background: #f2f2f7;
+    --nt-secondary: #8e8e93;
+    --nt-border: #e5e5ea;
+
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-height: 0;
+    width: 100%;
+    overflow: hidden;
+
+    background: var(--nt-background);
+    color: #171717;
+
+    font-family: -apple-system, BlinkMacSystemFont,
+                 "Segoe UI", sans-serif;
+}
+
+.nt-app *,
+.nt-app *::before,
+.nt-app *::after {
+    box-sizing: border-box;
+}
+
+.nt-app button {
+    appearance: none;
+    background: transparent;
+    border: none;
+    font: inherit;
+    color: inherit;
+    margin: 0;
+    padding: 0;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+}
+
+.nt-app button:active {
+    opacity: 0.6;
+}
+
+
+/* =====================================================
+   NAVIGATION UND ÜBERSCHRIFTEN
+   ===================================================== */
+
+.nt-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 3% 5%;
+    flex-shrink: 0;
+    min-height: 10cqw;
+}
+
+.nt-toolbar button {
+    color: var(--nt-gold);
+    font-size: 4.5cqw;
+    font-weight: 500;
+}
+
+.nt-page-heading {
+    padding: 2% 5% 4%;
+    flex-shrink: 0;
+}
+
+.nt-page-heading h2 {
+    font-size: 8.5cqw;
+    font-weight: 750;
+    letter-spacing: -0.05em;
+    line-height: 1.15;
+    overflow-wrap: anywhere;
+    margin: 0;
+}
+
+.nt-section-label {
+    font-size: 4.1cqw;
+    font-weight: 650;
+    padding: 5% 1% 3%;
+}
+
+.nt-chevron {
+    color: #c7c7cc;
+    font-size: 5.5cqw;
+    flex-shrink: 0;
+}
+
+
+/* =====================================================
+   ORDNER
+   ===================================================== */
+
+.nt-folder-scroll {
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+    padding: 0 5% 5%;
+}
+
+.nt-folder-list {
+    background: #ffffff;
+    border-radius: 3cqw;
+    overflow: hidden;
+}
+
+.nt-app .nt-folder-row {
+    display: flex;
+    align-items: center;
+    gap: 3cqw;
+    text-align: left;
+
+    width: 100%;
+    padding: 4%;
+    min-height: 13cqw;
+
+    border-bottom: 1px solid var(--nt-border);
+}
+
+.nt-folder-row:last-child {
+    border-bottom: none;
+}
+
+.nt-folder-icon {
+    width: 6.5cqw;
+    height: 6.5cqw;
+    flex-shrink: 0;
+    color: var(--nt-gold);
+}
+
+.nt-folder-icon svg {
+    width: 100%;
+    height: 100%;
+}
+
+.nt-folder-name {
+    flex: 1;
+    min-width: 0;
+    font-size: 4cqw;
+    overflow-wrap: anywhere;
+}
+
+.nt-folder-count {
+    color: var(--nt-secondary);
+    font-size: 3.8cqw;
+}
+
+
+/* =====================================================
+   SUCHFELD
+   ===================================================== */
+
+.nt-app .nt-search-trigger,
+.nt-search-box {
+    display: flex;
+    align-items: center;
+    gap: 2cqw;
+
+    background: #e4e4ea;
+    border-radius: 3cqw;
+
+    padding: 3%;
+    margin: 0 5% 3%;
+    flex-shrink: 0;
+
+    color: var(--nt-secondary);
+    font-size: 4.2cqw;
+    text-align: left;
+}
+
+.nt-search-trigger svg,
+.nt-search-box svg {
+    width: 5cqw;
+    height: 5cqw;
+    flex-shrink: 0;
+}
+
+.nt-search-input {
+    border: none;
+    outline: none;
+    background: transparent;
+    color: #171717;
+    font: inherit;
+    width: 100%;
+    min-width: 0;
+}
+
+
+/* =====================================================
+   NOTIZENLISTE
+   ===================================================== */
+
+.nt-list-scroll,
+.nt-search-results {
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    padding: 0 5% 5%;
+}
+
+.nt-note-group {
+    background: #ffffff;
+    border-radius: 3cqw;
+    overflow: hidden;
+    margin-bottom: 2cqw;
+}
+
+.nt-app .nt-note-row {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5cqw;
+    width: 100%;
+
+    text-align: left;
+    padding: 4%;
+
+    border-bottom: 1px solid var(--nt-border);
+}
+
+.nt-note-row:last-child {
+    border-bottom: none;
+}
+
+.nt-note-title {
+    display: block;
+    font-size: 4.2cqw;
+    font-weight: 650;
+
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+
+    width: 100%;
+}
+
+.nt-note-preview-line {
+    display: flex;
+    align-items: center;
+    gap: 2cqw;
+    width: 100%;
+    min-width: 0;
+}
+
+.nt-note-date {
+    font-size: 3.3cqw;
+    color: #555555;
+    flex-shrink: 0;
+}
+
+.nt-note-preview {
+    font-size: 3.3cqw;
+    color: var(--nt-secondary);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    min-width: 0;
+}
+
+.nt-note-folder {
+    font-size: 3.1cqw;
+    color: var(--nt-secondary);
+}
+
+.nt-footer {
+    text-align: center;
+    padding: 3%;
+    flex-shrink: 0;
+
+    color: var(--nt-secondary);
+    font-size: 3.3cqw;
+}
+
+.nt-empty {
+    padding: 12% 5%;
+    text-align: center;
+    color: var(--nt-secondary);
+    font-size: 4cqw;
+    line-height: 1.5;
+}
+
+.nt-deleted-hint {
+    padding: 2% 6%;
+    font-size: 3.2cqw;
+    line-height: 1.4;
+    color: var(--nt-secondary);
+}
+
+
+/* =====================================================
+   NOTIZDETAILS
+   ===================================================== */
+
+.nt-app:has(.nt-detail-scroll) {
+    background: #ffffff;
+}
+
+#appscreen:has(.nt-detail-scroll) {
+    background: #ffffff;
+}
+
+.nt-detail-scroll {
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+    padding: 2% 6% 10%;
+}
+
+.nt-detail-date {
+    text-align: center;
+    font-size: 3.3cqw;
+    color: var(--nt-secondary);
+    margin-bottom: 6%;
+}
+
+.nt-detail-title {
+    font-size: 7.3cqw;
+    font-weight: 750;
+    line-height: 1.15;
+    letter-spacing: -0.04em;
+    overflow-wrap: anywhere;
+    margin: 0 0 5%;
+}
+
+.nt-detail-body {
+    font-size: 4.5cqw;
+    line-height: 1.55;
+    overflow-wrap: anywhere;
+}
+
+.nt-paragraph {
+    min-height: 1em;
+}
+
+.nt-paragraph-space {
+    height: 1em;
+}
+
+.nt-detail-body strong {
+    font-weight: 750;
+}
+
+.nt-detail-body s {
+    color: #8e8e93;
+}
+
+.nt-pin-indicator {
+    font-size: 4.5cqw;
+}
+
+
+/* =====================================================
+   CHECKLISTEN
+   ===================================================== */
+
+.nt-checklist-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 3cqw;
+    margin: 2.5cqw 0;
+}
+
+.nt-checkmark {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 5cqw;
+    height: 5cqw;
+    margin-top: 0.8cqw;
+
+    flex-shrink: 0;
+    border: 1.5px solid #b8b8bd;
+    border-radius: 50%;
+
+    font-size: 3.5cqw;
+    font-weight: 700;
+    line-height: 1;
+}
+
+.nt-checked {
+    background: #d6ad2b;
+    border-color: #d6ad2b;
+    color: #ffffff;
+}
