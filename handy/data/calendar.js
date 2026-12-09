@@ -131,32 +131,6 @@ function addRecurringCalendarEvent({
    3. WIEDERKEHRENDE ALLTAGSTERMINE
    ===================================================== */
 
-addRecurringCalendarEvent({
-    title: "Zähne putzen",
-    category: "privat",
-    start: "07:30",
-    end: "07:35",
-    repeat: "Täglich",
-    notes: "Haben Gurken eigentlich Zähne?"
-});
-
-addRecurringCalendarEvent({
-    title: "Zähne putzen",
-    category: "privat",
-    start: "21:30",
-    end: "21:35",
-    repeat: "Täglich"
-});
-
-addRecurringCalendarEvent({
-    title: "Duschen",
-    category: "privat",
-    start: "07:40",
-    end: "07:50",
-    interval: 2,
-    repeat: "Alle zwei Tage",
-    notes: "Mit Schale duschen!"
-});
 
 addRecurringCalendarEvent({
     title: "Auf Weihnachten freuen!!!",
