@@ -36,7 +36,7 @@ documents.push({
 
     pages: [
         {
-            src: "assets/A-007-3/kuendigung.png",
+            src: "assets/A-007-2/kuendigung.png",
             label: "Kündigungsschreiben vom 19.11.2023"
         }
     ]
