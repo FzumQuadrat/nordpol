@@ -36,8 +36,29 @@ documents.push({
 
     pages: [
         {
-            src: "assets/A-007-2/kuendigung.png",
+            src: "assets/A-007-3/kuendigung.png",
             label: "Kündigungsschreiben vom 19.11.2023"
+        }
+    ]
+});
+
+documents.push({
+    id: "A-003",
+    type: "document",
+    title: "Handschriftliches Backrezept",
+
+    description:
+        "In Pickolos Küche sichergestellte Kopie eines " +
+        "Familienrezepts der Bäckerei Zimtstern mit " +
+        "zahlreichen handschriftlichen Ergänzungen.",
+
+    releaseDate: "14.12.2026",
+    isNew: true,
+
+    pages: [
+        {
+            src: "assets/A-003/familienrezept.png",
+            label: "Vanillekipferl – Familienrezept Zimtstern"
         }
     ]
 });
