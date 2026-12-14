@@ -1038,3 +1038,159 @@ h2 {
 .lv-viewport {
     overflow: auto;
 }
+
+
+/* =========================================
+   UNIVERSELLER DOKUMENTENBETRACHTER
+   ========================================= */
+
+.dv-app {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Untersuchungstisch */
+
+.dv-viewport {
+    height: 72dvh;
+    min-height: 350px;
+    max-height: 850px;
+
+    overflow: auto;
+
+    cursor: grab;
+
+    overscroll-behavior: contain;
+}
+
+.dv-viewport.dv-dragging {
+    cursor: grabbing;
+    user-select: none;
+}
+
+/* Dokumentenfläche */
+
+.dv-stage {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    min-width: 100%;
+    min-height: 100%;
+
+    padding: 32px;
+}
+
+/* Dokument */
+
+.dv-document {
+    display: block;
+
+    flex-shrink: 0;
+
+    max-width: none;
+    max-height: none;
+
+    object-fit: contain;
+
+    background: #f5ebd8;
+
+    box-shadow:
+        2px 3px 5px #00000030,
+        8px 15px 25px #00000060;
+
+    user-select: none;
+
+    -webkit-user-drag: none;
+}
+
+/* Dokumentenbezeichnung */
+
+.dv-status {
+    padding: 18px 15px;
+}
+
+/* Seitennavigation */
+
+.dv-pagination {
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    flex-wrap: wrap;
+
+    gap: 15px;
+
+    padding: 5px 15px 20px;
+}
+
+.dv-page-number {
+    color: #d6e0ea;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    font-variant-numeric: tabular-nums;
+}
+
+/* Werkzeugleiste */
+
+.dv-tools {
+    flex-wrap: wrap;
+}
+
+.dv-tools button[data-document-action="zoom-reset"] {
+    min-width: 75px;
+
+    font-size: 13px;
+}
+
+/* Vollbildmodus */
+
+.dv-app:fullscreen {
+    width: 100%;
+    height: 100%;
+
+    border: none;
+    border-radius: 0;
+
+    background: #1b2e43;
+}
+
+.dv-app:fullscreen .dv-viewport {
+    flex: 1;
+
+    height: auto;
+    min-height: 0;
+    max-height: none;
+}
+
+.dv-app:fullscreen .lv-topbar,
+.dv-app:fullscreen .dv-status,
+.dv-app:fullscreen .dv-pagination,
+.dv-app:fullscreen .dv-tools,
+.dv-app:fullscreen .lv-hint {
+    flex-shrink: 0;
+}
+
+/* Mobile Ansicht */
+
+@media (max-width: 650px) {
+
+    .dv-viewport {
+        height: 60dvh;
+        min-height: 250px;
+    }
+
+    .dv-pagination {
+        gap: 8px;
+    }
+
+    .dv-pagination button {
+        padding: 10px 12px;
+        font-size: 12px;
+    }
+
+}
