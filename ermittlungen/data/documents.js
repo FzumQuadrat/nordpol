@@ -62,3 +62,23 @@ documents.push({
         }
     ]
 });
+
+documents.push({
+    id: "A-005-1",
+    type: "document",
+    title: "Zeitungsartikel – Bäckerei Zimtstern",
+
+    description:
+        "Im Wohnbereich Pickolos sichergestellter " +
+        "Zeitungsausschnitt aus dem Nordpoler Weihnachtsboten.",
+
+    releaseDate: "14.12.2026",
+    isNew: true,
+
+    pages: [
+        {
+            src: "assets/A-005-1/zeitungsartikel.png",
+            label: "Nordpoler Weihnachtsbote vom 12.12.2023"
+        }
+    ]
+});
