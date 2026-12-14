@@ -21,3 +21,23 @@ const documents = [
     }
 
 ];
+
+documents.push({
+    id: "A-007-2",
+    type: "document",
+    title: "Kündigungsschreiben",
+
+    description:
+        "Schreiben der Bäckerei Zimtstern zur Beendigung " +
+        "des Arbeitsverhältnisses mit Pickolo Dillgurke.",
+
+    releaseDate: "14.12.2026",
+    isNew: true,
+
+    pages: [
+        {
+            src: "assets/A-007-2/kuendigung.png",
+            label: "Kündigungsschreiben vom 19.11.2023"
+        }
+    ]
+});
