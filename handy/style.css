@@ -5416,3 +5416,438 @@ button:focus-visible {
     color: #888;
     font-size: 3.5cqw;
 }
+
+
+/* ========================================
+   PROFESSOR TANNENGRÜN
+   HOMEPAGE SEIT 2004
+   ======================================== */
+
+.tg-site {
+    position: relative;
+    min-height: 100%;
+    padding: 3cqw;
+    background-color: #f5e3b8;
+    background-image:
+        url("assets/browser/tannengruen/background.png");
+    background-size: 45cqw;
+    background-repeat: repeat;
+    font-family: "Times New Roman", Times, serif;
+    font-size: 4.1cqw;
+    line-height: 1.4;
+    color: #241700;
+    text-align: left;
+}
+
+.tg-site a,
+.tg-fake-link {
+    color: #0000ee;
+    text-decoration: underline;
+}
+
+.tg-site a {
+    cursor: pointer;
+}
+
+.tg-site a:hover {
+    color: red;
+}
+
+.tg-site h2 {
+    margin: 0 0 5cqw;
+    color: #006400;
+    font-size: 6.2cqw;
+    text-align: center;
+    text-decoration: underline;
+}
+
+.tg-site h3 {
+    color: #800000;
+    font-size: 4.9cqw;
+}
+
+.tg-site h4 {
+    color: #006400;
+    font-size: 4.5cqw;
+}
+
+.tg-site p {
+    margin: 3cqw 0;
+}
+
+.tg-site hr {
+    height: 3px;
+    margin: 5cqw 0;
+    border: 0;
+    border-top: 2px solid #827140;
+    border-bottom: 1px solid white;
+}
+
+.tg-site img {
+    max-width: 100%;
+}
+
+.tg-site ul,
+.tg-site ol {
+    padding-left: 6cqw;
+}
+
+.tg-site li {
+    margin-bottom: 3cqw;
+}
+
+
+/* KOPFBEREICH */
+
+.tg-header {
+    padding: 4cqw 2cqw;
+    border: 5px ridge #a58c42;
+    background: #fff5cd;
+    text-align: center;
+}
+
+.tg-header-small {
+    font-size: 4.5cqw;
+    font-weight: bold;
+    color: #800000;
+}
+
+.tg-header h1 {
+    margin: 2cqw 0;
+    color: darkgreen;
+    font-size: 7.5cqw;
+    line-height: 1.1;
+    text-shadow: 1px 1px #b5c582;
+}
+
+.tg-header p {
+    font-size: 3.6cqw;
+    font-style: italic;
+}
+
+.tg-decoration {
+    font-size: 5.5cqw;
+    color: #c79700;
+    letter-spacing: 1cqw;
+}
+
+
+/* FURCHTBARE LAUFSCHRIFT */
+
+.tg-marquee {
+    margin: 2cqw 0;
+    padding: 1.5cqw;
+    border: 2px inset #bbb;
+    background: #ffff99;
+    color: #cc0000;
+    overflow: hidden;
+    white-space: nowrap;
+    font-weight: bold;
+    font-size: 3.6cqw;
+}
+
+.tg-marquee span {
+    display: inline-block;
+    padding-left: 100%;
+    animation: tg-marquee 15s linear infinite;
+}
+
+@keyframes tg-marquee {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-100%);
+    }
+}
+
+
+/* NAVIGATION */
+
+.tg-navigation {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    margin-bottom: 3cqw;
+    border: 3px ridge #999;
+    background: #e4e4b7;
+}
+
+.tg-navigation a {
+    display: block;
+    padding: 2.5cqw 1cqw;
+    border: 1px solid #999;
+    text-align: center;
+    font-size: 3.8cqw;
+    font-weight: bold;
+}
+
+.tg-navigation .tg-current-page {
+    background: #b6c58e;
+    color: #800080;
+}
+
+
+/* INHALTSBEREICH */
+
+.tg-content {
+    padding: 4cqw;
+    border: 3px double #806c36;
+    background: #fffbe8;
+}
+
+.tg-center,
+.tg-welcome {
+    text-align: center;
+}
+
+.tg-small {
+    font-size: 3.2cqw;
+}
+
+.tg-latin {
+    font-size: 5cqw;
+    font-style: italic;
+    text-align: center;
+}
+
+.tg-signature {
+    font-family: "Comic Sans MS", cursive;
+    color: darkgreen;
+    font-style: italic;
+}
+
+
+/* BILDER */
+
+.tg-portrait {
+    display: block;
+    width: 52cqw;
+    margin: 3cqw auto;
+    border: 5px ridge #a78d45;
+}
+
+.tg-christmas-picture {
+    display: block;
+    width: 36cqw;
+    margin: 2cqw auto;
+    border: 2px solid #800000;
+}
+
+.tg-research-image,
+.tg-article-image {
+    display: block;
+    width: 100%;
+    margin: 3cqw auto;
+    border: 2px solid #947b42;
+}
+
+
+/* BLINKENDER NEU-HINWEIS */
+
+.tg-blink {
+    color: red;
+    font-family: Arial, sans-serif;
+    font-size: 4.5cqw;
+    font-weight: bold;
+    animation: tg-blink 1.6s step-end infinite;
+}
+
+@keyframes tg-blink {
+    50% {
+        opacity: 0;
+    }
+}
+
+.tg-news-box {
+    padding: 3cqw;
+    border: 4px ridge #b3a036;
+    background: #ffff99;
+    text-align: center;
+}
+
+
+/* TABELLEN */
+
+.tg-table {
+    width: 100%;
+    border: 3px outset #aaa;
+    border-collapse: separate;
+    border-spacing: 2px;
+    background: #e5dfbf;
+    font-size: 3.6cqw;
+}
+
+.tg-table th,
+.tg-table td {
+    padding: 2cqw;
+    border: 1px inset #aaa;
+    vertical-align: top;
+}
+
+.tg-table th {
+    background: #c5d3a2;
+    color: darkgreen;
+}
+
+.tg-table td {
+    background: #fffbe8;
+}
+
+
+/* SAMMLUNG */
+
+.tg-collection-item {
+    margin: 5cqw 0;
+}
+
+.tg-collection-item h3,
+.tg-collection-item h4 {
+    text-align: center;
+}
+
+.tg-image-button {
+    display: block;
+    width: 100%;
+    padding: 0;
+    border: 4px ridge #ad9656;
+    background: transparent;
+    cursor: zoom-in;
+}
+
+.tg-collection-image {
+    display: block;
+    width: 100%;
+}
+
+
+/* AKTUELLES */
+
+.tg-article {
+    margin: 5cqw 0;
+}
+
+.tg-article-date {
+    color: #555;
+    font-size: 3.5cqw;
+    font-weight: bold;
+}
+
+.tg-article h3 {
+    margin-top: 1.5cqw;
+}
+
+
+/* VORTRÄGE */
+
+.tg-event-box {
+    padding: 4cqw;
+    border: 4px double darkgreen;
+    background: #f2efcc;
+    text-align: center;
+}
+
+
+/* BILDVERGRÖSSERUNG */
+
+.tg-lightbox {
+    position: fixed;
+    inset: 0;
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 3cqw;
+    background: #000d;
+}
+
+.tg-lightbox-content {
+    position: relative;
+    width: 100%;
+    max-width: 600px;
+    max-height: 90%;
+    overflow: auto;
+    background: #fffbe8;
+    border: 3px ridge #a78d45;
+    text-align: center;
+}
+
+.tg-lightbox-content img {
+    display: block;
+    width: 100%;
+}
+
+.tg-lightbox-content p {
+    padding: 2cqw;
+}
+
+.tg-lightbox-close {
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    width: 34px;
+    height: 34px;
+    border: 1px solid white;
+    border-radius: 50%;
+    background: #000b;
+    color: white;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+
+/* FUSSZEILE */
+
+.tg-footer {
+    margin-top: 3cqw;
+    padding: 3cqw;
+    border: 3px ridge #a58c42;
+    background: #fff5cd;
+    font-size: 3cqw;
+    text-align: center;
+}
+
+.tg-counter {
+    display: flex;
+    justify-content: center;
+    gap: 1px;
+    margin: 3cqw auto;
+}
+
+.tg-counter span {
+    padding: 1cqw 1.2cqw;
+    border: 1px solid #666;
+    background: black;
+    color: #00ff00;
+    font-family: "Courier New", monospace;
+    font-size: 5cqw;
+    font-weight: bold;
+}
+
+.tg-html-badge {
+    display: inline-block;
+    padding: 1.5cqw 3cqw;
+    border: 3px outset #bbb;
+    background: #ddd;
+    color: #000080;
+    font-family: Arial, sans-serif;
+    font-size: 2.5cqw;
+    line-height: 1.1;
+}
+
+.tg-html-badge b {
+    font-size: 5cqw;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .tg-blink,
+    .tg-marquee span {
+        animation: none;
+    }
+
+    .tg-marquee span {
+        padding-left: 0;
+    }
+
+}
