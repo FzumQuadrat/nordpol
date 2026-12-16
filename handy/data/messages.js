@@ -690,6 +690,17 @@ const wichtelChats = [
         {date:"05.04.2026",time:"09:16",from:"me",text:"Kennt jemand den Osterhasen persönlich?"},
         {date:"05.04.2026",time:"09:17",from:"me",text:"Der Weihnachtsmann antwortet mir irgendwie nicht."},
 
+               // JUNI 2026 – Knitterbarts Bürokratie
+
+        {date:"17.06.2026",time:"10:14",from:"them",sender:"Gustav Glöckchen",text:"Knitterbart hat mir gerade meinen Urlaubsantrag zurückgeschickt."},
+        {date:"17.06.2026",time:"10:15",from:"them",sender:"Frieda Flocke",text:"Warum?"},
+        {date:"17.06.2026",time:"10:15",from:"them",sender:"Gustav Glöckchen",text:"Ich habe das Datum mit einem schwarzen statt einem dunkelblauen Kugelschreiber eingetragen."},
+        {date:"17.06.2026",time:"10:16",from:"them",sender:"Erwin Eiszapfen",text:"Sei froh, dass du noch Urlaub beantragen darfst."},
+        {date:"17.06.2026",time:"10:18",from:"me",text:"Muss man Urlaub beantragen?"},
+        {date:"17.06.2026",time:"10:18",from:"them",sender:"Bert Bastelbart",text:"JA, PICKOLO."},
+        {date:"17.06.2026",time:"10:19",from:"me",text:"Oh"},
+
+        
         // JUNI 2026 – Sommerurlaub
 
         {date:"18.06.2026",time:"14:32",from:"them",sender:"Wilma Winterstern",text:"Wo macht ihr dieses Jahr Urlaub?"},
@@ -723,6 +734,31 @@ const wichtelChats = [
         {date:"14.10.2026",time:"12:40",from:"them",sender:"Bert Bastelbart",text:"Bitte beschriftet eure Lebensmittel eindeutig."},
         {date:"14.10.2026",time:"12:41",from:"them",sender:"Gustav Glöckchen",text:"HAB ICH DOCH"},
 
+                // OKTOBER 2026 – Knitterbarts bevorstehende Ehrung
+
+        {date:"21.10.2026",time:"17:32",from:"them",sender:"Wilma Winterstern",text:"Habt ihr gehört? Knitterbart soll vor seinem Ruhestand noch ausgezeichnet werden."},
+        {date:"21.10.2026",time:"17:34",from:"them",sender:"Frieda Flocke",text:"Für was denn?"},
+        {date:"21.10.2026",time:"17:35",from:"them",sender:"Wilma Winterstern",text:"Für seine jahrzehntelange fehlerfreie Arbeit im Wichteldienst."},
+        {date:"21.10.2026",time:"17:36",from:"them",sender:"Gustav Glöckchen",text:"Seit dem Vorfall mit der Katze sitzt der doch sowieso nur noch im Büro."},
+        {date:"21.10.2026",time:"17:37",from:"them",sender:"Bert Bastelbart",text:"Wir hatten vereinbart, nicht mehr über die Katze zu sprechen."},
+        {date:"21.10.2026",time:"17:38",from:"me",text:"Welche Katze?"},
+        {date:"21.10.2026",time:"17:39",from:"them",sender:"Erwin Eiszapfen",text:"Nein."},
+        {date:"21.10.2026",time:"17:40",from:"me",text:"Wie hieß die Katze?"},
+        {date:"21.10.2026",time:"17:41",from:"them",sender:"Bert Bastelbart",text:"Themenwechsel."},
+
+             // NOVEMBER 2026 – Knitterbart wird digital
+
+        {date:"09.11.2026",time:"08:42",from:"them",sender:"Wilma Winterstern",text:"Habt ihr schon gehört? Knitterbart hat jetzt eine E-Mail-Adresse!"},
+        {date:"09.11.2026",time:"08:43",from:"them",sender:"Gustav Glöckchen",text:"Hat er das Faxgerät endlich beerdigt?"},
+        {date:"09.11.2026",time:"08:44",from:"them",sender:"Erwin Eiszapfen",text:"Nein. Er druckt jetzt jede E-Mail aus und heftet sie ab."},
+        {date:"09.11.2026",time:"08:45",from:"them",sender:"Frieda Flocke",text:"Immerhin versucht er es."},
+        {date:"09.11.2026",time:"08:47",from:"them",sender:"Bert Bastelbart",text:"Bitte denkt daran, bei E-Mails an Herrn Knitterbart das Aktenzeichen im Betreff anzugeben."},
+        {date:"09.11.2026",time:"08:49",from:"me",text:"Was ist ein Aktenzeichen?"},
+        {date:"09.11.2026",time:"08:50",from:"them",sender:"Gustav Glöckchen",text:"Pickolo, bitte schreib ihm einfach keine E-Mails."},
+        {date:"09.11.2026",time:"08:51",from:"me",text:"Okay"},
+        {date:"09.11.2026",time:"08:53",from:"me",text:"Wie ist seine E-Mail-Adresse?"},
+
+        
         // NOVEMBER 2026 – Weihnachtsstress
 
         {date:"09.11.2026",time:"16:32",from:"them",sender:"Bert Bastelbart",text:"Bitte denkt daran, eure Materialbestellungen bis Freitag einzureichen."},
