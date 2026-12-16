@@ -6379,3 +6379,851 @@ button:focus-visible {
     margin: 5cqw 0;
     background: #ffffff30;
 }
+
+
+/* ========================================
+   NORDPOLNET – WEITERE WEBSEITEN
+   ======================================== */
+
+.mx-site {
+    min-height: 100%;
+    background: white;
+    color: #242424;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 3.8cqw;
+    line-height: 1.55;
+    text-align: left;
+    overflow-wrap: anywhere;
+}
+
+.mx-site h1 {
+    margin: 3cqw 0;
+    font-size: 7cqw;
+    line-height: 1.15;
+}
+
+.mx-site h2 {
+    margin: 5cqw 0 3cqw;
+    font-size: 5.5cqw;
+    line-height: 1.25;
+}
+
+.mx-site h3 {
+    margin: 2cqw 0;
+    font-size: 4.5cqw;
+    line-height: 1.3;
+}
+
+.mx-site p {
+    margin: 3cqw 0;
+}
+
+.mx-site ul,
+.mx-site ol {
+    padding-left: 6cqw;
+}
+
+.mx-site li {
+    margin-bottom: 2cqw;
+}
+
+.mx-site hr {
+    margin: 6cqw 0;
+    border: 0;
+    border-top: 1px solid #ddd;
+}
+
+.mx-pad {
+    padding: 5cqw;
+}
+
+.mx-center {
+    text-align: center;
+}
+
+.mx-muted {
+    color: #888;
+    font-size: 3.1cqw;
+}
+
+.mx-stars {
+    color: #e8a219;
+    font-size: 4.4cqw;
+}
+
+.mx-price {
+    margin: 3cqw 0;
+    font-size: 7cqw;
+    font-weight: bold;
+}
+
+.mx-review {
+    margin: 4cqw 0;
+    padding: 4cqw;
+    border: 1px solid #ddd;
+    border-radius: 2cqw;
+    background: #ffffff0d;
+}
+
+.mx-review p:last-child {
+    margin-bottom: 0;
+}
+
+
+/* ========================================
+   NORDPOLSuche
+   ======================================== */
+
+.mx-search {
+    padding: 5cqw;
+}
+
+.mx-search-logo {
+    margin: 4cqw 0 6cqw;
+    font-size: 11cqw;
+    font-weight: bold;
+    letter-spacing: -0.5cqw;
+    text-align: center;
+}
+
+.mx-search-logo span:nth-child(4n + 1) {
+    color: #4285f4;
+}
+
+.mx-search-logo span:nth-child(4n + 2) {
+    color: #ea4335;
+}
+
+.mx-search-logo span:nth-child(4n + 3) {
+    color: #fbbc05;
+}
+
+.mx-search-logo span:nth-child(4n + 4) {
+    color: #34a853;
+}
+
+.mx-search-box {
+    padding: 3cqw 4cqw;
+    border: 1px solid #ddd;
+    border-radius: 10cqw;
+    box-shadow: 0 1px 5px #0001;
+}
+
+.mx-search-nav {
+    display: flex;
+    justify-content: space-between;
+    gap: 2cqw;
+    padding: 5cqw 1cqw 3cqw;
+    border-bottom: 1px solid #ddd;
+    color: #777;
+    font-size: 3.4cqw;
+}
+
+.mx-search-nav b {
+    color: #1769d1;
+}
+
+.mx-search-count {
+    margin: 4cqw 0;
+}
+
+.mx-search-result {
+    margin: 6cqw 0;
+}
+
+.mx-search-domain {
+    font-size: 3.2cqw;
+    color: #444;
+}
+
+.mx-search-result h3 {
+    color: #1a0dab;
+    font-weight: normal;
+    font-size: 4.8cqw;
+}
+
+.mx-search-result p {
+    margin-top: 1.5cqw;
+    color: #555;
+    font-size: 3.5cqw;
+}
+
+
+/* ========================================
+   FRUCHTFLIEGENEX
+   ======================================== */
+
+.mx-ex {
+    background: #141414;
+    color: #eee;
+}
+
+.mx-ex-brand {
+    padding: 4cqw;
+    background: #050505;
+    font-size: 5cqw;
+    font-weight: 900;
+    text-align: center;
+}
+
+.mx-ex-brand span {
+    color: #ff2525;
+}
+
+.mx-ex-hero {
+    padding: 7cqw 4cqw;
+    background:
+        radial-gradient(circle, #6b0808, #130000);
+    text-align: center;
+}
+
+.mx-ex-fly {
+    font-size: 28cqw;
+}
+
+.mx-ex-warning {
+    display: inline-block;
+    padding: 2cqw 3cqw;
+    background: #ffcf00;
+    color: black;
+    font-size: 3.3cqw;
+    font-weight: bold;
+}
+
+.mx-ex-hero h1 {
+    font-size: 10cqw;
+    font-weight: 900;
+    color: white;
+}
+
+.mx-ex-hero p {
+    color: #ffb6b6;
+}
+
+.mx-ex h2 {
+    color: #ff4545;
+}
+
+.mx-ex-label {
+    color: #ffcf00;
+    font-size: 3cqw;
+    font-weight: bold;
+}
+
+.mx-ex-product {
+    position: relative;
+    margin: 4cqw 0;
+    padding: 5cqw;
+    border: 2px solid #aa0000;
+    background: #222;
+    text-align: center;
+    font-size: 28cqw;
+}
+
+.mx-ex-product span {
+    position: absolute;
+    top: 2cqw;
+    right: 3cqw;
+    font-size: 12cqw;
+}
+
+.mx-ex-cta {
+    padding: 4cqw;
+    background: #d90000;
+    color: white;
+    font-weight: 900;
+    text-align: center;
+}
+
+.mx-ex .mx-review {
+    border-color: #444;
+}
+
+
+/* ========================================
+   WICHTELPIN
+   ======================================== */
+
+.mx-pin-header {
+    padding: 4cqw;
+    color: #bd0025;
+    font-size: 6cqw;
+    font-weight: bold;
+}
+
+.mx-pin-header span {
+    font-size: 8cqw;
+}
+
+.mx-pin-search {
+    margin: 0 4cqw;
+    padding: 3cqw;
+    border-radius: 10cqw;
+    background: #eee;
+}
+
+.mx-pin-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 4cqw 3cqw;
+}
+
+.mx-pin-card {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5cqw;
+    font-size: 3.5cqw;
+}
+
+.mx-pin-art {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 4cqw;
+    font-size: 18cqw;
+}
+
+
+/* ========================================
+   KEKSKOCH
+   ======================================== */
+
+.mx-recipe {
+    background: #fffdf7;
+}
+
+.mx-recipe-header {
+    padding: 4cqw;
+    background: #508132;
+    color: white;
+    font-size: 7cqw;
+    font-weight: bold;
+}
+
+.mx-recipe h2 {
+    color: #508132;
+}
+
+.mx-recipe-art {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 45cqw;
+    margin: 4cqw 0;
+    border-radius: 2cqw;
+    background: #f2e3c4;
+    font-size: 28cqw;
+}
+
+.mx-recipe-meta {
+    display: flex;
+    justify-content: space-between;
+    padding: 3cqw;
+    border-radius: 2cqw;
+    background: #e8efdf;
+    font-size: 3.4cqw;
+}
+
+.mx-ingredient {
+    display: flex;
+    align-items: center;
+    gap: 3cqw;
+    padding: 3cqw 0;
+    border-bottom: 1px solid #ddd;
+}
+
+.mx-ingredient input {
+    width: 4.5cqw;
+    height: 4.5cqw;
+    accent-color: #508132;
+}
+
+.mx-ingredient:has(input:checked) {
+    color: #999;
+    text-decoration: line-through;
+}
+
+.mx-recipe-steps li {
+    padding-bottom: 3cqw;
+}
+
+
+/* ========================================
+   WICHTELWIKI
+   ======================================== */
+
+.mx-wiki {
+    font-family: Georgia, serif;
+}
+
+.mx-wiki-header {
+    display: flex;
+    align-items: center;
+    gap: 3cqw;
+    padding: 4cqw;
+    border-bottom: 1px solid #ccc;
+    font-size: 6cqw;
+}
+
+.mx-wiki-header > span {
+    font-size: 11cqw;
+}
+
+.mx-wiki-header small {
+    display: block;
+    font-size: 2.8cqw;
+}
+
+.mx-wiki h1,
+.mx-wiki h2 {
+    font-weight: normal;
+    border-bottom: 1px solid #aaa;
+    padding-bottom: 2cqw;
+}
+
+.mx-wiki-nav {
+    margin-bottom: 4cqw;
+    color: #3366cc;
+    font-size: 3.4cqw;
+}
+
+.mx-wiki-info {
+    padding: 3cqw;
+    border: 1px solid #aaa;
+    background: #f5f6f7;
+    text-align: center;
+}
+
+.mx-wiki-art {
+    font-size: 27cqw;
+}
+
+.mx-wiki-info table {
+    width: 100%;
+    margin-top: 3cqw;
+    text-align: left;
+    font-size: 3.5cqw;
+}
+
+.mx-wiki-info td {
+    padding: 1cqw;
+}
+
+.mx-wiki-notice {
+    margin: 4cqw 0;
+    padding: 4cqw;
+    border: 1px solid #aaa;
+    border-left: 5px solid #e6ad23;
+    background: #fff6db;
+    font-family: Arial, sans-serif;
+    font-size: 3.3cqw;
+}
+
+
+/* ========================================
+   NORDPOLTUBE
+   ======================================== */
+
+.mx-tube-header {
+    padding: 4cqw;
+    font-size: 6cqw;
+    font-weight: bold;
+}
+
+.mx-tube-header span {
+    display: inline-block;
+    padding: 0.5cqw 2cqw;
+    border-radius: 2cqw;
+    background: red;
+    color: white;
+}
+
+.mx-video {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    aspect-ratio: 16 / 9;
+    background:
+        linear-gradient(135deg, #5c1010, #c29a52);
+}
+
+.mx-video-art {
+    font-size: 27cqw;
+}
+
+.mx-video-play {
+    position: absolute;
+    padding: 2cqw 4cqw;
+    border-radius: 2cqw;
+    background: #000a;
+    color: white;
+    font-size: 8cqw;
+}
+
+.mx-video-duration {
+    position: absolute;
+    right: 2cqw;
+    bottom: 2cqw;
+    padding: 0.5cqw 1.5cqw;
+    background: #000c;
+    color: white;
+    font-size: 3cqw;
+}
+
+.mx-channel {
+    display: flex;
+    align-items: center;
+    gap: 2cqw;
+    margin: 4cqw 0;
+    font-size: 3.3cqw;
+}
+
+.mx-channel > span {
+    font-size: 7cqw;
+}
+
+.mx-channel > div {
+    margin-left: auto;
+    padding: 2cqw 3cqw;
+    border-radius: 10cqw;
+    background: #111;
+    color: white;
+}
+
+.mx-video-actions {
+    display: flex;
+    gap: 2cqw;
+    flex-wrap: wrap;
+}
+
+.mx-video-actions span {
+    padding: 2cqw 3cqw;
+    border-radius: 10cqw;
+    background: #eee;
+    font-size: 3.3cqw;
+}
+
+
+/* ========================================
+   GLITZER24
+   ======================================== */
+
+.mx-glitter {
+    background: #fffaff;
+}
+
+.mx-glitter-header {
+    padding: 5cqw 2cqw;
+    background:
+        linear-gradient(120deg, #ec61ba, #8b5fe0);
+    color: white;
+    font-size: 7cqw;
+    font-weight: bold;
+    text-align: center;
+}
+
+.mx-glitter-header small {
+    display: block;
+    font-size: 3.4cqw;
+    font-weight: normal;
+}
+
+.mx-shop-banner {
+    padding: 2cqw;
+    background: #f4e3fa;
+    color: #7844a5;
+    text-align: center;
+    font-size: 2.8cqw;
+    font-weight: bold;
+}
+
+.mx-glitter-product {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 65cqw;
+    margin: 4cqw 0;
+    border-radius: 3cqw;
+    background:
+        radial-gradient(circle, #fff, #f1c2ed, #c6b0f4);
+    color: #773c9b;
+}
+
+.mx-glitter-product span {
+    font-size: 25cqw;
+}
+
+.mx-glitter-product b {
+    font-size: 12cqw;
+}
+
+.mx-glitter-product small {
+    font-weight: bold;
+}
+
+.mx-stock {
+    color: #308c45;
+}
+
+.mx-shop-button {
+    margin: 4cqw 0;
+    padding: 4cqw;
+    border-radius: 2cqw;
+    background: #a64dc2;
+    color: white;
+    font-weight: bold;
+    text-align: center;
+}
+
+.mx-glitter-notice {
+    padding: 3cqw;
+    background: #f3e7fb;
+    color: #7844a5;
+}
+
+
+/* ========================================
+   RUDOLPH COSMETICS
+   ======================================== */
+
+.mx-luxury {
+    background: #090909;
+    color: #e4d7b9;
+    font-family: Georgia, serif;
+    text-align: center;
+}
+
+.mx-luxury-header {
+    padding: 5cqw 2cqw;
+    border-bottom: 1px solid #a48b50;
+    font-size: 8cqw;
+    letter-spacing: 1cqw;
+}
+
+.mx-luxury-header small {
+    display: block;
+    font-size: 2.8cqw;
+}
+
+.mx-luxury-hero {
+    padding: 7cqw 4cqw;
+    background:
+        radial-gradient(circle, #400909, #090909 70%);
+}
+
+.mx-nose {
+    margin: 4cqw auto;
+    font-size: 28cqw;
+    filter: drop-shadow(0 0 5cqw #f00);
+}
+
+.mx-luxury-hero > span {
+    font-size: 2.8cqw;
+    letter-spacing: 0.5cqw;
+}
+
+.mx-luxury h1 {
+    font-size: 10cqw;
+    font-weight: normal;
+}
+
+.mx-luxury h2 {
+    font-weight: normal;
+}
+
+.mx-luxury-bottle {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 30cqw;
+    height: 48cqw;
+    margin: 10cqw auto 5cqw;
+    border: 2px solid #bca164;
+    border-top: 8cqw solid #bca164;
+    border-radius: 2cqw;
+    background:
+        linear-gradient(90deg, #3e0000, #9e0000, #3e0000);
+    box-shadow: 0 0 8cqw #ff000022;
+}
+
+.mx-luxury-bottle div {
+    font-size: 15cqw;
+}
+
+.mx-luxury-bottle small {
+    font-size: 3cqw;
+    letter-spacing: 0.3cqw;
+}
+
+.mx-luxury-button {
+    margin: 4cqw 0;
+    padding: 4cqw;
+    border: 1px solid #bca164;
+    font-size: 3cqw;
+    letter-spacing: 0.4cqw;
+}
+
+.mx-luxury blockquote {
+    margin: 7cqw 0 2cqw;
+    font-size: 5cqw;
+    font-style: italic;
+}
+
+
+/* ========================================
+   SCHLITTENSCOUT24
+   ======================================== */
+
+.mx-sled {
+    background: #f3f5f7;
+}
+
+.mx-sled-header {
+    padding: 5cqw 3cqw;
+    background: #07346d;
+    color: white;
+    font-size: 6cqw;
+    font-weight: bold;
+}
+
+.mx-sled-header span {
+    color: #ffce00;
+}
+
+.mx-sled-filter {
+    margin: 3cqw 0;
+    padding: 3cqw;
+    border: 1px solid #bbb;
+    border-radius: 1cqw;
+    background: white;
+}
+
+.mx-sled-card {
+    margin: 4cqw 0;
+    overflow: hidden;
+    border: 1px solid #ddd;
+    border-radius: 2cqw;
+    background: white;
+}
+
+.mx-sled-art {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 40cqw;
+    background: #dce8f1;
+    font-size: 26cqw;
+}
+
+.mx-sled-card h3 {
+    color: #07346d;
+}
+
+
+/* ========================================
+   GURKISTAN AKTUELL
+   ======================================== */
+
+.mx-news {
+    font-family: Georgia, serif;
+}
+
+.mx-news-header {
+    padding: 5cqw;
+    background: #21572e;
+    color: white;
+    font-size: 8cqw;
+    font-weight: bold;
+    line-height: 1.1;
+    text-align: center;
+}
+
+.mx-news-header span {
+    display: block;
+    font-size: 13cqw;
+}
+
+.mx-news-header small {
+    display: block;
+    margin-top: 3cqw;
+    font-size: 3cqw;
+    font-weight: normal;
+}
+
+.mx-news-nav {
+    padding: 3cqw;
+    border-bottom: 1px solid #ccc;
+    text-align: center;
+    font-size: 3.3cqw;
+}
+
+.mx-news-category {
+    color: #307b41;
+    font-family: Arial, sans-serif;
+    font-size: 3cqw;
+    font-weight: bold;
+    letter-spacing: 0.4cqw;
+}
+
+.mx-news-art {
+    margin: 3cqw 0;
+    padding: 5cqw 1cqw;
+    background: #e4efdb;
+    text-align: center;
+    font-size: 15cqw;
+}
+
+
+/* ========================================
+   GURKENRECHTE E. V.
+   ======================================== */
+
+.mx-rights {
+    background: #f5f8ee;
+}
+
+.mx-rights-header {
+    padding: 4cqw;
+    background: #153f23;
+    color: white;
+    font-size: 4.6cqw;
+    font-weight: 900;
+}
+
+.mx-rights-hero {
+    padding: 6cqw 4cqw;
+    background: #327b39;
+    color: white;
+    text-align: center;
+}
+
+.mx-rights-hero > div {
+    font-size: 25cqw;
+}
+
+.mx-rights-hero h1 {
+    font-size: 9cqw;
+    font-weight: 900;
+}
+
+.mx-rights h2 {
+    color: #245c2e;
+}
+
+.mx-rights-card {
+    margin: 3cqw 0;
+    padding: 4cqw;
+    border-left: 4px solid #327b39;
+    background: #e1edd6;
+}
+
+.mx-rights-button {
+    margin: 4cqw 0;
+    padding: 4cqw;
+    background: #245c2e;
+    color: white;
+    text-align: center;
+    font-weight: bold;
+}
