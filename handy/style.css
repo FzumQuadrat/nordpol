@@ -5851,3 +5851,531 @@ button:focus-visible {
     }
 
 }
+
+/* ========================================
+   BÄCKEREI ZIMTSTERN
+   ======================================== */
+
+.zs-site {
+    --zs-bordeaux: #711d2b;
+    --zs-dark: #46131c;
+    --zs-gold: #b38b46;
+    --zs-cream: #f8efdf;
+    --zs-text: #49352c;
+
+    min-height: 100%;
+    background: #fffcf6;
+    color: var(--zs-text);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 3.8cqw;
+    line-height: 1.65;
+    text-align: left;
+}
+
+.zs-site h1,
+.zs-site h2,
+.zs-site h3 {
+    font-family: Georgia, "Times New Roman", serif;
+    line-height: 1.2;
+    color: var(--zs-bordeaux);
+}
+
+.zs-site h1 {
+    margin: 3cqw 0;
+    font-size: 8cqw;
+    font-weight: normal;
+}
+
+.zs-site h2 {
+    margin: 3cqw 0;
+    font-size: 6.2cqw;
+    font-weight: normal;
+}
+
+.zs-site h3 {
+    margin: 2cqw 0;
+    font-size: 4.7cqw;
+}
+
+.zs-site p {
+    margin: 3cqw 0;
+}
+
+.zs-site img {
+    display: block;
+    max-width: 100%;
+}
+
+.zs-site button {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.zs-center {
+    text-align: center;
+}
+
+.zs-section {
+    padding: 8cqw 6cqw;
+}
+
+.zs-cream {
+    background: var(--zs-cream);
+}
+
+.zs-small {
+    font-size: 3cqw;
+}
+
+.zs-full-image {
+    width: 100%;
+}
+
+.zs-eyebrow {
+    display: block;
+    color: var(--zs-gold);
+    font-size: 2.8cqw;
+    font-weight: bold;
+    letter-spacing: 0.6cqw;
+    line-height: 1.5;
+}
+
+.zs-divider {
+    margin: 3cqw auto;
+    color: var(--zs-gold);
+    font-size: 5cqw;
+}
+
+.zs-subtitle {
+    font-family: Georgia, serif;
+    font-size: 4.5cqw;
+    font-style: italic;
+    color: var(--zs-bordeaux);
+}
+
+
+/* KOPFBEREICH */
+
+.zs-topbar {
+    padding: 1.8cqw;
+    background: var(--zs-bordeaux);
+    color: #fff3d8;
+    font-size: 2.8cqw;
+    letter-spacing: 0.3cqw;
+    text-align: center;
+}
+
+.zs-header {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 3cqw 5cqw;
+    background: #fffaf0;
+    border-bottom: 1px solid #e5d6bd;
+}
+
+.zs-logo-button {
+    padding: 0;
+    border: 0;
+    background: transparent;
+}
+
+.zs-logo {
+    width: 34cqw;
+    max-height: 34cqw;
+    object-fit: contain;
+}
+
+.zs-menu-button {
+    position: absolute;
+    right: 5cqw;
+    top: 50%;
+    transform: translateY(-50%);
+    padding: 2cqw;
+    border: 0;
+    background: transparent;
+    color: var(--zs-bordeaux);
+    font-size: 7cqw;
+    line-height: 1;
+}
+
+
+/* NAVIGATION */
+
+.zs-navigation {
+    display: flex;
+    flex-direction: column;
+    padding: 2cqw 5cqw;
+    background: #fffaf0;
+    border-bottom: 1px solid #e5d6bd;
+}
+
+.zs-navigation[hidden] {
+    display: none !important;
+}
+
+.zs-navigation button {
+    padding: 3.5cqw;
+    border: 0;
+    border-bottom: 1px solid #eadfce;
+    background: transparent;
+    color: var(--zs-bordeaux);
+    text-align: left;
+    font-size: 4cqw;
+}
+
+.zs-navigation button:last-child {
+    border-bottom: 0;
+}
+
+.zs-navigation .zs-active {
+    background: var(--zs-cream);
+    font-weight: bold;
+}
+
+
+/* HERO */
+
+.zs-hero {
+    position: relative;
+    min-height: 100cqw;
+    overflow: hidden;
+    background: #3a2117;
+}
+
+.zs-hero > img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.zs-hero-overlay {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+    min-height: 100cqw;
+    padding: 8cqw 5cqw;
+    background: linear-gradient(
+        transparent 5%,
+        rgba(30, 12, 8, 0.35) 35%,
+        rgba(30, 12, 8, 0.88) 100%
+    );
+    color: white;
+    text-align: center;
+}
+
+.zs-hero-overlay h1 {
+    color: #fff9ec;
+    font-size: 10cqw;
+    text-shadow: 0 2px 8px #0008;
+}
+
+.zs-hero-overlay p {
+    color: #fff3df;
+}
+
+.zs-hero-overlay .zs-eyebrow {
+    color: #e8c77d;
+}
+
+
+/* BUTTONS */
+
+.zs-button {
+    display: inline-block;
+    margin: 3cqw 0 0;
+    padding: 3.5cqw 5cqw;
+    border: 1px solid var(--zs-bordeaux);
+    border-radius: 1cqw;
+    background: var(--zs-bordeaux);
+    color: white;
+    font-size: 3.5cqw;
+    font-weight: bold;
+    letter-spacing: 0.15cqw;
+}
+
+.zs-button-secondary {
+    background: transparent;
+    color: var(--zs-bordeaux);
+}
+
+.zs-button:active {
+    opacity: 0.8;
+}
+
+
+/* PRODUKTHIGHLIGHT */
+
+.zs-feature {
+    margin: 0 4cqw 5cqw;
+    overflow: hidden;
+    border: 1px solid #e4d5ba;
+    border-radius: 2cqw;
+    background: var(--zs-cream);
+    box-shadow: 0 2cqw 5cqw #52321c12;
+}
+
+.zs-feature > img {
+    width: 100%;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+}
+
+.zs-feature-content {
+    padding: 6cqw;
+}
+
+.zs-tag {
+    display: inline-block;
+    padding: 1.5cqw 2.5cqw;
+    border-radius: 0.5cqw;
+    background: var(--zs-bordeaux);
+    color: #fff4d8;
+    font-size: 2.5cqw;
+    font-weight: bold;
+    letter-spacing: 0.3cqw;
+}
+
+
+/* UNSERE WERTE */
+
+.zs-values {
+    display: grid;
+    gap: 3cqw;
+    margin-top: 5cqw;
+}
+
+.zs-value {
+    padding: 4cqw;
+    border: 1px solid #e9dbc5;
+    background: #fffaf1;
+}
+
+.zs-value > span {
+    display: block;
+    color: var(--zs-gold);
+    font-size: 9cqw;
+    line-height: 1;
+}
+
+.zs-value p {
+    margin: 1cqw 0;
+    font-size: 3.4cqw;
+}
+
+.zs-story-preview {
+    background: var(--zs-cream);
+}
+
+.zs-story-preview > img {
+    width: 100%;
+}
+
+
+/* SORTIMENT */
+
+.zs-product-list {
+    display: grid;
+    gap: 3cqw;
+    margin-top: 5cqw;
+}
+
+.zs-product-card {
+    display: flex;
+    align-items: center;
+    gap: 4cqw;
+    padding: 4cqw;
+    border: 1px solid #e9dbc5;
+    border-radius: 1.5cqw;
+    background: #fffaf1;
+}
+
+.zs-product-icon {
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    width: 14cqw;
+    height: 14cqw;
+    border-radius: 50%;
+    background: var(--zs-cream);
+    font-size: 7cqw;
+}
+
+.zs-product-card h3 {
+    font-size: 4.4cqw;
+}
+
+.zs-product-card p {
+    margin: 1cqw 0;
+    font-size: 3.3cqw;
+}
+
+.zs-product-price {
+    margin-top: 5cqw;
+    color: var(--zs-bordeaux);
+    font-size: 6cqw;
+    font-family: Georgia, serif;
+    font-weight: bold;
+}
+
+.zs-availability {
+    margin-top: 1cqw;
+    color: #527043;
+    font-size: 3cqw;
+}
+
+
+/* ZITATE */
+
+.zs-quote {
+    margin: 5cqw 0;
+    padding: 4cqw;
+    border-left: 3px solid var(--zs-gold);
+    background: #f1e5d0;
+    color: var(--zs-bordeaux);
+    font-family: Georgia, serif;
+    font-size: 4.4cqw;
+    font-style: italic;
+}
+
+.zs-quote cite {
+    display: block;
+    margin-top: 3cqw;
+    font-size: 3.2cqw;
+}
+
+.zs-signature {
+    color: var(--zs-bordeaux);
+    font-family: cursive;
+    font-size: 7cqw;
+    font-style: italic;
+}
+
+
+/* GESCHICHTE */
+
+.zs-photo {
+    margin: 0 4cqw;
+}
+
+.zs-photo img {
+    width: 100%;
+    border-radius: 1cqw;
+}
+
+.zs-photo figcaption {
+    padding: 2cqw;
+    color: #8d7965;
+    font-size: 3cqw;
+    font-style: italic;
+    text-align: center;
+}
+
+.zs-timeline {
+    margin-left: 2cqw;
+    padding-left: 6cqw;
+    border-left: 2px solid var(--zs-gold);
+}
+
+.zs-timeline-item {
+    position: relative;
+    padding-bottom: 6cqw;
+}
+
+.zs-timeline-item::before {
+    content: "";
+    position: absolute;
+    left: calc(-6cqw - 6px);
+    top: 1.5cqw;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: var(--zs-gold);
+}
+
+.zs-year {
+    color: var(--zs-gold);
+    font-family: Georgia, serif;
+    font-size: 5.5cqw;
+    font-weight: bold;
+}
+
+
+/* KONTAKT */
+
+.zs-contact-card {
+    margin-bottom: 4cqw;
+    padding: 5cqw;
+    border: 1px solid #e4d5ba;
+    border-radius: 1.5cqw;
+    background: #fffaf1;
+    overflow-wrap: anywhere;
+}
+
+.zs-contact-icon {
+    color: var(--zs-gold);
+    font-size: 8cqw;
+    line-height: 1;
+}
+
+.zs-hours {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 3.3cqw;
+}
+
+.zs-hours td {
+    padding: 2cqw 0;
+    border-bottom: 1px solid #e5d6bd;
+}
+
+.zs-hours td:last-child {
+    text-align: right;
+}
+
+
+/* FUSSZEILE */
+
+.zs-footer {
+    padding: 7cqw 5cqw;
+    background: var(--zs-dark);
+    color: #f4e3c9;
+    text-align: center;
+}
+
+.zs-footer-logo {
+    width: 27cqw;
+    margin: 0 auto 4cqw;
+}
+
+.zs-footer h3 {
+    color: #fff3d8;
+}
+
+.zs-footer-links {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2cqw;
+    margin: 5cqw 0;
+}
+
+.zs-footer-links button {
+    padding: 1cqw;
+    border: 0;
+    background: transparent;
+    color: #f4e3c9;
+    font-size: 3.5cqw;
+}
+
+.zs-footer-line {
+    height: 1px;
+    margin: 5cqw 0;
+    background: #ffffff30;
+}
