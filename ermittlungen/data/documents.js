@@ -82,3 +82,127 @@ documents.push({
         }
     ]
 });
+
+// ==========================================
+// ERMITTLUNGEN – DILLBERT DILLGURKE
+// Freigabe: 16.12.2026
+// ==========================================
+
+// A-016 – Buchungsbestätigung Polarexpress
+
+documents.push({
+    id: "A-016",
+    type: "document",
+    title: "Buchungsbestätigung Polarexpress",
+
+    description:
+        "Durch die Nordpolare Eisbahngesellschaft (NEG) " +
+        "bereitgestellte Buchungsunterlagen einer Zugreise " +
+        "von Dillbert Dillgurke.",
+
+    releaseDate: "16.12.2026",
+    isNew: true,
+
+    pages: [
+        {
+            src: "assets/A-016/buchungsbestaetigung.png",
+            label: "Buchungsbestätigung vom 26.10.2026"
+        }
+    ]
+});
+
+
+// A-017 – Videoüberwachung Hauptbahnhof
+
+documents.push({
+    id: "A-017",
+    type: "document",
+    title: "Videoüberwachung – Hauptbahnhof Nordpol",
+
+    description:
+        "Auszüge aus dem Videoüberwachungssystem " +
+        "des Nordpoler Hauptbahnhofs mit automatisierter " +
+        "Personenerkennung.",
+
+    releaseDate: "16.12.2026",
+    isNew: true,
+
+    pages: [
+        {
+            src: "assets/A-017/bahnhof-ueberwachung.png",
+            label: "Kameraaufzeichnungen vom 29.11.2026"
+        }
+    ]
+});
+
+
+// A-018 – Auskunft Hotel Festive Season
+
+documents.push({
+    id: "A-018",
+    type: "document",
+    title: "Auskunft – Hotel Festive Season",
+
+    description:
+        "Schriftliche Auskunft der Hotelleitung " +
+        "zu den Buchungs- und Aufenthaltsdaten " +
+        "von Dillbert Dillgurke.",
+
+    releaseDate: "16.12.2026",
+    isNew: true,
+
+    pages: [
+        {
+            src: "assets/A-018/hotelauskunft.png",
+            label: "Auskunftsschreiben vom 14.12.2026"
+        }
+    ]
+});
+
+
+// A-019 – Videoüberwachung Hotel
+
+documents.push({
+    id: "A-019",
+    type: "document",
+    title: "Videoüberwachung – Hotel Festive Season",
+
+    description:
+        "Durch die Hotelleitung bereitgestellte Auszüge " +
+        "aus dem hauseigenen Videoüberwachungssystem " +
+        "für den Zeitraum vom 29.11. bis 01.12.2026.",
+
+    releaseDate: "16.12.2026",
+    isNew: true,
+
+    pages: [
+        {
+            src: "assets/A-019/hotel-ueberwachung.png",
+            label: "Kameraaufzeichnungen – Hotel Festive Season"
+        }
+    ]
+});
+
+
+// A-020 – Auskunft NEG
+
+documents.push({
+    id: "A-020",
+    type: "document",
+    title: "Auskunft – Nordpolare Eisbahngesellschaft",
+
+    description:
+        "Antwortschreiben der Nordpolaren Eisbahngesellschaft " +
+        "(NEG) auf ein polizeiliches Auskunftsersuchen " +
+        "zu weiteren Überwachungsaufnahmen.",
+
+    releaseDate: "16.12.2026",
+    isNew: true,
+
+    pages: [
+        {
+            src: "assets/A-020/neg-auskunft.png",
+            label: "Auskunftsschreiben vom 15.12.2026"
+        }
+    ]
+});
