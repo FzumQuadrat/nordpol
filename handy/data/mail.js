@@ -1,4 +1,4 @@
-const pickoloMailAddress = "derechtepickolo@gmx.de";
+const pickoloMailAddress = "wichtel.pickolo@web.de";
 
 const wichtelMails = [
 
