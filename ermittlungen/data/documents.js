@@ -221,3 +221,18 @@ documents.push({
         }
     ]
 });
+
+documents.push({
+    id: "A-005-3",
+    type: "document",
+    title: "Zeitungsartikel – Gefallene Sternchen",
+    description: "Exklusivinterview mit Rüdiger Rotnase aus der Boulevardzeitung NORDPOL EXPRESS vom 10.09.2026. Sichergestellt in Pickolos Wohnung.",
+    releaseDate: "18.12.2026",
+    isNew: true,
+    pages: [
+        {
+            src: "assets/A-005-3/zeitungsartikel.png",
+            label: "Gefallene Sternchen – Rüdiger Rotnase"
+        }
+    ]
+});
