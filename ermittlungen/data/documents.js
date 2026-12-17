@@ -206,3 +206,18 @@ documents.push({
         }
     ]
 });
+
+documents.push({
+    id: "A-005-2",
+    type: "document",
+    title: "Zeitungsartikel – Rüdiger Rotnase",
+    description: "Zeitungsausschnitt aus dem Nordpoler Weihnachtsboten vom 07.09.2024. Sichergestellt in Pickolos Wohnung.",
+    releaseDate: "18.12.2026",
+    isNew: true,
+    pages: [
+        {
+            src: "assets/A-005-2/zeitungsartikel.png",
+            label: "Zeitungsartikel vom 07.09.2024"
+        }
+    ]
+});
