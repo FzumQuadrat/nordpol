@@ -236,3 +236,55 @@ documents.push({
         }
     ]
 });
+
+// ======================================================
+// NEUE ERMITTLUNGSUNTERLAGEN – 18.12.2026
+// ======================================================
+
+// A-005-4 – Rüdigers Unfall
+documents.push({
+    id: "A-005-4",
+    type: "document",
+    title: "Zeitungsartikel – Rüdigers Trainingsunfall",
+    description: "Zeitungsausschnitt aus dem Nordpoler Weihnachtsboten vom 11.09.2024. Sichergestellt in Pickolos Wohnung.",
+    releaseDate: "18.12.2026",
+    isNew: true,
+    pages: [
+        {
+            src: "assets/A-005-4/zeitungsartikel.png",
+            label: "Zeitungsartikel vom 11.09.2024"
+        }
+    ]
+});
+
+// A-005-5 – Investigativreportage
+documents.push({
+    id: "A-005-5",
+    type: "document",
+    title: "Zeitungsartikel – Gurken-Skandal am Nordpol",
+    description: "Zeitungsausschnitt aus dem Nordpoler Klatschblatt vom 10.11.2026. Sichergestellt in Pickolos Wohnung.",
+    releaseDate: "18.12.2026",
+    isNew: true,
+    pages: [
+        {
+            src: "assets/A-005-5/zeitungsartikel.png",
+            label: "Investigativreportage vom 10.11.2026"
+        }
+    ]
+});
+
+// A-021 – Aktuelle Tageszeitung
+documents.push({
+    id: "A-021",
+    type: "document",
+    title: "Nordpoler Weihnachtsbote – 18.12.2026",
+    description: "Titelseite der aktuellen Ausgabe des Nordpoler Weihnachtsboten vom 18.12.2026.",
+    releaseDate: "18.12.2026",
+    isNew: true,
+    pages: [
+        {
+            src: "assets/A-021/zeitungsartikel.png",
+            label: "Titelseite vom 18.12.2026"
+        }
+    ]
+});
