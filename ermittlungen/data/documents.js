@@ -288,3 +288,40 @@ documents.push({
         }
     ]
 });
+
+/* =========================================
+   A-022 – Vernehmung Rüdiger Rotnase
+   ========================================= */
+
+documents.push({
+
+    id: "A-022",
+    type: "document",
+
+    title: "Vernehmungsprotokoll – Rüdiger Rotnase",
+
+    description: "Transkription der polizeilichen Vernehmung von Rüdiger Rotnase durch den Obersten Kriminalhauptkommissar Klaus Klingelbart.",
+
+    releaseDate: "20.12.2026",
+    isNew: true,
+
+    pages: [
+        {
+            src: "assets/A-022/seite-01.png",
+            label: "Vernehmungsprotokoll – Seite 1"
+        },
+        {
+            src: "assets/A-022/seite-02.png",
+            label: "Vernehmungsprotokoll – Seite 2"
+        },
+        {
+            src: "assets/A-022/seite-03.png",
+            label: "Vernehmungsprotokoll – Seite 3"
+        },
+        {
+            src: "assets/A-022/seite-04.png",
+            label: "Vernehmungsprotokoll – Seite 4"
+        }
+    ]
+
+});
