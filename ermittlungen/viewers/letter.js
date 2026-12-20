@@ -9,6 +9,12 @@ function renderLetterViewer(container, evidence) {
     let zoom = 1;
     let busy = false;
 
+    let currentPage = 0;
+
+    const isMultiPage =
+        Array.isArray(evidence.pages) &&
+        evidence.pages.length > 0;
+
     const assets = evidence.assets;
 
     const labels = {
@@ -102,8 +108,11 @@ function renderLetterViewer(container, evidence) {
 
     const app = container.querySelector(".lv-app");
 
-    if (evidence.id.startsWith("A-014-")) {
-        app.classList.add("lv-dillbert");
+    if (
+        evidence.id.startsWith("A-014-") ||
+        evidence.sender === "Dillbert Dillgurke"
+    ) {
+    app.classList.add("lv-dillbert");
     }
 
     const object = app.querySelector(".lv-object");
@@ -141,9 +150,11 @@ function renderLetterViewer(container, evidence) {
 
     function createLetter(side) {
 
-        const text = side === "front"
-            ? evidence.front
-            : evidence.back;
+        const text = isMultiPage
+            ? evidence.pages[currentPage]
+            : side === "front"
+                ? evidence.front
+                : evidence.back;
 
         return `
 
@@ -228,7 +239,15 @@ function renderLetterViewer(container, evidence) {
 
         }
 
-        status.textContent = labels[state];
+       if (
+            isMultiPage &&
+            (state === "letter-front" || state === "letter-back")
+        ) {
+            status.textContent =
+            `Brief – Seite ${currentPage + 1} von ${evidence.pages.length}`;
+        } else {
+            status.textContent = labels[state];
+        }
 
         renderActions();
         updateZoom();
@@ -298,30 +317,46 @@ function renderLetterViewer(container, evidence) {
 
 
             case "letter-front":
+case "letter-back":
 
-                buttons = [
-                    ["flip", "↻ Brief wenden"],
-                    ["fold", "Brief zusammenfalten"]
-                ];
+    if (isMultiPage) {
 
-                hint.textContent =
-                    "Beachten Sie auch die Rückseite des Schriftstücks.";
+        if (currentPage > 0) {
+            buttons.push([
+                "previous-page",
+                "← Vorherige Seite"
+            ]);
+        }
 
-                break;
+        if (currentPage < evidence.pages.length - 1) {
+            buttons.push([
+                "next-page",
+                "Nächste Seite →"
+            ]);
+        }
 
+        buttons.push([
+            "fold",
+            "Brief zusammenfalten"
+        ]);
 
-            case "letter-back":
+        hint.textContent =
+            "Untersuchen Sie sämtliche Seiten des Schreibens.";
 
-                buttons = [
-                    ["flip", "↻ Brief wenden"],
-                    ["fold", "Brief zusammenfalten"]
-                ];
+    } else {
 
-                hint.textContent =
-                    "Untersuchen Sie den vollständigen Inhalt des Briefes.";
+        buttons = [
+            ["flip", "↻ Brief wenden"],
+            ["fold", "Brief zusammenfalten"]
+        ];
 
-                break;
+        hint.textContent = state === "letter-front"
+            ? "Beachten Sie auch die Rückseite des Schriftstücks."
+            : "Untersuchen Sie den vollständigen Inhalt des Briefes.";
 
+    }
+
+    break;
         }
 
         actions.innerHTML = buttons.map(
@@ -497,7 +532,28 @@ function renderLetterViewer(container, evidence) {
         if (busy) return;
 
         switch (action) {
+            case "next-page":
 
+    if (
+        isMultiPage &&
+        currentPage < evidence.pages.length - 1
+    ) {
+        currentPage++;
+        transition("letter-front", "flip");
+    }
+
+    break;
+
+
+case "previous-page":
+
+    if (isMultiPage && currentPage > 0) {
+        currentPage--;
+        transition("letter-front", "flip");
+    }
+
+    break;
+                
             case "flip":
 
                 const opposite = {
@@ -549,9 +605,11 @@ function renderLetterViewer(container, evidence) {
 
             case "unfold":
 
-                transition("letter-front", "unfold");
+    currentPage = 0;
 
-                break;
+    transition("letter-front", "unfold");
+
+    break;
 
 
             case "fold":
@@ -645,12 +703,14 @@ function renderLetterViewer(container, evidence) {
 
                 case "reset":
 
-                    transition(
-                        "envelope-front",
-                        "reset"
-                    );
+    currentPage = 0;
 
-                    break;
+    transition(
+        "envelope-front",
+        "reset"
+    );
+
+    break;
 
             }
 
