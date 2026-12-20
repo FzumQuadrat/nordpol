@@ -336,4 +336,185 @@ letters.push(
 
 );
 
+/* =========================================
+   A-023 – Antwortschreiben Dillbert Dillgurke
+   ========================================= */
 
+letters.push({
+
+    id: "A-023",
+    type: "letter",
+
+    title: "Antwortschreiben – Dillbert Dillgurke",
+
+    description: "Postalisch eingegangene Beantwortung des polizeilichen Auskunftsersuchens durch den Bruder der vermissten Person.",
+
+    releaseDate: "20.12.2026",
+    isNew: true,
+
+    sender: "Dillbert Dillgurke",
+    recipient: "Wichtelpolizeidirektion Nordpol",
+
+    assets: {
+        ...dillbertAssets,
+        envelopeFront: "assets/dillbert/envelope-front-05.png"
+    },
+
+    pages: [
+
+        /* =====================================
+           SEITE 1
+           ===================================== */
+
+        `
+            <p>Gurkistan, 20. Dezember 2026</p>
+
+            <p><strong>Betreff: Ihr Auskunftsersuchen</strong><br>
+            Aktenzeichen: WKP-2026-2412-P</p>
+
+            <p>Sehr geehrter Herr Klingelbart,</p>
+
+            <p>vielen Dank für Ihr Schreiben. Die Nachricht über das Verschwinden meines kleinen Bruders hat mich zutiefst erschüttert. Seitdem mache ich mir große Sorgen um ihn.</p>
+
+            <p>Selbstverständlich bin ich bereit, Ihre Ermittlungen zu unterstützen. Nachfolgend möchte ich die mir übermittelten Fragen in der von Ihnen vorgegebenen Reihenfolge möglichst vollständig und gewissenhaft beantworten.</p>
+
+            <p><strong>1. Was war der Grund für Ihre Reise zum Nordpol?</strong></p>
+
+            <p>Der Grund meiner Reise war ausschließlich der beabsichtigte Besuch meines Bruders.</p>
+
+            <p>Seit seinem Weggang aus Gurkistan haben wir uns nicht mehr persönlich gesehen. Anfangs hatte ich noch gehofft, dass wir trotz der großen Entfernung regelmäßig miteinander in Kontakt bleiben würden. Leider erhielt ich auf meine Briefe nur selten und schließlich überhaupt keine Antwort mehr.</p>
+        `,
+
+        /* =====================================
+           SEITE 2
+           ===================================== */
+
+        `
+            <p>Ich weiß, dass Pickolo schon immer sehr vergesslich war. Dennoch fiel es mir zunehmend schwer, mir einzureden, dass er lediglich vergessen hatte, mir zu antworten.</p>
+
+            <p>Da das Weihnachtsfest bevorstand, beschloss ich Ende Oktober, ihn persönlich zu besuchen. Ich wollte wissen, wie es ihm geht, wie er lebt und ob er am Nordpol glücklich geworden ist. Außerdem wollte ich mit ihm darüber sprechen, ob er sich vorstellen könnte, wieder nach Gurkistan zurückzukehren.</p>
+
+            <p>Über meinen geplanten Besuch hatte ich ihn im Vorfeld nicht informiert. Einerseits wollte ich ihn überraschen, andererseits befürchtete ich, dass er möglicherweise Gründe finden würde, weshalb ein Besuch gerade ungünstig sei.</p>
+
+            <p><strong>2. Weshalb buchten Sie für Ihre Rückreise zwei Fahrkarten?</strong></p>
+
+            <p>Wie bereits erwähnt, hatte ich gehofft, Pickolo davon überzeugen zu können, gemeinsam mit mir nach Gurkistan zurückzukehren. Zumindest über die Weihnachtszeit hätte ich ihn gerne wieder bei mir gehabt.</p>
+        `,
+
+        /* =====================================
+           SEITE 3
+           ===================================== */
+
+        `
+            <p>Da die Züge in der Vorweihnachtszeit erfahrungsgemäß stark ausgelastet sind, hielt ich es für sinnvoll, bereits bei der Buchung eine zweite Fahrkarte zu erwerben. Auf diese Weise hätte Pickolo mich begleiten können, ohne dass wir uns kurzfristig um eine weitere Fahrkarte hätten bemühen müssen.</p>
+
+            <p>Ich habe bewusst zwei nebeneinanderliegende Sitzplätze reserviert. Den Fensterplatz hatte ich für Pickolo vorgesehen. Schon als kleine Gurke liebte er es, während unserer gemeinsamen Reisen aus dem Fenster zu schauen. Daran hat sich vermutlich bis heute nichts geändert.</p>
+
+            <p>Selbstverständlich hätte ich ihn niemals gegen seinen Willen zur Rückreise gedrängt. Die zweite Fahrkarte sollte lediglich sicherstellen, dass diese Möglichkeit bestand.</p>
+
+            <p><strong>3. Wo hielten Sie sich am 30. November 2026 auf, nachdem Sie das Hotel verlassen hatten?</strong></p>
+
+            <p>Nach dem Frühstück verließ ich das Hotel und begab mich zunächst zu Fuß in Richtung des Stadtzentrums. Da ich noch nie zuvor am Nordpol gewesen war, wollte ich mir einen kleinen Eindruck von der Stadt verschaffen.</p>
+        `,
+
+        /* =====================================
+           SEITE 4
+           ===================================== */
+
+        `
+            <p>Im weiteren Verlauf des Tages suchte ich die Wohnung meines Bruders auf. Nachdem ich mich dazu entschieden hatte, ihn nicht persönlich anzusprechen, ging ich zunächst ziellos durch die Straßen. Ich war zu diesem Zeitpunkt emotional sehr aufgewühlt und benötigte etwas Zeit, um meine Gedanken zu ordnen.</p>
+
+            <p>Schließlich kehrte ich in eine Gaststätte ein. Ursprünglich beabsichtigte ich, dort lediglich einen Glühwein zu trinken. Bedauerlicherweise blieb es nicht bei diesem einen Getränk.</p>
+
+            <p>Ich muss zu meinem Bedauern einräumen, dass ich im Laufe meines Aufenthalts eine größere Menge Glühwein mit Schuss konsumierte. Dies entspricht keineswegs meinen üblichen Gewohnheiten. Ich trinke normalerweise nur zu besonderen Anlässen und auch dann in sehr überschaubaren Mengen.</p>
+
+            <p>Aufgrund meines damaligen Zustands kann ich weder den Namen noch die genaue Anschrift der Gaststätte angeben. Auch an die Uhrzeit meines Eintreffens und meines Aufbruchs erinnere ich mich nicht zuverlässig.</p>
+
+            <p>Ich habe versucht, anhand meiner Erinnerungen den Tagesablauf möglichst genau zu rekonstruieren. Leider ist mir dies bislang nicht vollständig gelungen.</p>
+        `,
+
+        /* =====================================
+           SEITE 5
+           ===================================== */
+
+        `
+            <p>Ich erinnere mich lediglich daran, dass ich am Abend in mein Hotelzimmer zurückkehrte. Dort verbrachte ich die restliche Zeit bis zu meiner Abreise am folgenden Morgen.</p>
+
+            <p>Mir ist bewusst, dass diese Angaben für Ihre Ermittlungen möglicherweise nicht ausreichend sind. Ich bedauere dies außerordentlich.</p>
+
+            <p><strong>4. Hatten Sie während Ihres Aufenthalts am Nordpol persönlichen Kontakt zu Ihrem Bruder?</strong></p>
+
+            <p>Nein. Zu einem persönlichen Gespräch ist es nicht gekommen. Ich habe Pickolo jedoch am 30. November durch eines der Fenster seiner Wohnung gesehen.</p>
+
+            <p>Als ich vor seiner Wohnung stand, war ich zunächst fest entschlossen, an seiner Tür zu klingeln. Durch das Fenster konnte ich erkennen, dass er damit beschäftigt war, Weihnachtsgeschenke einzupacken.</p>
+
+            <p>Überall lagen Geschenkpapier, Schleifen und Bastelmaterialien verteilt. Ein Stück Klebeband hatte sich an seiner Weihnachtsmütze verfangen, und eines der Geschenke war offenbar bereits mehrfach wieder ausgepackt worden.</p>
+
+            <p>Es erinnerte mich sehr an unsere gemeinsame Kindheit.</p>
+        `,
+
+        /* =====================================
+           SEITE 6
+           ===================================== */
+
+        `
+            <p>Was mich jedoch besonders berührte, war die Freude, mit der er seiner Beschäftigung nachging. Er lächelte, betrachtete seine Geschenke und schien vollkommen in seiner kleinen Weihnachtswelt versunken zu sein.</p>
+
+            <p>In diesem Moment wurde mir bewusst, dass mein Wunsch, ihn wieder mit nach Hause zu nehmen, möglicherweise vor allem meinem eigenen Bedürfnis entsprang.</p>
+
+            <p>Pickolo hatte sich am Nordpol offenbar ein Leben aufgebaut, in dem er glücklich war. Er hatte eine Aufgabe gefunden, auf die er stolz war und die ihm etwas bedeutete.</p>
+
+            <p>Ich brachte es nicht übers Herz, ihn aus dieser Welt herauszureißen.</p>
+
+            <p>Gleichzeitig muss ich zugeben, dass mich auch eine gewisse Angst davon abhielt, an seiner Tür zu klingeln. Ich hatte mir unser Wiedersehen über Jahre hinweg vorgestellt. Ich fürchtete, dass seine Freude darüber möglicherweise nicht so groß sein würde wie meine.</p>
+
+            <p>Vielleicht hatte er mich tatsächlich vergessen. Ich weiß nicht, ob ich es in diesem Moment ertragen hätte, das herauszufinden.</p>
+
+            <p>Aus diesen Gründen entschied ich mich, wieder zu gehen, ohne mich bemerkbar zu machen.</p>
+        `,
+
+        /* =====================================
+           SEITE 7
+           ===================================== */
+
+        `
+            <p><strong>5. Wie ist Ihre Äußerung im Brief vom 24. Oktober 2026 zu verstehen, wonach Sie Ihren Bruder am liebsten entführen und wieder mit nach Hause nehmen würden?</strong></p>
+
+            <p>Ich kann nachvollziehen, dass diese Formulierung unter den gegenwärtigen Umständen Anlass zu Nachfragen gibt.</p>
+
+            <p>Ich versichere Ihnen jedoch ausdrücklich, dass diese Äußerung zu keinem Zeitpunkt wörtlich gemeint war.</p>
+
+            <p>Als ich diesen Brief verfasste, war ich traurig und enttäuscht. Ich hatte erneut längere Zeit nichts von meinem Bruder gehört und vermisste ihn sehr.</p>
+
+            <p>Seit unserer Kindheit habe ich mich für Pickolo verantwortlich gefühlt. Ich habe ihm geholfen, wenn er etwas vergessen hatte, seine Angelegenheiten geordnet und versucht, ihn vor den Folgen seiner eigenen Unachtsamkeit zu bewahren.</p>
+
+            <p>Nach seinem Weggang fiel es mir schwer, mich daran zu gewöhnen, dass er mich offenbar nicht mehr in demselben Maße benötigte wie früher.</p>
+
+            <p>Meine Äußerung war Ausdruck dieser Gefühle und keinesfalls die Ankündigung einer beabsichtigten Handlung.</p>
+
+            <p>Ich würde meinem Bruder niemals etwas antun.</p>
+        `,
+
+        /* =====================================
+           SEITE 8
+           ===================================== */
+
+        `
+            <p>Ich hoffe, dass meine Antworten zur Aufklärung seines Verschwindens beitragen können. Sollten Sie weitere Informationen benötigen, stehe ich Ihnen selbstverständlich jederzeit zur Verfügung.</p>
+
+            <p>Seit ich von seinem Verschwinden erfahren habe, denke ich immer wieder an jenen Nachmittag zurück. Ich frage mich, ob die Dinge anders verlaufen wären, wenn ich einfach an seiner Tür geklingelt hätte.</p>
+
+            <p>Es fällt mir schwer, diesen Gedanken wieder loszuwerden.</p>
+
+            <p>Ich bitte Sie, mich über neue Erkenntnisse zu seinem Aufenthaltsort zu informieren.</p>
+
+            <p>Mit freundlichen Grüßen</p>
+
+            <p class="signature">Dillbert Dillgurke</p>
+
+            <p>P.S.: Sollten Sie meinen Bruder finden, richten Sie ihm bitte aus, dass er sich wegen der unbeantworteten Briefe keine Gedanken machen muss. Ich würde mich einfach freuen, wieder von ihm zu hören.</p>
+        `
+
+    ]
+
+});
