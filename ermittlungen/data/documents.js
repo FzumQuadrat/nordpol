@@ -325,3 +325,91 @@ documents.push({
     ]
 
 });
+
+
+documents.push(
+  {
+    id: "A-006",
+    type: "document",
+    title: "Veranstaltungsflyer – Nordpoler Kulturwochen",
+    description: "Bei der Wohnungsdurchsuchung sichergestellter Veranstaltungsflyer mit handschriftlichen Anmerkungen der vermissten Person.",
+    releaseDate: "21.12.2026",
+    isNew: true,
+    pages: [
+      {
+        src: "assets/A-006/flyer.png",
+        label: "Veranstaltungsflyer"
+      }
+    ]
+  },
+  {
+    id: "A-007-3",
+    type: "document",
+    title: "Ernennungsurkunde – Weihnachtswichtel",
+    description: "Offizielle Ernennungsurkunde der Wichtelverwaltung des Nordpols vom 25. November 2025. Sichergestellt im Rahmen der Wohnungsdurchsuchung.",
+    releaseDate: "21.12.2026",
+    isNew: true,
+    pages: [
+      {
+        src: "assets/A-007-3/urkunde.png",
+        label: "Ernennungsurkunde"
+      }
+    ]
+  },
+  {
+    id: "A-024",
+    type: "document",
+    title: "Nordpoler Weihnachtsbote – 21.12.2026",
+    description: "Aktuelle Ausgabe des Nordpoler Weihnachtsboten mit einem Bericht über die internationale Weihnachtsbäckereigala.",
+    releaseDate: "21.12.2026",
+    isNew: true,
+    pages: [
+      {
+        src: "assets/A-024/zeitungsartikel.png",
+        label: "Zeitungstitelseite"
+      }
+    ]
+  },
+  {
+    id: "A-025",
+    type: "document",
+    title: "Vernehmungsprotokoll – Zora Zimtstern",
+    description: "Transkription der polizeilichen Vernehmung von Zora Zimtstern durch den Obersten Kriminalhauptkommissar Klaus Klingelbart.",
+    releaseDate: "21.12.2026",
+    isNew: true,
+    pages: [
+      {
+        src: "assets/A-025/seite-01.png",
+        label: "Vernehmungsprotokoll – Seite 1"
+      },
+      {
+        src: "assets/A-025/seite-02.png",
+        label: "Vernehmungsprotokoll – Seite 2"
+      },
+      {
+        src: "assets/A-025/seite-03.png",
+        label: "Vernehmungsprotokoll – Seite 3"
+      },
+      {
+        src: "assets/A-025/seite-04.png",
+        label: "Vernehmungsprotokoll – Seite 4"
+      },
+      {
+        src: "assets/A-025/seite-05.png",
+        label: "Vernehmungsprotokoll – Seite 5"
+      },
+      {
+        src: "assets/A-025/seite-06.png",
+        label: "Vernehmungsprotokoll – Seite 6"
+      },
+      {
+        src: "assets/A-025/seite-07.png",
+        label: "Vernehmungsprotokoll – Seite 7"
+      },
+      {
+        src: "assets/A-025/seite-08.png",
+        label: "Vernehmungsprotokoll – Seite 8"
+      }
+    ]
+  }
+);
