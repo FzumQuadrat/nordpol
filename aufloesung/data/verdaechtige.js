@@ -227,7 +227,7 @@ const verdaechtige = [
     {
         id: "ruediger",
         name: "Rüdiger Rotnase",
-        image: "assets/ruediger.png",
+        image: "assets/rudiger.png",
         guilty: false,
 
         title: "Rüdiger Rotnase",
@@ -263,7 +263,7 @@ const verdaechtige = [
     {
         id: "tannengruen",
         name: "Prof. Dr. Dr. Theodor Tannengrün",
-        image: "assets/tannengruen.png",
+        image: "assets/tannengrun.png",
         guilty: true,
 
         title: "Professor Tannengrün",
