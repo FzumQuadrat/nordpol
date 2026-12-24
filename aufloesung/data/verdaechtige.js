@@ -2131,60 +2131,7 @@ const verdaechtige = [
 
             <h2>Operation Weihnachtsrettung</h2>
 
-            <p>
-                Aufgrund der besonderen Bedeutung
-                des Falles wurde das
-                <strong>Sonderwichtelkommando (SWK)</strong>
-                mit der Durchsuchung des Instituts
-                und der Befreiung Pickolos beauftragt.
-            </p>
-
-            <p>
-                In einem abgeschlossenen
-                Forschungsraum entdeckten die
-                Einsatzkräfte schließlich
-                die vermisste Weihnachtsgurke.
-            </p>
-
-            <p>
-                Pickolo war wohlauf.
-            </p>
-
-            <p>
-                Abgesehen von einer erheblichen
-                Menge angestauter Weihnachtsvorfreude
-                und dem dringenden Bedürfnis,
-                endlich seine Geschenke auszupacken,
-                konnten keine gesundheitlichen
-                Beeinträchtigungen festgestellt werden.
-            </p>
-
-            <p>
-                Seine erste Frage nach
-                der Befreiung lautete:
-            </p>
-
-            <p>
-                <em>
-                    „Wie viele Tage sind es
-                    eigentlich noch bis Weihnachten?“
-                </em>
-            </p>
-
-            <p>
-                Als ihm die Einsatzkräfte
-                mitteilten, dass heute
-                Heiligabend sei, geriet
-                Pickolo in helle Aufregung.
-            </p>
-
-            <p>
-                Er hatte schließlich
-                noch einen äußerst wichtigen
-                Termin bei Johanna.
-            </p>
-
-
+            
             <h2>Die Wahrheit</h2>
 
             <p>
@@ -2214,47 +2161,17 @@ const verdaechtige = [
                 aufgeklärt werden.
             </p>
 
-
-            <h2>Eine letzte Amtshandlung</h2>
-
             <p>
-                Nach seiner erfolgreichen
-                Befreiung bestand Pickolo darauf,
-                unverzüglich zu Johanna
-                gebracht zu werden.
+                Unmittelbar nach der Festnahme
+                Tannengrüns wurde das
+                Sonderwichtelkommando (SWK)
+                mit der Befreiung Pickolos beauftragt.
             </p>
 
             <p>
-                Das Sonderwichtelkommando
-                kam diesem Wunsch nach.
-            </p>
-
-            <p>
-                Im Rahmen einer letzten
-                streng geheimen Sonderoperation
-                wurde Pickolo sicher an seinen
-                Bestimmungsort überführt.
-            </p>
-
-            <p>
-                Dort wurde er an einem
-                geeigneten weihnachtlichen
-                Aufenthaltsort platziert.
-            </p>
-
-            <p>
-                <strong>
-                    Unter dem Tannenbaum.
-                </strong>
-            </p>
-
-            <p>
-                Dort wartet er jetzt auf dich,
-                Johanna.
-            </p>
-
-            <p>
-                Weihnachten kann endlich beginnen.
+                Der abschließende Einsatzbericht
+                steht nach vollständiger Sichtung
+                aller Fallauflösungen zur Verfügung.
             </p>
 
         `,
@@ -2262,15 +2179,10 @@ const verdaechtige = [
         verdict: `
             Prof. Dr. Dr. Theodor Tannengrün wurde
             als Verantwortlicher für die Entführung
-            identifiziert und festgenommen.
-
-            Pickolo wurde durch das Sonderwichtelkommando
-            erfolgreich befreit und sicher zu Johanna
-            überführt.
-
-            AKTE PICKOLO – FALL ABGESCHLOSSEN.
+            identifiziert und vorläufig festgenommen.
         `
     },
+
 
 
 
