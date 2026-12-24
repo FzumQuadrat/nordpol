@@ -516,3 +516,24 @@ documents.push({
     ]
 
 });
+
+documents.push({
+
+    id: "A-031",
+    type: "document",
+
+    title: "Auskunft – Nordpol Telekom",
+
+    description: "Ergebnis des polizeilichen Auskunftsersuchens zur Identifizierung der unterdrückten Rufnummern auf dem Mobiltelefon der vermissten Person.",
+
+    releaseDate: "24.12.2026",
+    isNew: true,
+
+    pages: [
+        {
+            src: "assets/A-031/verbindungsdaten.png",
+            label: "Telekommunikationsauskunft"
+        }
+    ]
+
+});
