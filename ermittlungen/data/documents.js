@@ -495,3 +495,24 @@ documents.push({
     }))
 
 });
+
+documents.push({
+
+    id: "A-030",
+    type: "document",
+
+    title: "Fotografische Aufnahme – Kulturwochen",
+
+    description: "Im Zuge der Ermittlungen sichergestellte Aufnahme vom 18.11.2026 im Kulturhaus Nordpol.",
+
+    releaseDate: "24.12.2026",
+    isNew: true,
+
+    pages: [
+        {
+            src: "assets/A-030/selfie.png",
+            label: "Fotografische Aufnahme"
+        }
+    ]
+
+});
