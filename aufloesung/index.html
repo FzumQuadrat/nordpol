@@ -1,1 +1,166 @@
 
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Akte Pickolo | Abschließende Fallbewertung</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="data/verdaechtige.js" defer></script>
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header class="police-header">
+        <img src="assets/logo.png" alt="Polizei Nordpol">
+
+        <div class="header-info">
+            <span>WICHTELPOLIZEIDIREKTION NORDPOL</span>
+            <strong>Abschließende Fallbewertung</strong>
+            <small>WKP-2026-2412-P</small>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- VERDÄCHTIGENAUSWAHL -->
+
+        <section id="selection-screen" class="screen">
+
+            <div class="intro">
+                <span class="eyebrow">AKTE PICKOLO · 24.12.2026</span>
+
+                <h1>Wer hat Pickolo entführt?</h1>
+
+                <p>
+                    Die Ermittlungen sind abgeschlossen.
+                    Sämtliche Beweismittel wurden ausgewertet
+                    und die Aussagen der Verdächtigen überprüft.
+                </p>
+
+                <p>
+                    Nun liegt es an Ihnen, Sonderermittlerin Steuper,
+                    eine abschließende Entscheidung zu treffen.
+                </p>
+            </div>
+
+            <div id="suspect-grid" class="suspect-grid"></div>
+
+            <div class="selection-footer">
+
+                <p id="selection-info">
+                    Bitte wählen Sie einen Verdächtigen aus.
+                </p>
+
+                <button id="confirm-button" class="primary-button" disabled>
+                    Verdacht bestätigen
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- HINTERGRUNDGESCHICHTE -->
+
+        <section id="story-screen" class="screen" hidden>
+
+            <div id="story-content"></div>
+
+        </section>
+
+
+        <!-- ÜBERSICHT NACH DER AUFLÖSUNG -->
+
+        <section id="overview-screen" class="screen" hidden>
+
+            <div class="intro">
+                <span class="eyebrow">ABSCHLIESSENDE ERMITTLUNGSERGEBNISSE</span>
+
+                <h1>Die ganze Wahrheit</h1>
+
+                <p>
+                    Jeder Verdächtige hatte seine eigene Geschichte.
+                    Erfahren Sie, was wirklich geschah.
+                </p>
+            </div>
+
+            <div id="resolved-grid" class="suspect-grid"></div>
+
+            <div class="selection-footer">
+
+                <p id="progress-info"></p>
+
+                <button id="final-button" class="primary-button" disabled>
+                    Zur Rekonstruktion der Entführung
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- FINALE -->
+
+        <section id="final-screen" class="screen" hidden>
+
+            <div class="intro">
+                <span class="eyebrow">WKP-2026-2412-P</span>
+                <h1>Was wirklich geschah</h1>
+            </div>
+
+            <article id="final-content" class="story-text">
+                <p>Die abschließende Rekonstruktion folgt.</p>
+            </article>
+
+        </section>
+
+    </main>
+
+
+    <!-- BESTÄTIGUNGSDIALOG -->
+
+    <dialog id="confirm-dialog">
+
+        <span class="eyebrow">ABSCHLIESSENDE FALLBEWERTUNG</span>
+
+        <h2>Sind Sie sich sicher?</h2>
+
+        <p>
+            Sie haben sich für folgenden Hauptverdächtigen entschieden:
+        </p>
+
+        <strong id="dialog-name"></strong>
+
+        <p>
+            Ihre Entscheidung wird in der Ermittlungsakte festgehalten
+            und kann anschließend nicht mehr geändert werden.
+        </p>
+
+        <div class="dialog-actions">
+
+            <button id="cancel-button" class="secondary-button">
+                Zurück
+            </button>
+
+            <button id="submit-button" class="primary-button">
+                Entscheidung bestätigen
+            </button>
+
+        </div>
+
+    </dialog>
+
+
+    <footer>
+        Wichtelpolizeidirektion Nordpol<br>
+        Dezernat für besondere Weihnachtsangelegenheiten
+    </footer>
+
+</body>
+</html>
+
