@@ -1,1 +1,494 @@
 
+:root {
+    --background: #101419;
+    --surface: #1b2129;
+    --border: #343c46;
+    --text: #e9edf1;
+    --muted: #9da7b4;
+    --red: #c74646;
+    --green: #75b894;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--text);
+
+    background:
+        radial-gradient(
+            ellipse at top,
+            #222a34 0%,
+            var(--background) 65%
+        );
+}
+
+
+/* HEADER */
+
+.police-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+
+    padding: 22px 5%;
+
+    background: #e9e9e9;
+    color: #24282e;
+    border-bottom: 4px solid var(--red);
+}
+
+.police-header img {
+    width: 280px;
+    max-width: 45%;
+    height: auto;
+    object-fit: contain;
+}
+
+.header-info {
+    display: flex;
+    flex-direction: column;
+    text-align: right;
+    gap: 5px;
+}
+
+.header-info span {
+    font-size: 10px;
+    letter-spacing: 1.5px;
+}
+
+.header-info strong {
+    font-size: 18px;
+}
+
+.header-info small {
+    color: #6b7280;
+}
+
+
+/* ALLGEMEINES */
+
+main {
+    width: 100%;
+    max-width: 1500px;
+    margin: 0 auto;
+    padding: 50px 5%;
+    flex: 1;
+}
+
+.screen {
+    animation: fade-in 0.6s ease;
+}
+
+@keyframes fade-in {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.intro {
+    text-align: center;
+    max-width: 850px;
+    margin: 0 auto 45px;
+}
+
+.eyebrow {
+    display: block;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2.5px;
+    color: var(--muted);
+}
+
+h1 {
+    font-size: clamp(30px, 4vw, 52px);
+    margin: 18px 0;
+}
+
+.intro p {
+    color: var(--muted);
+    line-height: 1.7;
+}
+
+
+/* VERDÄCHTIGENÜBERSICHT */
+
+.suspect-grid {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.suspect-card {
+    position: relative;
+    min-width: 0;
+    padding: 0;
+
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    overflow: hidden;
+
+    background: var(--surface);
+    color: var(--text);
+
+    text-align: center;
+    cursor: pointer;
+
+    transition:
+        transform 0.25s,
+        border-color 0.25s,
+        box-shadow 0.25s;
+}
+
+.suspect-image {
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    display: block;
+
+    filter: grayscale(100%) brightness(0.75);
+
+    transition: filter 0.5s ease;
+}
+
+.suspect-card:hover,
+.suspect-card:focus-visible,
+.suspect-card.selected {
+    transform: translateY(-5px);
+    border-color: var(--red);
+    box-shadow: 0 8px 25px #0005;
+}
+
+.suspect-card:hover .suspect-image,
+.suspect-card:focus-visible .suspect-image,
+.suspect-card.selected .suspect-image,
+.suspect-card.reviewed .suspect-image {
+    filter: grayscale(0%) brightness(1);
+}
+
+.suspect-number {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+
+    background: #101419d9;
+    border: 1px solid #ffffff30;
+    border-radius: 3px;
+
+    padding: 5px 8px;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+.suspect-name {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    min-height: 65px;
+    padding: 12px 8px;
+
+    font-size: 14px;
+    font-weight: bold;
+    line-height: 1.4;
+}
+
+.suspect-card.selected .suspect-name {
+    background: var(--red);
+}
+
+.suspect-status {
+    display: block;
+    padding: 8px;
+    font-size: 11px;
+    color: var(--muted);
+    border-top: 1px solid var(--border);
+}
+
+.selection-footer {
+    text-align: center;
+    margin-top: 40px;
+}
+
+.selection-footer p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+
+/* BUTTONS */
+
+.primary-button,
+.secondary-button {
+    padding: 14px 26px;
+
+    border: 1px solid transparent;
+    border-radius: 5px;
+
+    font: inherit;
+    font-size: 14px;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: background 0.2s, opacity 0.2s;
+}
+
+.primary-button {
+    background: var(--red);
+    color: white;
+}
+
+.primary-button:hover:not(:disabled) {
+    background: #df5555;
+}
+
+.primary-button:disabled {
+    opacity: 0.35;
+    cursor: not-allowed;
+}
+
+.secondary-button {
+    background: var(--surface);
+    border-color: var(--border);
+    color: var(--text);
+}
+
+.secondary-button:hover {
+    background: #303943;
+}
+
+
+/* BESTÄTIGUNGSDIALOG */
+
+dialog {
+    width: min(500px, 90vw);
+    padding: 32px;
+
+    border: 1px solid var(--border);
+    border-radius: 10px;
+
+    background: var(--surface);
+    color: var(--text);
+}
+
+dialog::backdrop {
+    background: #000b;
+    backdrop-filter: blur(5px);
+}
+
+dialog p {
+    line-height: 1.7;
+    color: var(--muted);
+}
+
+#dialog-name {
+    display: block;
+    padding: 15px 0;
+    font-size: 23px;
+}
+
+.dialog-actions {
+    display: flex;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+
+/* HINTERGRUNDGESCHICHTEN */
+
+.story-wrapper {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.story-header {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+
+    padding-bottom: 35px;
+    margin-bottom: 35px;
+
+    border-bottom: 1px solid var(--border);
+}
+
+.story-portrait {
+    width: 210px;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+
+    border-radius: 7px;
+    border: 1px solid var(--border);
+}
+
+.story-header h1 {
+    font-size: clamp(25px, 4vw, 44px);
+}
+
+.story-subtitle {
+    font-size: 20px;
+    font-style: italic;
+    color: var(--muted);
+}
+
+.story-text {
+    max-width: 780px;
+    margin: 0 auto;
+
+    font-size: 17px;
+    line-height: 1.9;
+    color: #d7dce3;
+}
+
+.story-text h2 {
+    margin-top: 42px;
+    margin-bottom: 15px;
+
+    color: white;
+    font-size: 25px;
+    line-height: 1.3;
+}
+
+.story-text p {
+    margin: 0 0 20px;
+}
+
+.story-text li {
+    margin-bottom: 8px;
+}
+
+
+/* URTEIL */
+
+.verdict {
+    text-align: center;
+    padding: 40px 25px;
+    margin: 55px 0 30px;
+
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+}
+
+.verdict-symbol {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.verdict h2 {
+    font-size: clamp(22px, 4vw, 34px);
+    letter-spacing: 1px;
+}
+
+.verdict.innocent h2,
+.verdict.innocent .verdict-symbol {
+    color: var(--green);
+}
+
+.verdict.guilty h2,
+.verdict.guilty .verdict-symbol {
+    color: #ed6666;
+}
+
+.verdict p {
+    line-height: 1.7;
+    color: var(--muted);
+}
+
+.choice-result {
+    margin-top: 25px;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.story-actions {
+    text-align: center;
+}
+
+
+/* FOOTER */
+
+footer {
+    padding: 25px;
+    border-top: 1px solid var(--border);
+
+    text-align: center;
+    font-size: 11px;
+    line-height: 1.8;
+    color: var(--muted);
+}
+
+
+/* KLEINERE BILDSCHIRME */
+
+@media (max-width: 1000px) {
+
+    .suspect-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+}
+
+@media (max-width: 550px) {
+
+    main {
+        padding: 30px 5%;
+    }
+
+    .police-header {
+        padding: 15px;
+        gap: 12px;
+    }
+
+    .header-info span {
+        display: none;
+    }
+
+    .header-info strong {
+        font-size: 12px;
+    }
+
+    .suspect-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .story-header {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+    }
+
+    .story-portrait {
+        width: 180px;
+    }
+
+    .story-text {
+        font-size: 16px;
+    }
+
+}
+
