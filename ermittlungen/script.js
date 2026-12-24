@@ -133,6 +133,10 @@ document.addEventListener("DOMContentLoaded", () => {
             case "document":
 
                 return "DOKUMENT";
+            
+            case "puzzle":
+
+                return "SCHRIFTSTÜCKFRAGMENTE";
 
             default:
 
@@ -283,6 +287,18 @@ document.addEventListener("DOMContentLoaded", () => {
                 );
 
                 break;
+
+                case "puzzle":
+
+            renderPuzzleViewer(
+
+                viewerContent,
+
+                    evidence
+
+                );
+
+            break;
 
             default:
 
