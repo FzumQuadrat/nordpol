@@ -456,3 +456,23 @@ documents.push({
 
 });
 
+documents.push({
+
+    id: "A-028",
+    type: "document",
+
+    title: "Personalakte – Knut Knitterbart",
+
+    description: "Vertrauliche Personalakte aus dem Archiv der Wichtelverwaltung Nordpol.",
+
+    releaseDate: "24.12.2026",
+    isNew: true,
+
+    pages: [
+        {
+            src: "assets/A-028/akte.png",
+            label: "Personalakte Knut Knitterbart"
+        }
+    ]
+
+});
