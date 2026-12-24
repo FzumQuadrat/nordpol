@@ -414,19 +414,3 @@ documents.push(
   }
 );
 
-
-
-documents.push({
-    id: "TEST-PUZZLE",
-    type: "puzzle",
-    title: "Test – Schriftstückrekonstruktion",
-    description: "Temporärer Funktionstest der Kriminaltechnik.",
-    releaseDate: "24.12.2026",
-    isNew: true,
-
-    thumbnail: "assets/A-007-3/urkunde.png",
-
-    puzzleImage: "assets/A-007-3/urkunde.png",
-
-    strips: 6
-});
