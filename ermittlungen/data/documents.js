@@ -537,3 +537,32 @@ documents.push({
     ]
 
 });
+
+documents.push({
+
+    id: "A-032",
+    type: "document",
+
+    title: "Sichergestellte Forschungsaufzeichnungen",
+
+    description: "Handschriftliche Aufzeichnungen, die im Rahmen der weiteren Ermittlungen sichergestellt wurden.",
+
+    releaseDate: "24.12.2026",
+    isNew: true,
+
+    pages: [
+        {
+            src: "assets/A-032/seite-01.png",
+            label: "Forschungsaufzeichnungen – Seite 1"
+        },
+        {
+            src: "assets/A-032/seite-02.png",
+            label: "Forschungsaufzeichnungen – Seite 2"
+        },
+        {
+            src: "assets/A-032/seite-03.png",
+            label: "Forschungsaufzeichnungen – Seite 3"
+        }
+    ]
+
+});
