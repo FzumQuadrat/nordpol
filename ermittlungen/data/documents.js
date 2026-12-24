@@ -476,3 +476,22 @@ documents.push({
     ]
 
 });
+
+documents.push({
+
+    id: "A-029",
+    type: "document",
+
+    title: "Vernehmungsprotokoll – Knut Knitterbart",
+
+    description: "Protokoll der polizeilichen Vernehmung von Knut Knitterbart am 23.12.2026.",
+
+    releaseDate: "24.12.2026",
+    isNew: true,
+
+    pages: Array.from({ length: 6 }, (_, i) => ({
+        src: `assets/A-029/seite-${String(i + 1).padStart(2, "0")}.png`,
+        label: `Vernehmungsprotokoll – Seite ${i + 1}`
+    }))
+
+});
