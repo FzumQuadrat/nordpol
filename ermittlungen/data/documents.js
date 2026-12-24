@@ -414,3 +414,45 @@ documents.push(
   }
 );
 
+
+documents.push({
+
+    id: "A-026",
+    type: "document",
+
+    title: "Bewerbung – Pickolo Dillgurke",
+
+    description: "Im Archiv der Wichtelverwaltung sichergestellte Bewerbungsunterlagen der vermissten Person.",
+
+    releaseDate: "24.12.2026",
+    isNew: true,
+
+    pages: [
+        {
+            src: "assets/A-026/bewerbung.png",
+            label: "Antrag auf Aufnahme in den Wichteldienst"
+        }
+    ]
+
+});
+
+documents.push({
+
+    id: "A-027",
+    type: "puzzle",
+
+    title: "Sichergestellte Schriftstückfragmente",
+
+    description: "Bei der Durchsuchung des ehemaligen Büros von Knut Knitterbart sichergestellte Papierfragmente. Eine kriminaltechnische Rekonstruktion steht noch aus.",
+
+    releaseDate: "24.12.2026",
+    isNew: true,
+
+    thumbnail: "assets/A-027/thumbnail.png",
+
+    puzzleImage: "assets/A-027/ablehnung.png",
+
+    strips: 14
+
+});
+
