@@ -566,3 +566,23 @@ documents.push({
     ]
 
 });
+
+
+documents.push({
+
+    id: "A-033",
+    type: "document",
+
+    title: "Vernehmungsprotokoll – Prof. Dr. Dr. Theodor Tannengrün",
+
+    description: "Protokoll der polizeilichen Vernehmung von Prof. Dr. Dr. Theodor Tannengrün am 24.12.2026.",
+
+    releaseDate: "24.12.2026",
+    isNew: true,
+
+    pages: Array.from({ length: 7 }, (_, i) => ({
+        src: `assets/A-033/seite-${String(i + 1).padStart(2, "0")}.png`,
+        label: `Vernehmungsprotokoll – Seite ${i + 1}`
+    }))
+
+});
