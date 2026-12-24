@@ -106,6 +106,10 @@ document.addEventListener("DOMContentLoaded", () => {
 
                 return evidence.pages[0].src;
 
+            case "puzzle":
+
+                return evidence.thumbnail;
+
             default:
 
                 return "";
